@@ -6,7 +6,6 @@ let sessionsData = [];
 let debateTagsMapping = {};
 let partyChartInstance = null;
 let typeChartInstance = null;
-let yearChartInstance = null;
 let debatePartyChartInstance = null;
 let debateCouncilChartInstance = null;
 
@@ -403,7 +402,7 @@ function buildObjectsUrl(additionalFilter = {}) {
 function renderAllObjectCharts() {
     renderPartyChart();
     renderTypeChart();
-    renderYearChart();
+    renderYearChart(filteredData, sessionsData, getCheckedValues('objectYearDropdown'), buildObjectsUrl);
     renderTopAuthors();
     renderWordCloud();
     updateGlobalSummary();
@@ -851,31 +850,6 @@ function normalizeParty(party) {
     return normalized[party] || party;
 }
 
-function getSessionTypeFromDate(dateStr) {
-    if (!dateStr || !sessionsData.length) {
-        return 'andere'; // Ausserhalb der Session
-    }
-    
-    // Chercher la session correspondante par dates exactes
-    for (const session of sessionsData) {
-        if (dateStr >= session.start && dateStr <= session.end) {
-            const parts = session.id.split('-');
-            if (parts.length >= 2) {
-                const sessionType = parts[1];
-                if (sessionType.startsWith('speciale')) return 'sonder';
-                if (sessionType === 'printemps') return 'fruehling';
-                if (sessionType === 'ete') return 'sommer';
-                if (sessionType === 'automne') return 'herbst';
-                if (sessionType === 'hiver') return 'winter';
-            }
-            return 'andere';
-        }
-    }
-    
-    // Si pas dans une session exacte -> hors session
-    return 'andere';
-}
-
 function renderPartyChart() {
     if (partyChartInstance) {
         partyChartInstance.destroy();
@@ -998,144 +972,6 @@ function renderTypeChart() {
             }
         }
     });
-}
-
-// Plugin für Pulsationseffekt auf Punkten
-const pulsePlugin = {
-    id: 'pulseEffect',
-    afterDraw: (chart) => {
-        const ctx = chart.ctx;
-        const meta = chart.getDatasetMeta(0);
-        if (!meta.data) return;
-        
-        const time = Date.now() / 1000;
-        const pulseRadius = 8 + Math.sin(time * 3) * 4;
-        const pulseOpacity = 0.3 + Math.sin(time * 3) * 0.2;
-        
-        meta.data.forEach((point) => {
-            const x = point.x;
-            const y = point.y;
-            
-            ctx.beginPath();
-            ctx.arc(x, y, pulseRadius, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(234, 90, 79, ${pulseOpacity})`;
-            ctx.fill();
-            ctx.closePath();
-        });
-        
-        requestAnimationFrame(() => chart.draw());
-    }
-};
-
-function renderYearChart() {
-    if (yearChartInstance) {
-        yearChartInstance.destroy();
-    }
-    
-    const yearCounts = {};
-    
-    filteredData.forEach(item => {
-        if (item.date) {
-            const year = item.date.substring(0, 4);
-            yearCounts[year] = (yearCounts[year] || 0) + 1;
-        }
-    });
-    
-    const sortedYears = Object.entries(yearCounts)
-        .sort((a, b) => a[0].localeCompare(b[0]));
-    
-    const labels = sortedYears.map(([year]) => year);
-    const data = sortedYears.map(([, count]) => count);
-    
-    const ctx = document.getElementById('yearChart').getContext('2d');
-    yearChartInstance = new Chart(ctx, {
-        type: 'line',
-        data: {
-            labels: labels,
-            datasets: [{
-                label: 'Vorstösse',
-                data: data,
-                borderColor: '#2196F3',
-                backgroundColor: 'rgba(33, 150, 243, 0.1)',
-                fill: true,
-                tension: 0.3,
-                pointRadius: 6,
-                pointBackgroundColor: '#EA5A4F',
-                pointBorderColor: '#fff',
-                pointBorderWidth: 2,
-                pointHoverRadius: 10,
-                pointHitRadius: 15
-            }]
-        },
-        options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: {
-                legend: { display: false }
-            },
-            scales: {
-                y: { beginAtZero: true }
-            },
-            onClick: (event, elements) => {
-                if (elements.length > 0) {
-                    const index = elements[0].index;
-                    const year = labels[index];
-                    showSessionDetail(year);
-                }
-            }
-        },
-        plugins: [pulsePlugin]
-    });
-}
-
-function showSessionDetail(year) {
-    const detailContainer = document.getElementById('sessionDetail');
-    const titleEl = document.getElementById('sessionDetailTitle');
-    const contentEl = document.getElementById('sessionDetailContent');
-    
-    if (!detailContainer) return;
-    
-    const sessionCounts = {};
-    
-    filteredData.forEach(item => {
-        if (item.date && item.date.startsWith(year)) {
-            const sessionKey = getSessionTypeFromDate(item.date);
-            sessionCounts[sessionKey] = (sessionCounts[sessionKey] || 0) + 1;
-        }
-    });
-    
-    titleEl.textContent = `Detail ${year} nach Session`;
-    
-    const sessionLabels = {
-        'fruehling': 'Frühjahrs session',
-        'sonder': 'Sondersession',
-        'sommer': 'Sommersession',
-        'herbst': 'Herbstsession',
-        'winter': 'Wintersession',
-        'andere': 'Ausserhalb Session'
-    };
-    
-    let html = '<div class="session-detail-grid">';
-    
-    const orderedKeys = ['fruehling', 'sonder', 'sommer', 'herbst', 'winter', 'andere'];
-    orderedKeys.forEach(key => {
-        if (sessionCounts[key]) {
-            html += `
-                <div class="session-detail-item" onclick="filterBySession('${year}', '${key}')">
-                    <span class="session-name">${sessionLabels[key]}</span>
-                    <span class="session-count">${sessionCounts[key]}</span>
-                </div>
-            `;
-        }
-    });
-    
-    html += '</div>';
-    contentEl.innerHTML = html;
-    detailContainer.style.display = 'block';
-}
-
-function filterBySession(year, sessionKey) {
-    window.location.href = buildObjectsUrl({ year: year, session: sessionKey });
 }
 
 function renderTopAuthors() {
