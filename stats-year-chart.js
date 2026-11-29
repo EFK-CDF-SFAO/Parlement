@@ -114,6 +114,8 @@ function renderYearChart(items, sessions, years, buildObjectsUrl) {
     const points = selectedYear
         ? countObjectsBySession(items, sessions, selectedYear, language)
         : countObjectsByYear(items);
+    const outsideSessionSegmentColor = ({ p1DataIndex }) =>
+        points[p1DataIndex].id === 'autre' ? 'transparent' : undefined;
 
     document.getElementById('sessionDetail').style.display = 'none';
     document.getElementById('yearChartTitle').textContent = selectedYear
@@ -130,6 +132,10 @@ function renderYearChart(items, sessions, years, buildObjectsUrl) {
                 data: points.map(point => point.count),
                 borderColor: '#2196F3',
                 backgroundColor: 'rgba(33, 150, 243, 0.1)',
+                segment: {
+                    borderColor: outsideSessionSegmentColor,
+                    backgroundColor: outsideSessionSegmentColor
+                },
                 fill: true,
                 tension: 0.3,
                 pointRadius: 6,
