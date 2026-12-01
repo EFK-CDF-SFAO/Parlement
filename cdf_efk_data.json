@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-01T00:56:48",
-    "total_count": 397,
+    "updated": "2026-12-01T09:46:07",
+    "total_count": 398,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": "26.8073"
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -42,6 +42,22 @@
   },
   "items": [
     {
+      "shortId": "26.8073",
+      "title": "Titre suit",
+      "title_de": "Förderung im Gebäudebereich: Was tun, um die Mitnahmeeffekte zu verringern?",
+      "author": "Bürgi Roman",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-01",
+      "date_maj": "2026-12-01",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
+      "mention": "Élu",
+      "text_de": "<p>Im November hat der Bundesrat die Vernehmlassung zur Neukonzipierung der Förderung im Gebäudebereich eröffnet. Der Bericht der EFK empfiehlt, die wirksamsten und wirtschaftlichsten Massnahmen auszuwählen und dabei die Mitnahmeeffekte zu begrenzen, von denen 50 % der Fälle betroffen sind, da höhere technische Anforderungen die Mitnahmeeffekte nicht verringern.&nbsp;<br>Wie gedenkt der Bund, diese Mitnahmeeffekte zu reduzieren?<\/p>"
+    },
+    {
       "shortId": "26.4731",
       "title": "Titre suit",
       "title_de": "Stromabkommen und Winterversorgung der Schweiz",
@@ -56,7 +72,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264731",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264731",
       "mention": "Élu",
-      "text_de": "<p>Das Stromabkommen Schweiz–EU soll Versorgungssicherheit, Netzstabilität und den Zugang zum europäischen Strommarkt stärken.<\/p><p>Für die Versorgungssicherheit ist entscheidend, ob in kritischen Situationen genügend Leistung zur Deckung des Leistungsbedarfs verfügbar ist. Die Energiemenge allein beantwortet diese Frage nicht.<\/p><p>Der Bundesrat räumt in seiner Stellungnahme vom 25. November 2026 zur Interpellation 26.4238 deutlich tiefere Bereitstellungs- und Fixkosten bestehender Notstromgruppen gegenüber grossen Reservekraftwerken ein, ohne Zahlen zu nennen. Die Eidgenössische Finanzkontrolle sieht bei Auswahl und Dimensionierung der Winterreserve erhebliche Sparpotenziale (4. November 2026). Deshalb möchte ich dazu gerne folgende Fragen stellen:<\/p><p>1. Welche Rechte und Pflichten ergeben sich aus dem Stromabkommen für die Schweiz, welchen Beitrag leistet es zur gesicherten Leistung, und welche Risiken bleiben bestehen?<\/p><p>2. Wie hoch ist der Leistungsbedarf der Schweiz (MW) in Normal-, Stress- und Extremszenarien in der kritischsten Winterwoche, welche gesicherte Leistung steht im Inland zur Verfügung und welche Leistung müsste importiert werden?<\/p><p>3. Welche gesicherte Leistung können Nachbarstaaten in einer europäischen Mangellage tatsächlich bereitstellen, und welche Garantien bestehen dafür?<\/p><p>4. Welche Massnahmen kann die Schweiz treffen, wenn notwendige Importleistung nicht verfügbar ist?<\/p><p>5. Welche Kosten pro MW gesicherter Leistung und Jahr verursachen Reservekraftwerke, Notstromgruppen sowie die Reduktion und Verschiebung des Leistungsbedarfs?<\/p><p>6. Wie viele MW lassen sich im Winter durch Reduktion und Verschiebung des Leistungsbedarfs gesichert bereitstellen, und wie fliesst dies in die Dimensionierung der Stromreserve nach Artikel 8b StromVG ein?<\/p><p>Der Bundesrat wird gebeten, die Antworten mit Zahlen (MW, Stunden, Franken) zu belegen und die zugrunde liegenden Berichte mit Datum zu nennen.<\/p>"
+      "text_de": "<p>Das Stromabkommen Schweiz–EU soll Versorgungssicherheit, Netzstabilität und den Zugang zum europäischen Strommarkt stärken.<\/p><p>Für die Versorgungssicherheit ist entscheidend, ob in kritischen Situationen genügend Leistung zur Deckung des Leistungsbedarfs verfügbar ist. Die Energiemenge allein beantwortet diese Frage nicht.<\/p><p>Der Bundesrat räumt in seiner Stellungnahme vom 25. November 2026 zur Interpellation 26.4238 deutlich tiefere Bereitstellungs- und Fixkosten bestehender Notstromgruppen gegenüber grossen Reservekraftwerken ein, ohne Zahlen zu nennen. Die Eidgenössische Finanzkontrolle sieht bei Auswahl und Dimensionierung der Winterreserve erhebliche Sparpotenziale (4. November 2026). Deshalb möchte ich dazu gerne folgende Fragen stellen:<\/p><p>1. Welche Rechte und Pflichten ergeben sich aus dem Stromabkommen für die Schweiz, welchen Beitrag leistet es zur gesicherten Leistung, und welche Risiken bleiben bestehen?<\/p><p>2. Wie hoch ist der Leistungsbedarf der Schweiz (MW) in Normal-, Stress- und Extremszenarien in der kritischsten Winterwoche, welche gesicherte Leistung steht im Inland zur Verfügung und welche Leistung müsste importiert werden?<\/p><p>3. Welche gesicherte Leistung können Nachbarstaaten in einer europäischen Mangellage tatsächlich bereitstellen, und welche Garantien bestehen dafür?<\/p><p>4. Welche Massnahmen kann die Schweiz treffen, wenn notwendige Importleistung nicht verfügbar ist?<\/p><p>5. Welche Kosten pro MW gesicherter Leistung und Jahr verursachen Reservekraftwerke, Notstromgruppen sowie die Reduktion und Verschiebung des Leistungsbedarfs?<\/p><p>6. Wie viele MW lassen sich im Winter durch Reduktion und Verschiebung des Leistungsbedarfs gesichert bereitstellen, und wie fliesst dies in die Dimensionierung der Stromreserve nach Artikel 8b StromVG ein?<\/p><p>Der Bundesrat wird gebeten, die Antworten mit Zahlen (MW, Stunden, Franken) zu belegen und die zugrunde liegenden Berichte mit Datum zu nennen.<\/p>",
+      "tags": "Politique européenne|Énergie",
+      "tags_de": "Europapolitik|Energie",
+      "tags_it": "Politica europea|Energia"
     },
     {
       "shortId": "26.4725",
