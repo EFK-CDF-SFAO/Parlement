@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-02T03:49:13",
-    "total_count": 398,
+    "updated": "2026-12-02T10:04:47",
+    "total_count": 399,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": "26.4741"
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -42,6 +42,45 @@
   },
   "items": [
     {
+      "shortId": "26.4741",
+      "title": "Malversations chez RUAG, passivité au DDPS",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Gaillard Benoît",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264741",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264741",
+      "mention": "Élu",
+      "text": "<ul style=\"list-style-type:disc;\"><li>Plusieurs plaintes pénales et civiles sont mentionnées dans le rapport.<ul style=\"list-style-type:circle;\"><li>Quand la première plainte pénale a-t-elle été déposée par RUAG MRO, quand le Conseil fédéral a-t-il été informé&nbsp;?<\/li><li>Combien de personnes sont aujourd’hui visées par des plaintes pénales, quels étaient leurs employeurs respectifs au moment du dépôt des plaintes, quelles sont les infractions visées&nbsp;?<\/li><li>Les mêmes personnes sont-elles toutes visées par des plaintes civiles? Comment ont été calculés les dommages civils réclamés&nbsp;?<\/li><\/ul><\/li><li>Le Conseil fédéral a réagi à la publication avec l’annonce d’un «&nbsp;groupe de travail&nbsp;» supposé travailler durant «&nbsp;deux à trois mois&nbsp;».&nbsp;<ul style=\"list-style-type:circle;\"><li>Pourquoi a-t-il été renoncé à constituer une task force, par analogie avec CarPostal par ex.&nbsp;?<\/li><li>Le Conseil fédéral envisage-t-il, en tant qu’actionnaire, des plaintes contre les organes actuels et passés&nbsp;? &nbsp;<\/li><li>Quelle est la responsabilité des deux fonctionnaires qui ont siégé dans la holding dès 2021?<\/li><\/ul><\/li><li>Le Conseil fédéral représente la Confédération comme actionnaire unique de RUAG.<ul style=\"list-style-type:circle;\"><li>Le Conseil fédéral ou à tout le moins le Département ont été informés en 2016 et 2017 du fait que la filiale Nitrochemie AG servait explicitement à des activités qui n’auraient pas été autorisées à RUAG. Comment expliquer l’inaction du Conseil fédéral&nbsp;?<\/li><li>En 2018 et en 2019, le Conseil fédéral relayait affirmait que le renforcement de la conformité (<i>compliance<\/i>) progressait conformément aux objectifs au sein de RUAG (notamment avec l’initiative interne «&nbsp;Integrity@RUAG&nbsp;»). Le Conseil fédéral pense-t-il que cette description était conforme à la réalité&nbsp;?<\/li><li>En 2023, dans l’affaire des chars Leopard stockés en Italie, RUAG a essayé de contourner le refus du SECO en s’adressant directement au chef du DEFR. Ce genre de contournement était-il courant et accepté?&nbsp;?<\/li><li>Le Conseil fédéral est-il prêt à analyser, par exemple avec un audit du CDF, l’organisation de la gestion de la participation dans RUAG au sein du DDPS et de la gouvernance y relative&nbsp;?<\/li><\/ul><\/li><li>Le nouveau CEO de RUAG MRO a été présenté 2 jours (!) avant la publication, sans aucune mention de ces résultats d'enquête.&nbsp;<ul style=\"list-style-type:circle;\"><li>Comment le Conseil fédéral peut-il accepter qu'on se moque de cette façon du public et des obligations minimales de transparence?<\/li><li>Le Conseil fédéral estime-t-il que ce calendrier est de nature à rassurer sur la capacité de travailler avec la transparence requise vis-à-vis des autorités et du public&nbsp;?&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<\/li><\/ul><\/li><\/ul>"
+    },
+    {
+      "shortId": "26.4050",
+      "title": "Registre national pour les implants",
+      "title_de": "Nationales Register für Implantate",
+      "title_it": "Registro nazionale degli impianti",
+      "author": "CSSS-E",
+      "party": "Commissions",
+      "type": "Mo.",
+      "status": "Erledigt / Liquidé",
+      "council": "SR",
+      "department": "EDI",
+      "date": "2026-06-26",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264050",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264050",
+      "mention": "Élu & Conseil fédéral",
+      "text": "<p>Le Conseil fédéral est chargé de créer un registre national pour les implants remboursés par l’assurance obligatoire des soins (AOS). Il peut prévoir des exceptions. L’accès à cette base de données doit être réservé aux autorités, aux hôpitaux et aux assurances-maladie. La création et la gestion de ce registre peuvent être confiées à des tiers.<\/p><p>&nbsp;<\/p><p>Une minorité de la commission (Müller Damian, Dittli, Germann) propose de rejeter la motion.&nbsp;<\/p>",
+      "text_de": "<p>Der Bundesrat wird beauftragt, ein nationales Register für Implantate einzuführen, die von der obligatorischen Krankenpflegeversicherung (OKP) vergütet werden. Er kann Ausnahmen vorsehen. Der Zugang zu dieser Datenbank soll den Behörden, den Spitälern und den Krankenversicherungen vorbehalten sein. Die Errichtung und Verwaltung kann an Dritte übertragen werden.<\/p><p>&nbsp;<\/p><p>Eine Minderheit&nbsp;der Kommission&nbsp;(Müller Damian, Dittli, Germann) beantragt, die Motion abzulehnen.<\/p>",
+      "tags": "Économie|Santé",
+      "tags_de": "Wirtschaft|Gesundheit",
+      "tags_it": "Economia|Salute"
+    },
+    {
       "shortId": "26.8073",
       "title": "Titre suit",
       "title_de": "Förderung im Gebäudebereich: Was tun, um die Mitnahmeeffekte zu verringern?",
@@ -55,7 +94,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
       "mention": "Élu",
-      "text_de": "<p>Im November hat der Bundesrat die Vernehmlassung zur Neukonzipierung der Förderung im Gebäudebereich eröffnet. Der Bericht der EFK empfiehlt, die wirksamsten und wirtschaftlichsten Massnahmen auszuwählen und dabei die Mitnahmeeffekte zu begrenzen, von denen 50 % der Fälle betroffen sind, da höhere technische Anforderungen die Mitnahmeeffekte nicht verringern.&nbsp;<br>Wie gedenkt der Bund, diese Mitnahmeeffekte zu reduzieren?<\/p>"
+      "text_de": "<p>Im November hat der Bundesrat die Vernehmlassung zur Neukonzipierung der Förderung im Gebäudebereich eröffnet. Der Bericht der EFK empfiehlt, die wirksamsten und wirtschaftlichsten Massnahmen auszuwählen und dabei die Mitnahmeeffekte zu begrenzen, von denen 50 % der Fälle betroffen sind, da höhere technische Anforderungen die Mitnahmeeffekte nicht verringern.&nbsp;<br>Wie gedenkt der Bund, diese Mitnahmeeffekte zu reduzieren?<\/p>",
+      "tags": "Finances|Aménagement du territoire et logement",
+      "tags_de": "Finanzwesen|Raumplanung und Wohnungswesen",
+      "tags_it": "Finanze|Pianificazione territoriale e alloggi"
     },
     {
       "shortId": "26.4731",
@@ -1070,29 +1112,6 @@
       "tags": "Santé",
       "tags_de": "Gesundheit",
       "tags_it": "Salute"
-    },
-    {
-      "shortId": "26.4050",
-      "title": "Registre national pour les implants",
-      "title_de": "Nationales Register für Implantate",
-      "title_it": "Registro nazionale degli impianti",
-      "author": "CSSS-E",
-      "party": "Commissions",
-      "type": "Mo.",
-      "status": "Erledigt / Liquidé",
-      "council": "SR",
-      "department": "EDI",
-      "date": "2026-06-26",
-      "date_maj": "2026-12-02",
-      "statut_change_date": "2026-12-02",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264050",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264050",
-      "mention": "Élu & Conseil fédéral",
-      "text": "<p>Le Conseil fédéral est chargé de créer un registre national pour les implants remboursés par l’assurance obligatoire des soins (AOS). Il peut prévoir des exceptions. L’accès à cette base de données doit être réservé aux autorités, aux hôpitaux et aux assurances-maladie. La création et la gestion de ce registre peuvent être confiées à des tiers.<\/p><p>&nbsp;<\/p><p>Une minorité de la commission (Müller Damian, Dittli, Germann) propose de rejeter la motion.&nbsp;<\/p>",
-      "text_de": "<p>Der Bundesrat wird beauftragt, ein nationales Register für Implantate einzuführen, die von der obligatorischen Krankenpflegeversicherung (OKP) vergütet werden. Er kann Ausnahmen vorsehen. Der Zugang zu dieser Datenbank soll den Behörden, den Spitälern und den Krankenversicherungen vorbehalten sein. Die Errichtung und Verwaltung kann an Dritte übertragen werden.<\/p><p>&nbsp;<\/p><p>Eine Minderheit&nbsp;der Kommission&nbsp;(Müller Damian, Dittli, Germann) beantragt, die Motion abzulehnen.<\/p>",
-      "tags": "Économie|Santé",
-      "tags_de": "Wirtschaft|Gesundheit",
-      "tags_it": "Economia|Salute"
     },
     {
       "shortId": "26.3750",
