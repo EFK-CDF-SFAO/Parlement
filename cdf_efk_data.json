@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-02T10:04:47",
+    "updated": "2026-12-02T16:37:41",
     "total_count": 399,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": "26.4741"
+    "new_ids": []
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -123,7 +123,7 @@
       "shortId": "26.4725",
       "title": "Poursuivre le développement des aides financières AI prévues à l’article 74 de la loi sur l’assurance-invalidité (LAI) en fonction des besoins",
       "title_de": "Bedarfsgerechte Weiterentwicklung der IV-Finanzhilfen nach Artikel 74 des Bundesgesetzes über die Invalidenversicherung (IVG)",
-      "title_it": "Titolo segue",
+      "title_it": "Proseguire lo sviluppo in funzione dei bisogni degli aiuti finanziari dell’AI di cui all’articolo 74 della legge federale sull’assicurazione per l’invalidità (LAI)",
       "author": "CSSS-N",
       "party": "Commissions",
       "type": "Po.",
