@@ -1,11 +1,214 @@
 {
   "metadata": {
-    "generated_at": "2026-11-15T13:27:18.284509",
-    "total_records": 12,
+    "generated_at": "2026-12-02T01:13:32.175763",
+    "total_records": 14,
     "source": "OpenParlData.ch API",
     "description": "Cantonal parliament mentions of the Swiss Federal Audit Office (EFK/CDF)"
   },
   "data": [
+    {
+      "id": 344795,
+      "url_api": "https://api.openparldata.ch/v1/affairs/344795",
+      "body_key": "1711",
+      "external_id": "1422",
+      "number": "3038.1 GPK",
+      "body_id": 306,
+      "title_de": "Buchhaltung: Budget 2027 und Finanzplan 2027 - 2030",
+      "title_long_de": "Buchhaltung: Budget 2027 und Finanzplan 2027 - 2030",
+      "type_name_de": "12 - GGR Bericht und Antrag Geschäftsprüfungskommission (GPK)",
+      "type_external_id": "12",
+      "type_harmonized_de": "Bericht",
+      "type_harmonized_fr": "Rapport",
+      "type_harmonized_it": "Relazione",
+      "type_harmonized_rm": "Rapport",
+      "type_harmonized_en": "Report",
+      "type_harmonized_id": 16,
+      "begin_date": "2026-11-24T00:00:00",
+      "url_external_de": "https://ratsinfo.stadtzug.ch/geschaefte/1422",
+      "updated_at": "2026-12-01T03:58:33",
+      "created_at": "2026-12-01T01:57:15",
+      "_search_meta": {
+        "snippets": [
+          {
+            "text": "lltag: Chancen nutzen, Daten schützen, 16. Oktober\n2026.\nhttps://www.bacs.admin.ch/de/csm26-s3-de\n6 Eidgenössische Finanzkontrolle (2026), Prüfung des Einsatzes Künstlicher Intelligenz am Bundesgericht, Bericht EFK-25732,\nveröffentlicht am 4. Mai 2026, S. 4 und 13.\nhttps://www.efk.admin.ch/prufung/e",
+            "source_id": 964553,
+            "source_name": "3038.1 GPK BEI7 Präsidialdepartement _Warum KI qualifizierte Juristen nicht ersetzen kann",
+            "source_type": "docs"
+          }
+        ],
+        "total_matches": 0
+      },
+      "links": {
+        "contributors": "https://api.openparldata.ch/v1/affairs/344795/contributors",
+        "docs": "https://api.openparldata.ch/v1/affairs/344795/docs",
+        "events": "https://api.openparldata.ch/v1/affairs/344795/events",
+        "texts": "https://api.openparldata.ch/v1/affairs/344795/texts",
+        "speeches": "https://api.openparldata.ch/v1/affairs/344795/speeches",
+        "votings": "https://api.openparldata.ch/v1/affairs/344795/votings",
+        "agendas": "https://api.openparldata.ch/v1/affairs/344795/agendas",
+        "meetings": "https://api.openparldata.ch/v1/affairs/344795/meetings",
+        "bodies": "https://api.openparldata.ch/v1/affairs/344795/bodies",
+        "external_links": "https://api.openparldata.ch/v1/affairs/344795/external_links"
+      },
+      "body_name_fr": "Zug",
+      "body_name_original": "Zug",
+      "body_name": "Zug",
+      "efk_excerpts_de": [
+        {
+          "text": "lltag: Chancen nutzen, Daten schützen, 16. Oktober 2026. https://www.bacs.admin.ch/de/csm26-s3-de 6 Eidgenössische Finanzkontrolle (2026), Prüfung des Einsatzes Künstlicher Intelligenz am Bundesgericht, Bericht EFK-25732, veröffentlicht am 4. Mai 2026, S. 4 und 13. https://www.efk.admin.ch/prufung/e",
+          "source": "3038.1 GPK BEI7 Präsidialdepartement _Warum KI qualifizierte Juristen nicht ersetzen kann"
+        }
+      ],
+      "efk_documents": [
+        {
+          "id": 964553,
+          "name": "3038.1 GPK BEI7 Präsidialdepartement _Warum KI qualifizierte Juristen nicht ersetzen kann",
+          "title": "",
+          "url": "https://ratsinfo.stadtzug.ch/media/documents/published/d2a07f95-8602-4369-8b10-54ae9644d16e.pdf",
+          "mime_type": null
+        }
+      ],
+      "efk_documents_de": [
+        {
+          "id": 964553,
+          "name": "3038.1 GPK BEI7 Präsidialdepartement _Warum KI qualifizierte Juristen nicht ersetzen kann",
+          "title": "",
+          "url": "https://ratsinfo.stadtzug.ch/media/documents/published/d2a07f95-8602-4369-8b10-54ae9644d16e.pdf",
+          "mime_type": null
+        }
+      ],
+      "authors": [
+        {
+          "fullname": "Finanzdepartement",
+          "firstname": null,
+          "lastname": "Finanzdepartement",
+          "party_fr": "",
+          "party_de": "",
+          "role": "leading_department"
+        }
+      ],
+      "author_display_fr": "Finanzdepartement",
+      "author_display_de": "Finanzdepartement",
+      "author_display": "Finanzdepartement",
+      "url_external_fr": "https://ratsinfo.stadtzug.ch/geschaefte/1422",
+      "url_external_it": "https://ratsinfo.stadtzug.ch/geschaefte/1422"
+    },
+    {
+      "id": 343526,
+      "url_api": "https://api.openparldata.ch/v1/affairs/343526",
+      "body_key": "BE",
+      "external_id": "4488e1ae96c6497aa669e09aa49865b5",
+      "number": "2026.GRPARL.676",
+      "body_id": 253,
+      "title_de": "Unterstützung für den Grimseltunnel",
+      "title_fr": "Soutien au tunnel ferroviaire sous le Grimsel",
+      "title_long_de": "Unterstützung für den Grimseltunnel",
+      "title_long_fr": "Soutien au tunnel ferroviaire sous le Grimsel",
+      "type_name_de": "Interpellation",
+      "type_name_fr": "Interpellation",
+      "type_harmonized_de": "Interpellation",
+      "type_harmonized_fr": "Interpellation",
+      "type_harmonized_it": "Interpellanza",
+      "type_harmonized_rm": "Interpellaziun",
+      "type_harmonized_en": "Interpellation",
+      "type_harmonized_id": 8,
+      "type_harmonized_wikidata_id": "Q1505023",
+      "begin_date": "2026-11-18T00:00:00",
+      "url_external_de": "https://www.gr.be.ch/de/start/geschaefte/geschaeftssuche/geschaeftsdetail.html?guid=4488e1ae96c6497aa669e09aa49865b5",
+      "url_external_fr": "https://www.gr.be.ch/fr/start/geschaefte/geschaeftssuche/geschaeftsdetail.html?guid=4488e1ae96c6497aa669e09aa49865b5",
+      "updated_at": "2026-11-27T08:20:43",
+      "created_at": "2026-11-20T20:41:18",
+      "_search_meta": {
+        "snippets": [
+          {
+            "text": " Genf (drittes und viertes Gleis), wo es immer wieder zu Betriebsstörungen \n\nkommt. \n\nZudem hat die Eidgenössische Finanzkontrolle (EFK) in einer klaren Kompetenzüberschreitung \n\nscharfe Kritik am Grimseltunnel geäussert und dieses Projekt als «einen klaren Fall von ineffizi-\n\nenter Verwendung öffen",
+            "source_id": 961678,
+            "source_name": "Vorstoss-de (PDF)",
+            "source_type": "docs"
+          },
+          {
+            "text": " Genf (drittes und viertes Gleis), wo es immer wieder zu Betriebsstörungen \n\nkommt. \n\nZudem hat die Eidgenössische Finanzkontrolle (EFK) in einer klaren Kompetenzüberschreitung \n\nscharfe Kritik am Grimseltunnel geäussert und dieses Projekt als «einen klaren Fall von ineffizi-\n\nenter Verwendung öffen",
+            "source_id": 963410,
+            "source_name": "Vorstoss-de (PDF)",
+            "source_type": "docs"
+          }
+        ],
+        "total_matches": 0
+      },
+      "links": {
+        "contributors": "https://api.openparldata.ch/v1/affairs/343526/contributors",
+        "docs": "https://api.openparldata.ch/v1/affairs/343526/docs",
+        "events": "https://api.openparldata.ch/v1/affairs/343526/events",
+        "texts": "https://api.openparldata.ch/v1/affairs/343526/texts",
+        "speeches": "https://api.openparldata.ch/v1/affairs/343526/speeches",
+        "votings": "https://api.openparldata.ch/v1/affairs/343526/votings",
+        "agendas": "https://api.openparldata.ch/v1/affairs/343526/agendas",
+        "meetings": "https://api.openparldata.ch/v1/affairs/343526/meetings",
+        "bodies": "https://api.openparldata.ch/v1/affairs/343526/bodies",
+        "external_links": "https://api.openparldata.ch/v1/affairs/343526/external_links"
+      },
+      "body_name_fr": "Berne",
+      "body_name_original": "Bern",
+      "body_name": "Berne",
+      "efk_excerpts_de": [
+        {
+          "text": "Genf (drittes und viertes Gleis), wo es immer wieder zu Betriebsstörungen kommt. Zudem hat die Eidgenössische Finanzkontrolle (EFK) in einer klaren Kompetenzüberschreitung scharfe Kritik am Grimseltunnel geäussert und dieses Projekt als «einen klaren Fall von ineffizi- enter Verwendung öffen",
+          "source": "Vorstoss-de (PDF)"
+        },
+        {
+          "text": "Genf (drittes und viertes Gleis), wo es immer wieder zu Betriebsstörungen kommt. Zudem hat die Eidgenössische Finanzkontrolle (EFK) in einer klaren Kompetenzüberschreitung scharfe Kritik am Grimseltunnel geäussert und dieses Projekt als «einen klaren Fall von ineffizi- enter Verwendung öffen",
+          "source": "Vorstoss-de (PDF)"
+        }
+      ],
+      "efk_documents": [
+        {
+          "id": 963410,
+          "name": "Vorstoss-de (PDF)",
+          "title": "",
+          "url": "https://www.rrgr-service.apps.be.ch/api/gr/documents/document/4c4e1a40917c4d64a8e15c940f480145-332/6/Vorstoss-de.pdf",
+          "mime_type": null
+        }
+      ],
+      "efk_documents_de": [
+        {
+          "id": 963410,
+          "name": "Vorstoss-de (PDF)",
+          "title": "",
+          "url": "https://www.rrgr-service.apps.be.ch/api/gr/documents/document/4c4e1a40917c4d64a8e15c940f480145-332/6/Vorstoss-de.pdf",
+          "mime_type": null
+        }
+      ],
+      "authors": [
+        {
+          "fullname": "Maxime Ochsenbein",
+          "firstname": "Maxime",
+          "lastname": "Ochsenbein",
+          "party_fr": "UDC",
+          "party_de": "SVP",
+          "role": "author"
+        },
+        {
+          "fullname": "Anne-Caroline Graber",
+          "firstname": "Anne-Caroline",
+          "lastname": "Graber",
+          "party_fr": "UDC",
+          "party_de": "SVP",
+          "role": "author"
+        },
+        {
+          "fullname": "Bau- und Verkehrsdirektion",
+          "firstname": null,
+          "lastname": "Bau- und Verkehrsdirektion",
+          "party_fr": "",
+          "party_de": "",
+          "role": "leading_department"
+        }
+      ],
+      "author_display_fr": "Maxime Ochsenbein (UDC), Anne-Caroline Graber (UDC)",
+      "author_display_de": "Maxime Ochsenbein (SVP), Anne-Caroline Graber (SVP)",
+      "author_display": "Maxime Ochsenbein (UDC), Anne-Caroline Graber (UDC)",
+      "url_external_it": "https://www.gr.be.ch/it/start/geschaefte/geschaeftssuche/geschaeftsdetail.html?guid=4488e1ae96c6497aa669e09aa49865b5"
+    },
     {
       "id": 338977,
       "url_api": "https://api.openparldata.ch/v1/affairs/338977",
