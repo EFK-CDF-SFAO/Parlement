@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-01T09:46:07",
+    "updated": "2026-12-02T03:49:13",
     "total_count": 398,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": "26.8073"
+    "new_ids": []
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -1079,11 +1079,12 @@
       "author": "CSSS-E",
       "party": "Commissions",
       "type": "Mo.",
-      "status": "In Ständerat geplant / Planifié au Conseil des Etats",
+      "status": "Erledigt / Liquidé",
       "council": "SR",
       "department": "EDI",
       "date": "2026-06-26",
-      "date_maj": "2026-09-13",
+      "date_maj": "2026-12-02",
+      "statut_change_date": "2026-12-02",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264050",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264050",
       "mention": "Élu & Conseil fédéral",
