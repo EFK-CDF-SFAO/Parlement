@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-04T10:32:46",
+    "updated": "2026-12-04T15:33:21",
     "total_count": 399,
     "source": "Swiss Parliament API",
     "legislature": 52,
@@ -114,6 +114,7 @@
       "type": "Fra.",
       "status": "Eingereicht / Déposé",
       "council": "NR",
+      "department": "UVEK",
       "date": "2026-12-01",
       "date_maj": "2026-12-01",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
