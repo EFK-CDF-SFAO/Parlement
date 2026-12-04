@@ -2,7 +2,7 @@
   "meta": {
     "sessions": "5216",
     "count": 805,
-    "updated": "2026-12-03 20:50:42.704119"
+    "updated": "2026-12-04 10:30:51.099877"
   },
   "new_ids": ["423529", "423587", "423635", "423678", "423690", "423773", "423840", "424027", "424099", "424188", "424259", "424274", "424308", "424344"],
   "items": [
@@ -15821,7 +15821,7 @@
       "id": "424308",
       "id_subject": "83330",
       "id_session": "5216",
-      "sort_order": 26,
+      "sort_order": 27,
       "date": "20261203",
       "council": "N",
       "speaker": "Bürgin Yvonne",
@@ -15860,7 +15860,7 @@
       "id": "424344",
       "id_subject": "83330",
       "id_session": "5216",
-      "sort_order": 27,
+      "sort_order": 28,
       "date": "20261203",
       "council": "N",
       "speaker": "Fehlmann Rielle Laurence",
