@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-07T02:19:12",
-    "total_count": 399,
+    "updated": "2026-12-07T20:26:46",
+    "total_count": 400,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": "26.8145"
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -41,6 +41,27 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.8145",
+      "title": "Les rabais sur les médicaments doivent bénéficier d’abord aux payeurs de primes",
+      "title_de": "Arztneimittelrabatte zuerst an die Prämienzahlenden weitergeben",
+      "author": "Gugger Niklaus-Samuel",
+      "party": "PEV",
+      "type": "Fra.",
+      "status": "Erledigt / Liquidé",
+      "council": "NR",
+      "department": "EDI",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-07",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268145",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268145",
+      "mention": "Conseil fédéral",
+      "text": "<p>- Le Conseil fédéral est-il disposé à suspendre l’introduction de nouveaux modèles d’impact budgétaire jusqu’à ce qu’il soit établi en toute transparence et vérifiable efficacement que l’obligation inscrite dans la loi de faire bénéficier les payeurs de primes des rabais et des avantages est effectivement respectée&nbsp;?<\/p><p>- Comment justifie-t-il l’introduction de modèles supplémentaires alors que le respect de cette obligation n’est pas garantie&nbsp;?<\/p>",
+      "text_de": "<p>- Ist der Bundesrat bereit, die Einführung neuer Kostenfolgemodelle zu sistieren, bis transparent ausgewiesen und wirksam kontrolliert werden kann, dass die bereits heute gesetzlich vorgeschriebene Weitergabe von Rabatten und Vergünstigungen tatsächlich erfolgt?<\/p><p>- Und wie rechtfertigt der Bundesrat zusätzliche Rückzahlungsmodelle, solange der Vollzug der bestehenden Weitergabepflicht nicht gewährleistet ist?<\/p>",
+      "tags": "Santé",
+      "tags_de": "Gesundheit",
+      "tags_it": "Salute"
+    },
     {
       "shortId": "26.4400",
       "title": "Rôle des sondages d'opinion et des analyses d'impact dans la démocratie directe",
@@ -112,11 +133,12 @@
       "author": "Bürgi Roman",
       "party": "UDC",
       "type": "Fra.",
-      "status": "Eingereicht / Déposé",
+      "status": "Erledigt / Liquidé",
       "council": "NR",
       "department": "UVEK",
       "date": "2026-12-01",
-      "date_maj": "2026-12-01",
+      "date_maj": "2026-12-07",
+      "statut_change_date": "2026-12-07",
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
       "mention": "Élu",
