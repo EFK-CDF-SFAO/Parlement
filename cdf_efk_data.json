@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-07T20:26:46",
-    "total_count": 400,
+    "updated": "2026-12-08T01:14:00",
+    "total_count": 401,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": "26.8145"
+    "new_ids": "26.4777"
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -42,6 +42,23 @@
   },
   "items": [
     {
+      "shortId": "26.4777",
+      "title": "Mandat Kellerhals Carrard. Audit, remise en concurrence et restitution des honoraires indus.",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Golay Roger",
+      "party": "MCG",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-07",
+      "date_maj": "2026-12-08",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264777",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264777",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est chargé de veiller, dans le cadre de la convention 2024 - 2027 avec les organisations<br>de cautionnement, à ce que :<br>le Contrôle fédéral des finances examine l'attribution et l'exécution du mandat confié à Kellerhals<br>Carrard (KC) depuis avril 2020, notamment la facturation, le contrôle des prix et le conflit d'intérêts<br>déclaré ;<br>ce mandat soit résilié (art. 404 CO) et remis en concurrence, avec un plafond de coûts et des tarifs<br>comparés au marché ;<br>la Confédération réclame la restitution des honoraires facturés hors contrat (art. 398 et 400 CO) ;<\/p><p>les frais d'avocat refacturés aux preneurs de crédit soient recensés et qu'aucune prestation ne soit<br>payée deux fois ;<br>le coût de la lutte contre les abus par franc récupéré soit communiqué chaque année aux Commissions<br>des finances.<\/p>"
+    },
+    {
       "shortId": "26.8145",
       "title": "Les rabais sur les médicaments doivent bénéficier d’abord aux payeurs de primes",
       "title_de": "Arztneimittelrabatte zuerst an die Prämienzahlenden weitergeben",
@@ -61,6 +78,27 @@
       "tags": "Santé",
       "tags_de": "Gesundheit",
       "tags_it": "Salute"
+    },
+    {
+      "shortId": "26.8073",
+      "title": "Encouragement dans le secteur du bâtiment. Comment réduire les effets d’aubaine ?",
+      "title_de": "Förderung im Gebäudebereich: Was tun, um die Mitnahmeeffekte zu verringern?",
+      "author": "Bürgi Roman",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Erledigt / Liquidé",
+      "council": "NR",
+      "department": "UVEK",
+      "date": "2026-12-01",
+      "date_maj": "2026-12-07",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral a ouvert en novembre la procédure de consultation sur le remaniement de l’encouragement dans le domaine du bâtiment. Dans son rapport d’audit, le Contrôle fédéral des finances recommande de retenir les mesures les plus efficaces et les plus économiques et de limiter les effets d’aubaine, lesquels concernent 50&nbsp;% des cas car la hausse des exigences techniques ne les réduit pas.&nbsp;<br>Comment le Conseil fédéral compte-t-il réduire ces effets d’aubaine&nbsp;?<\/p>",
+      "text_de": "<p>Im November hat der Bundesrat die Vernehmlassung zur Neukonzipierung der Förderung im Gebäudebereich eröffnet. Der Bericht der EFK empfiehlt, die wirksamsten und wirtschaftlichsten Massnahmen auszuwählen und dabei die Mitnahmeeffekte zu begrenzen, von denen 50 % der Fälle betroffen sind, da höhere technische Anforderungen die Mitnahmeeffekte nicht verringern.&nbsp;<br>Wie gedenkt der Bund, diese Mitnahmeeffekte zu reduzieren?<\/p>",
+      "tags": "Finances|Aménagement du territoire et logement",
+      "tags_de": "Finanzwesen|Raumplanung und Wohnungswesen",
+      "tags_it": "Finanze|Pianificazione territoriale e alloggi"
     },
     {
       "shortId": "26.4400",
@@ -125,28 +163,6 @@
       "tags": "Économie|Santé",
       "tags_de": "Wirtschaft|Gesundheit",
       "tags_it": "Economia|Salute"
-    },
-    {
-      "shortId": "26.8073",
-      "title": "Encouragement dans le secteur du bâtiment. Comment réduire les effets d’aubaine ?",
-      "title_de": "Förderung im Gebäudebereich: Was tun, um die Mitnahmeeffekte zu verringern?",
-      "author": "Bürgi Roman",
-      "party": "UDC",
-      "type": "Fra.",
-      "status": "Erledigt / Liquidé",
-      "council": "NR",
-      "department": "UVEK",
-      "date": "2026-12-01",
-      "date_maj": "2026-12-07",
-      "statut_change_date": "2026-12-07",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268073",
-      "mention": "Élu",
-      "text": "<p>Le Conseil fédéral a ouvert en novembre la procédure de consultation sur le remaniement de l’encouragement dans le domaine du bâtiment. Dans son rapport d’audit, le Contrôle fédéral des finances recommande de retenir les mesures les plus efficaces et les plus économiques et de limiter les effets d’aubaine, lesquels concernent 50&nbsp;% des cas car la hausse des exigences techniques ne les réduit pas.&nbsp;<br>Comment le Conseil fédéral compte-t-il réduire ces effets d’aubaine&nbsp;?<\/p>",
-      "text_de": "<p>Im November hat der Bundesrat die Vernehmlassung zur Neukonzipierung der Förderung im Gebäudebereich eröffnet. Der Bericht der EFK empfiehlt, die wirksamsten und wirtschaftlichsten Massnahmen auszuwählen und dabei die Mitnahmeeffekte zu begrenzen, von denen 50 % der Fälle betroffen sind, da höhere technische Anforderungen die Mitnahmeeffekte nicht verringern.&nbsp;<br>Wie gedenkt der Bund, diese Mitnahmeeffekte zu reduzieren?<\/p>",
-      "tags": "Finances|Aménagement du territoire et logement",
-      "tags_de": "Finanzwesen|Raumplanung und Wohnungswesen",
-      "tags_it": "Finanze|Pianificazione territoriale e alloggi"
     },
     {
       "shortId": "26.4731",
