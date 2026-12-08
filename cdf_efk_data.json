@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-08T07:01:09",
-    "total_count": 401,
+    "updated": "2026-12-08T19:22:33",
+    "total_count": 402,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": "26.4779"
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -42,6 +42,23 @@
   },
   "items": [
     {
+      "shortId": "26.4779",
+      "title": "Titre suit",
+      "title_de": "EFK-Effizienzprüfung der FINMA: Fokus auf Kernauftrag statt lähmender Überregulierung?",
+      "title_it": "Titolo segue",
+      "author": "Rechsteiner Thomas",
+      "party": "Le Centre",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-08",
+      "date_maj": "2026-12-08",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264779",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264779",
+      "mention": "Élu",
+      "text_de": "<p>Die FINMA erfüllt eine staatspolitisch entscheidende Aufgabe für die Stabilität des Schweizer Finanzplatzes. Zunehmend klagen jedoch kleinere Finanzmarktteilnehmer über unverhältnismässige Aufsichtspraktiken und bürokratische Überregulierung. Gleichzeitig wachsen die Ressourcen der FINMA schneller als der von ihr beaufsichtigte Finanzplatz, ohne dass deren zielgerichteter und effizienter Einsatz transparent ersichtlich ist. Es besteht die Gefahr, dass Regulierung und Aufsichtsdruck zum Selbstzweck werden.<\/p><p>Eine unabhängige Prüfung durch die Eidgenössische Finanzkontrolle (EFK) soll die Ressourcenallokation, die operativen Prozesse und die internen Steuerungsmechanismen der FINMA überprüfen, ohne deren aufsichtsrechtliche Unabhängigkeit zu tangieren.<\/p><p>Der Bundesrat wird um die Beantwortung folgender Fragen gebeten:<\/p><ol><li>Wie beurteilt der Bundesrat die zunehmenden Klagen kleinerer Finanzmarktteilnehmer, wonach die Aufsichtspraxis der FINMA immer penetranter und volkswirtschaftlich schädlicher wird? Ist der Bundesrat der Ansicht, dass sich die FINMA hiermit korrekt verhält und unseren Finanzplatz als Ganzes stärkt?<\/li><li>Verfügt die FINMA nach Ansicht des Bundesrates über funktionierende interne Priorisierungsmechanismen, die sicherstellen, dass Ressourcen primär dort eingesetzt werden, wo echte systemische Risiken für die Schweiz drohen, statt Kapazitäten bei kleineren, risikoarmen Akteuren zu verschwenden?<\/li><li>Sieht der Bundesrat angesichts des stetigen Ressourcenwachstums der FINMA und der gleichzeitig sinkenden Akzeptanz im Markt die Notwendigkeit, eine umfassende Effizienz- und Organisationsprüfung der FINMA durch die EFK anstelle oder in Ergänzung zu rein fachlichen Berichten zu unterstützen? Wenn nein, warum soll die FINMA vor einer externen Wirtschaftlichkeitsprüfung geschützt werden?<\/li><li>Teilt der Bundesrat die Auffassung, dass eine strikt auf Governance, Prozesse und Ressourcenallokation beschränkte Prüfung durch die EFK die aufsichtsrechtliche Unabhängigkeit der FINMA keineswegs gefährdet, sondern vielmehr deren institutionelle Legitimation und das Vertrauen der Politik stärken würde?<\/li><li>Wie bewertet der Bundesrat die Tendenz, dass die FINMA durch ihre Regulierungspraxis und Auslegung von Verordnungen faktisch selbst politisch aktiv wird und über die Hintertür Rahmenbedingungen setzt, die eigentlich dem Gesetzgeber zustehen?<\/li><\/ol>"
+    },
+    {
       "shortId": "26.4777",
       "title": "Mandat Kellerhals Carrard. Audit, remise en concurrence et restitution des honoraires indus.",
       "title_de": "Titel folgt",
@@ -56,7 +73,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264777",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264777",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de veiller, dans le cadre de la convention 2024 - 2027 avec les organisations<br>de cautionnement, à ce que :<br>le Contrôle fédéral des finances examine l'attribution et l'exécution du mandat confié à Kellerhals<br>Carrard (KC) depuis avril 2020, notamment la facturation, le contrôle des prix et le conflit d'intérêts<br>déclaré ;<br>ce mandat soit résilié (art. 404 CO) et remis en concurrence, avec un plafond de coûts et des tarifs<br>comparés au marché ;<br>la Confédération réclame la restitution des honoraires facturés hors contrat (art. 398 et 400 CO) ;<\/p><p>les frais d'avocat refacturés aux preneurs de crédit soient recensés et qu'aucune prestation ne soit<br>payée deux fois ;<br>le coût de la lutte contre les abus par franc récupéré soit communiqué chaque année aux Commissions<br>des finances.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de veiller, dans le cadre de la convention 2024 - 2027 avec les organisations<br>de cautionnement, à ce que :<br>le Contrôle fédéral des finances examine l'attribution et l'exécution du mandat confié à Kellerhals<br>Carrard (KC) depuis avril 2020, notamment la facturation, le contrôle des prix et le conflit d'intérêts<br>déclaré ;<br>ce mandat soit résilié (art. 404 CO) et remis en concurrence, avec un plafond de coûts et des tarifs<br>comparés au marché ;<br>la Confédération réclame la restitution des honoraires facturés hors contrat (art. 398 et 400 CO) ;<\/p><p>les frais d'avocat refacturés aux preneurs de crédit soient recensés et qu'aucune prestation ne soit<br>payée deux fois ;<br>le coût de la lutte contre les abus par franc récupéré soit communiqué chaque année aux Commissions<br>des finances.<\/p>",
+      "tags": "Politique d'Etat|Finances|Droit civil",
+      "tags_de": "Staatspolitik|Finanzwesen|Zivilrecht",
+      "tags_it": "Politica nazionale|Finanze|Diritto civile"
     },
     {
       "shortId": "26.8145",
@@ -168,7 +188,7 @@
       "shortId": "26.4731",
       "title": "Titre suit",
       "title_de": "Stromabkommen und Winterversorgung der Schweiz",
-      "title_it": "Titolo segue",
+      "title_it": "Accordo sull'energia elettrica e approvvigionamento invernale della Svizzera",
       "author": "Grüter Franz",
       "party": "UDC",
       "type": "Ip.",
