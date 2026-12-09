@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-09T05:20:42",
+    "updated": "2026-12-09T21:57:17",
     "total_count": 402,
     "source": "Swiss Parliament API",
     "legislature": 52,
@@ -56,7 +56,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264779",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264779",
       "mention": "Élu",
-      "text_de": "<p>Die FINMA erfüllt eine staatspolitisch entscheidende Aufgabe für die Stabilität des Schweizer Finanzplatzes. Zunehmend klagen jedoch kleinere Finanzmarktteilnehmer über unverhältnismässige Aufsichtspraktiken und bürokratische Überregulierung. Gleichzeitig wachsen die Ressourcen der FINMA schneller als der von ihr beaufsichtigte Finanzplatz, ohne dass deren zielgerichteter und effizienter Einsatz transparent ersichtlich ist. Es besteht die Gefahr, dass Regulierung und Aufsichtsdruck zum Selbstzweck werden.<\/p><p>Eine unabhängige Prüfung durch die Eidgenössische Finanzkontrolle (EFK) soll die Ressourcenallokation, die operativen Prozesse und die internen Steuerungsmechanismen der FINMA überprüfen, ohne deren aufsichtsrechtliche Unabhängigkeit zu tangieren.<\/p><p>Der Bundesrat wird um die Beantwortung folgender Fragen gebeten:<\/p><ol><li>Wie beurteilt der Bundesrat die zunehmenden Klagen kleinerer Finanzmarktteilnehmer, wonach die Aufsichtspraxis der FINMA immer penetranter und volkswirtschaftlich schädlicher wird? Ist der Bundesrat der Ansicht, dass sich die FINMA hiermit korrekt verhält und unseren Finanzplatz als Ganzes stärkt?<\/li><li>Verfügt die FINMA nach Ansicht des Bundesrates über funktionierende interne Priorisierungsmechanismen, die sicherstellen, dass Ressourcen primär dort eingesetzt werden, wo echte systemische Risiken für die Schweiz drohen, statt Kapazitäten bei kleineren, risikoarmen Akteuren zu verschwenden?<\/li><li>Sieht der Bundesrat angesichts des stetigen Ressourcenwachstums der FINMA und der gleichzeitig sinkenden Akzeptanz im Markt die Notwendigkeit, eine umfassende Effizienz- und Organisationsprüfung der FINMA durch die EFK anstelle oder in Ergänzung zu rein fachlichen Berichten zu unterstützen? Wenn nein, warum soll die FINMA vor einer externen Wirtschaftlichkeitsprüfung geschützt werden?<\/li><li>Teilt der Bundesrat die Auffassung, dass eine strikt auf Governance, Prozesse und Ressourcenallokation beschränkte Prüfung durch die EFK die aufsichtsrechtliche Unabhängigkeit der FINMA keineswegs gefährdet, sondern vielmehr deren institutionelle Legitimation und das Vertrauen der Politik stärken würde?<\/li><li>Wie bewertet der Bundesrat die Tendenz, dass die FINMA durch ihre Regulierungspraxis und Auslegung von Verordnungen faktisch selbst politisch aktiv wird und über die Hintertür Rahmenbedingungen setzt, die eigentlich dem Gesetzgeber zustehen?<\/li><\/ol>"
+      "text_de": "<p>Die FINMA erfüllt eine staatspolitisch entscheidende Aufgabe für die Stabilität des Schweizer Finanzplatzes. Zunehmend klagen jedoch kleinere Finanzmarktteilnehmer über unverhältnismässige Aufsichtspraktiken und bürokratische Überregulierung. Gleichzeitig wachsen die Ressourcen der FINMA schneller als der von ihr beaufsichtigte Finanzplatz, ohne dass deren zielgerichteter und effizienter Einsatz transparent ersichtlich ist. Es besteht die Gefahr, dass Regulierung und Aufsichtsdruck zum Selbstzweck werden.<\/p><p>Eine unabhängige Prüfung durch die Eidgenössische Finanzkontrolle (EFK) soll die Ressourcenallokation, die operativen Prozesse und die internen Steuerungsmechanismen der FINMA überprüfen, ohne deren aufsichtsrechtliche Unabhängigkeit zu tangieren.<\/p><p>Der Bundesrat wird um die Beantwortung folgender Fragen gebeten:<\/p><ol><li>Wie beurteilt der Bundesrat die zunehmenden Klagen kleinerer Finanzmarktteilnehmer, wonach die Aufsichtspraxis der FINMA immer penetranter und volkswirtschaftlich schädlicher wird? Ist der Bundesrat der Ansicht, dass sich die FINMA hiermit korrekt verhält und unseren Finanzplatz als Ganzes stärkt?<\/li><li>Verfügt die FINMA nach Ansicht des Bundesrates über funktionierende interne Priorisierungsmechanismen, die sicherstellen, dass Ressourcen primär dort eingesetzt werden, wo echte systemische Risiken für die Schweiz drohen, statt Kapazitäten bei kleineren, risikoarmen Akteuren zu verschwenden?<\/li><li>Sieht der Bundesrat angesichts des stetigen Ressourcenwachstums der FINMA und der gleichzeitig sinkenden Akzeptanz im Markt die Notwendigkeit, eine umfassende Effizienz- und Organisationsprüfung der FINMA durch die EFK anstelle oder in Ergänzung zu rein fachlichen Berichten zu unterstützen? Wenn nein, warum soll die FINMA vor einer externen Wirtschaftlichkeitsprüfung geschützt werden?<\/li><li>Teilt der Bundesrat die Auffassung, dass eine strikt auf Governance, Prozesse und Ressourcenallokation beschränkte Prüfung durch die EFK die aufsichtsrechtliche Unabhängigkeit der FINMA keineswegs gefährdet, sondern vielmehr deren institutionelle Legitimation und das Vertrauen der Politik stärken würde?<\/li><li>Wie bewertet der Bundesrat die Tendenz, dass die FINMA durch ihre Regulierungspraxis und Auslegung von Verordnungen faktisch selbst politisch aktiv wird und über die Hintertür Rahmenbedingungen setzt, die eigentlich dem Gesetzgeber zustehen?<\/li><\/ol>",
+      "tags": "Finances",
+      "tags_de": "Finanzwesen",
+      "tags_it": "Finanze"
     },
     {
       "shortId": "26.4777",
@@ -146,7 +149,7 @@
       "shortId": "26.4741",
       "title": "Malversations chez RUAG, passivité au DDPS",
       "title_de": "Titel folgt",
-      "title_it": "Titolo segue",
+      "title_it": "Malversazioni alla RUAG, passività al DDPS",
       "author": "Gaillard Benoît",
       "party": "PS",
       "type": "Ip.",
@@ -206,9 +209,9 @@
     },
     {
       "shortId": "26.4725",
-      "title": "Poursuivre le développement des aides financières AI prévues à l’article 74 de la loi sur l’assurance-invalidité (LAI) en fonction des besoins",
+      "title": "Poursuivre le développement des aides financières AI prévues à l'article 74 de la loi sur l'assurance-invalidité (LAI) en fonction des besoins",
       "title_de": "Bedarfsgerechte Weiterentwicklung der IV-Finanzhilfen nach Artikel 74 des Bundesgesetzes über die Invalidenversicherung (IVG)",
-      "title_it": "Proseguire lo sviluppo in funzione dei bisogni degli aiuti finanziari dell’AI di cui all’articolo 74 della legge federale sull’assicurazione per l’invalidità (LAI)",
+      "title_it": "Proseguire lo sviluppo in funzione dei bisogni degli aiuti finanziari dell'AI di cui all'articolo 74 della legge federale sull'assicurazione per l'invalidità (LAI)",
       "author": "CSSS-N",
       "party": "Commissions",
       "type": "Po.",
