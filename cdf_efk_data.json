@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-15T03:02:23",
+    "updated": "2026-12-15T09:27:37",
     "total_count": 404,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.4816", "26.8191"]
+    "new_ids": []
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -44,6 +44,8 @@
     {
       "shortId": "26.4816",
       "title": "Crédits COVID-19. La Confédération doit préserver l’argent des contribuables, et contrôler les frais de recouvrement.",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
       "author": "Poggia Mauro",
       "party": "MCG",
       "type": "Mo.",
@@ -54,7 +56,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264816",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264816",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est invité à mettre en œuvre le Contrôle fédéral des finances, afin de vérifier le bienfondé des honoraires encaissés par l’étude d’avocats mandatée par les Coopératives régionales de cautionnement dans le cadre du recouvrement des prêts COVID-19, pour lesquels la Confédération garantit la totalité des pertes sur cautionnements, et, dans l’attente du rapport demandé, à faire suspendre le versement d’honoraires complémentaires à ladite étude.<\/p>"
+      "text": "<p>Le Conseil fédéral est invité à mettre en œuvre le Contrôle fédéral des finances, afin de vérifier le bienfondé des honoraires encaissés par l’étude d’avocats mandatée par les Coopératives régionales de cautionnement dans le cadre du recouvrement des prêts COVID-19, pour lesquels la Confédération garantit la totalité des pertes sur cautionnements, et, dans l’attente du rapport demandé, à faire suspendre le versement d’honoraires complémentaires à ladite étude.<\/p>",
+      "tags": "Finances",
+      "tags_de": "Finanzwesen",
+      "tags_it": "Finanze"
     },
     {
       "shortId": "26.8191",
