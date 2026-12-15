@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-14T09:23:31",
-    "total_count": 402,
+    "updated": "2026-12-15T03:02:23",
+    "total_count": 404,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": ["26.4816", "26.8191"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -41,6 +41,42 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.4816",
+      "title": "Crédits COVID-19. La Confédération doit préserver l’argent des contribuables, et contrôler les frais de recouvrement.",
+      "author": "Poggia Mauro",
+      "party": "MCG",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "SR",
+      "date": "2026-12-14",
+      "date_maj": "2026-12-15",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264816",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264816",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est invité à mettre en œuvre le Contrôle fédéral des finances, afin de vérifier le bienfondé des honoraires encaissés par l’étude d’avocats mandatée par les Coopératives régionales de cautionnement dans le cadre du recouvrement des prêts COVID-19, pour lesquels la Confédération garantit la totalité des pertes sur cautionnements, et, dans l’attente du rapport demandé, à faire suspendre le versement d’honoraires complémentaires à ladite étude.<\/p>"
+    },
+    {
+      "shortId": "26.8191",
+      "title": "Analyse d’impact de la réglementation. Nécessité d’examiner les conséquences d’une réglementation sur les générations futures",
+      "title_de": "Regulierungsfolgenabschätzungen sollen insbesondere die Auswirkungen einer Regulierung auf zukünftige Generationen abschätzen!",
+      "author": "Candan Hasan",
+      "party": "PS",
+      "type": "Fra.",
+      "status": "Erledigt / Liquidé",
+      "council": "NR",
+      "department": "WBF",
+      "date": "2026-12-03",
+      "date_maj": "2026-12-15",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268191",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268191",
+      "mention": "Conseil fédéral",
+      "text": "<p>En&nbsp;2025, le SECO a fait réaliser une évaluation externe des directives AIR. Cette évaluation, publiée en&nbsp;2026, met en évidence que la conception et la mise en œuvre des directives peuvent être améliorées sur plusieurs points.<br>- Le Conseil fédéral prévoit-il d’améliorer les directives AIR prochainement&nbsp;? Si non, pourquoi&nbsp;?<br>- Est-il disposé, dans le cadre d’une révision de ces directives, à intégrer expressément l’examen des conséquences de la réglementation sur les générations futures&nbsp;? Si oui, dans quel délai&nbsp;? Si non, pourquoi&nbsp;?<\/p>",
+      "text_de": "<p>2025 gab das SECO eine externe Evaluation der RFA-Richtlinien in Auftrag. Die 2026 veröffentlichte Evaluation kommt zum Schluss, dass die Konzeption und Umsetzung der Richtlinien in mehreren Punkten verbessert werden können.<br>- Plant der Bundesrat, die RFA-Richtlinien in absehbarer Zeit zu verbessern? Falls nein: Warum nicht?<br>- Ist er bereit, bei einer Verbesserung ausdrücklich die Abschätzung der Folgen einer Regulierung auf künftige Generationen aufzunehmen? Falls ja, bis wann? Falls nein: Warum?<\/p>",
+      "tags": "Économie|Environnement",
+      "tags_de": "Wirtschaft|Umwelt",
+      "tags_it": "Economia|Ambiente"
+    },
     {
       "shortId": "26.4540",
       "title": "Rabais et rétrocessions dans l'AOS. Rendre aux assurés ce qui leur appartient",
