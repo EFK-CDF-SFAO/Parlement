@@ -1,11 +1,104 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T01:13:32.175763",
-    "total_records": 14,
+    "generated_at": "2026-12-16T01:58:10.496691",
+    "total_records": 15,
     "source": "OpenParlData.ch API",
     "description": "Cantonal parliament mentions of the Swiss Federal Audit Office (EFK/CDF)"
   },
   "data": [
+    {
+      "id": 345237,
+      "url_api": "https://api.openparldata.ch/v1/affairs/345237",
+      "body_key": "GE",
+      "external_id": "M 3300",
+      "number": "M 3300",
+      "body_id": 257,
+      "title_fr": "Pantouflage au sommet de l'Etat : pour des règles claires et un suivi transparent",
+      "title_long_fr": "Proposition de motion de Caroline Renold, Sylvain Thévoz : Pantouflage au sommet de l'Etat : pour des règles claires et un suivi transparent",
+      "type_name_fr": "Motion",
+      "type_harmonized_de": "Motion",
+      "type_harmonized_fr": "Motion",
+      "type_harmonized_it": "Mozione",
+      "type_harmonized_rm": "Moziun",
+      "type_harmonized_en": "Motion",
+      "type_harmonized_id": 2,
+      "type_harmonized_wikidata_id": "Q1949668",
+      "begin_date": "2026-11-26T00:00:00",
+      "url_external_fr": "https://ge.ch/grandconseil/search?search=M+3300",
+      "updated_at": "2026-12-06T04:37:00",
+      "created_at": "2026-12-04T02:11:15",
+      "_search_meta": {
+        "snippets": [
+          {
+            "text": "ouze mois prévu pour les hauts cadres fédéraux (art. 94b OPers) n’est pas \nappliqué en pratique, le Contrôle fédéral des finances le qualifiant de lettre \nmorte. Il recommande donc l’adoption de règles contraignantes. Dans son \nétude de synthèse de 2025, le GRECO considère en outre qu’un délai de de",
+            "source_id": 966487,
+            "source_name": "M 3300",
+            "source_type": "docs"
+          }
+        ],
+        "total_matches": 0
+      },
+      "links": {
+        "contributors": "https://api.openparldata.ch/v1/affairs/345237/contributors",
+        "docs": "https://api.openparldata.ch/v1/affairs/345237/docs",
+        "events": "https://api.openparldata.ch/v1/affairs/345237/events",
+        "texts": "https://api.openparldata.ch/v1/affairs/345237/texts",
+        "speeches": "https://api.openparldata.ch/v1/affairs/345237/speeches",
+        "votings": "https://api.openparldata.ch/v1/affairs/345237/votings",
+        "agendas": "https://api.openparldata.ch/v1/affairs/345237/agendas",
+        "meetings": "https://api.openparldata.ch/v1/affairs/345237/meetings",
+        "bodies": "https://api.openparldata.ch/v1/affairs/345237/bodies",
+        "external_links": "https://api.openparldata.ch/v1/affairs/345237/external_links"
+      },
+      "body_name_fr": "Genève",
+      "body_name_original": "Genf",
+      "body_name": "Genève",
+      "efk_excerpts_fr": [
+        {
+          "text": "ouze mois prévu pour les hauts cadres fédéraux (art. 94b OPers) n’est pas appliqué en pratique, le Contrôle fédéral des finances le qualifiant de lettre morte. Il recommande donc l’adoption de règles contraignantes. Dans son étude de synthèse de 2025, le GRECO considère en outre qu’un délai de de",
+          "source": "M 3300"
+        }
+      ],
+      "efk_documents": [
+        {
+          "id": 966487,
+          "name": "M 3300",
+          "title": "",
+          "url": "https://ge.ch/grandconseil/data/texte/M03300.pdf",
+          "mime_type": null
+        }
+      ],
+      "efk_documents_de": [
+        {
+          "id": 966487,
+          "name": "M 3300",
+          "title": "",
+          "url": "https://ge.ch/grandconseil/data/texte/M03300.pdf",
+          "mime_type": null
+        }
+      ],
+      "authors": [
+        {
+          "fullname": "Caroline Renold",
+          "firstname": "Caroline",
+          "lastname": "Renold",
+          "party_fr": "",
+          "party_de": "",
+          "role": "author"
+        },
+        {
+          "fullname": "Sylvain Thévoz",
+          "firstname": "Sylvain",
+          "lastname": "Thévoz",
+          "party_fr": "",
+          "party_de": "",
+          "role": "author"
+        }
+      ],
+      "author_display_fr": "Caroline Renold, Sylvain Thévoz",
+      "author_display_de": "Caroline Renold, Sylvain Thévoz",
+      "author_display": "Caroline Renold, Sylvain Thévoz"
+    },
     {
       "id": 344795,
       "url_api": "https://api.openparldata.ch/v1/affairs/344795",
@@ -25,7 +118,7 @@
       "type_harmonized_id": 16,
       "begin_date": "2026-11-24T00:00:00",
       "url_external_de": "https://ratsinfo.stadtzug.ch/geschaefte/1422",
-      "updated_at": "2026-12-01T03:58:33",
+      "updated_at": "2026-12-12T16:55:34",
       "created_at": "2026-12-01T01:57:15",
       "_search_meta": {
         "snippets": [
@@ -113,10 +206,10 @@
       "type_harmonized_en": "Interpellation",
       "type_harmonized_id": 8,
       "type_harmonized_wikidata_id": "Q1505023",
-      "begin_date": "2026-11-18T00:00:00",
+      "begin_date": "2026-11-19T21:30:33.126739",
       "url_external_de": "https://www.gr.be.ch/de/start/geschaefte/geschaeftssuche/geschaeftsdetail.html?guid=4488e1ae96c6497aa669e09aa49865b5",
       "url_external_fr": "https://www.gr.be.ch/fr/start/geschaefte/geschaeftssuche/geschaeftsdetail.html?guid=4488e1ae96c6497aa669e09aa49865b5",
-      "updated_at": "2026-11-27T08:20:43",
+      "updated_at": "2026-12-10T09:48:33",
       "created_at": "2026-11-20T20:41:18",
       "_search_meta": {
         "snippets": [
@@ -129,6 +222,12 @@
           {
             "text": " Genf (drittes und viertes Gleis), wo es immer wieder zu Betriebsstörungen \n\nkommt. \n\nZudem hat die Eidgenössische Finanzkontrolle (EFK) in einer klaren Kompetenzüberschreitung \n\nscharfe Kritik am Grimseltunnel geäussert und dieses Projekt als «einen klaren Fall von ineffizi-\n\nenter Verwendung öffen",
             "source_id": 963410,
+            "source_name": "Vorstoss-de (PDF)",
+            "source_type": "docs"
+          },
+          {
+            "text": " Genf (drittes und viertes Gleis), wo es immer wieder zu Betriebsstörungen \n\nkommt. \n\nZudem hat die Eidgenössische Finanzkontrolle (EFK) in einer klaren Kompetenzüberschreitung \n\nscharfe Kritik am Grimseltunnel geäussert und dieses Projekt als «einen klaren Fall von ineffizi-\n\nenter Verwendung öffen",
+            "source_id": 965368,
             "source_name": "Vorstoss-de (PDF)",
             "source_type": "docs"
           }
@@ -162,19 +261,19 @@
       ],
       "efk_documents": [
         {
-          "id": 963410,
+          "id": 965368,
           "name": "Vorstoss-de (PDF)",
           "title": "",
-          "url": "https://www.rrgr-service.apps.be.ch/api/gr/documents/document/4c4e1a40917c4d64a8e15c940f480145-332/6/Vorstoss-de.pdf",
+          "url": "https://www.rrgr-service.apps.be.ch/api/gr/documents/document/4c4e1a40917c4d64a8e15c940f480145-332/7/Vorstoss-de.pdf",
           "mime_type": null
         }
       ],
       "efk_documents_de": [
         {
-          "id": 963410,
+          "id": 965368,
           "name": "Vorstoss-de (PDF)",
           "title": "",
-          "url": "https://www.rrgr-service.apps.be.ch/api/gr/documents/document/4c4e1a40917c4d64a8e15c940f480145-332/6/Vorstoss-de.pdf",
+          "url": "https://www.rrgr-service.apps.be.ch/api/gr/documents/document/4c4e1a40917c4d64a8e15c940f480145-332/7/Vorstoss-de.pdf",
           "mime_type": null
         }
       ],
