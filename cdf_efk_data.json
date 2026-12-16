@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-16T18:19:00",
+    "updated": "2026-12-16T20:44:37",
     "total_count": 405,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": "26.4908"
+    "new_ids": []
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -43,7 +43,9 @@
   "items": [
     {
       "shortId": "26.4908",
+      "title": "Titre suit",
       "title_de": "Gesetzeslücke schliessen: Keine ausländische Einflussnahme auf Abstimmungs- und Wahlkampagnen",
+      "title_it": "Titolo segue",
       "author": "Zopfi Mathias",
       "party": "VERT-E-S",
       "type": "Mo.",
