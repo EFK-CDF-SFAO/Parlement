@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-16T17:45:28",
-    "total_count": 404,
+    "updated": "2026-12-16T18:19:00",
+    "total_count": 405,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": []
+    "new_ids": "26.4908"
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -41,6 +41,21 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.4908",
+      "title_de": "Gesetzeslücke schliessen: Keine ausländische Einflussnahme auf Abstimmungs- und Wahlkampagnen",
+      "author": "Zopfi Mathias",
+      "party": "VERT-E-S",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "SR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264908",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264908",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird beauftragt, dem Parlament eine Änderung des Bundesgesetzes über die politischen Rechte (BPR) vorzulegen, die es natürlichen Personen ohne Wohnsitz in der Schweiz sowie juristischen Personen und Personengesellschaften ohne Sitz in der Schweiz untersagt, im Hinblick auf eine eidgenössische Abstimmung oder eine Wahl in den Nationalrat eine Kampagne zu führen oder bezahlte politische Werbung zu schalten.<\/p><p>&nbsp;<\/p><p>Dabei sind insbesondere:<\/p><p>&nbsp;<\/p><ol style=\"list-style-type:decimal;\"><li>Auslandschweizerinnen und Auslandschweizer von diesem Verbot auszunehmen, sofern sie auf eigene Rechnung und ohne Auftrag, Finanzierung oder sonstige Unterstützung ausländischer staatlicher oder privater Drittquellen handeln. Die Ausnahme ist in Anlehnung an Artikel 76h Absatz 2 BPR auszugestalten;<\/li><li>die redaktionelle Medienberichterstattung, journalistische Beiträge, wissenschaftliche Publikationen sowie individuelle und kollektive Meinungsäusserungen vom Verbot auszunehmen, sofern sie nicht als bezahlte politische Werbung ausgestaltet sind;<\/li><li>Anbieter von Aussenwerbung, Werbevermittler und Betreiber von Online-Plattformen zu verpflichten, angemessene Massnahmen zur Überprüfung der Identität und der wirtschaftlichen Auftraggeberschaft vorzusehen und bezahlte Abstimmungs- und Wahlwerbung, die direkt oder indirekt durch unzulässige ausländische Akteure finanziert oder in deren Auftrag verbreitet wird, nicht zu veröffentlichen oder zu verbreiten;<\/li><li>wirksame Sanktionen und Vollzugsmassnahmen vorzusehen. Dabei sind insbesondere in der Schweiz tätige Werbevermittler, Anbieter von Aussenwerbung und Online-Plattformen zu verpflichten, unzulässige politische Werbung nicht zu verbreiten beziehungsweise nach behördlicher Anordnung zu entfernen oder zu sperren. Die gesetzlichen Grundlagen haben zudem eine wirksame Verfolgung von Umgehungshandlungen sicherzustellen;<\/li><li>die Umgehung des Verbots zu verhindern. Dies gilt insbesondere für Kampagnen, die formell durch Personen oder Organisationen mit Wohnsitz oder Sitz in der Schweiz geführt, tatsächlich aber direkt oder indirekt durch ausländische staatliche oder private Akteure finanziert, gesteuert oder kontrolliert werden. Dies gilt auch für Auslandschweizerinnen und Auslandschweizer, soweit sie im Auftrag oder mit finanzieller Unterstützung solcher Drittakteure handeln.<\/li><\/ol>"
+    },
     {
       "shortId": "26.4816",
       "title": "Crédits COVID-19. La Confédération doit préserver l’argent des contribuables, et contrôler les frais de recouvrement.",
