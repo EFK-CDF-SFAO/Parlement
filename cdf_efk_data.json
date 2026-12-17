@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-17T13:57:35",
+    "updated": "2026-12-17T17:48:30",
     "total_count": 407,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.4934", "26.4941"]
+    "new_ids": []
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -74,6 +74,28 @@
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264941",
       "mention": "Élu",
       "text_de": "<p>Die Erneuerung des Zentralen Migrationsinformationssystems ZEMIS ist für die Funktionsfähigkeit der Migrationsbehörden von zentraler Bedeutung. Gleichzeitig werfen die erhebliche Erhöhung der veranschlagten Gesamtkosten und die drohenden weiteren Verzögerungen Fragen zur Planung, Steuerung und Wirtschaftlichkeit des Vorhabens auf.<\/p><p>&nbsp;<\/p><p>Der Bundesrat wird gebeten, folgende Fragen zu beantworten:<\/p><ol style=\"list-style-type:decimal;\"><li>Wie hoch sind nach aktuellem Kenntnisstand die erwarteten Gesamtkosten und wann ist mit dem vollständigen Abschluss der Erneuerung zu rechnen?&nbsp;<\/li><li>Welche Ursachen erklären die Erhöhung gegenüber der ursprünglichen Kostenschätzung? Welcher Anteil entfällt auf zusätzliche Anforderungen, unterschätzte Aufwände, Planungsfehler und Verzögerungen?<\/li><li>Wie verteilen sich die bisherigen und geplanten Ausgaben auf interne und externe Leistungen, insbesondere Softwareentwicklung, Beratung, Projektführung sowie Betrieb und Unterhalt der bestehenden Systeme?<\/li><li>Welche Empfehlungen der Eidgenössischen Finanzkontrolle sind noch nicht vollständig umgesetzt, weshalb und bis wann werden sie umgesetzt?<\/li><li>Mit welchen überprüfbaren Meilensteinen und welcher Berichterstattung stellt der Bundesrat sicher, dass weitere Kosten- und Terminabweichungen frühzeitig erkannt und korrigiert werden?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.4713",
+      "title": "Responsabilité civile dans le dossier du F-35 et gestion des risques juridiques à l'avenir au sein d'armasuisse",
+      "title_de": "Zivilrechtliche Haftung im F-35-Dossier und künftiges Rechtsrisikomanagement bei Armasuisse",
+      "title_it": "Responsabilità civile nel dossier F-35 e futura gestione dei rischi giuridici presso armasuisse",
+      "author": "CAJ-N",
+      "party": "Commissions",
+      "type": "Po.",
+      "status": "Überwiesen an den Bundesrat / Transmis au Conseil fédéral",
+      "council": "NR",
+      "department": "VBS",
+      "date": "2026-10-29",
+      "date_maj": "2026-12-17",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264713",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264713",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est invité à examiner l’éventuelle responsabilité civile de tiers (mandataires juridiques en particulier) l’ayant conseillé au sujet de l’achat des F-35, de sauvegarder par toutes mesures utiles les droits et prétentions de la Confédération à cet égard et d’évaluer les possibilités d’actions judiciaires à l’encontre de ces tiers. Le Conseil fédéral est également invité à étudier les structures juridiques et de gestion des risques au sein d’armasuisse en lien avec les acquisitions internationales d’armement.&nbsp;Le rapport devra en particulier contenir les éléments suivants :<\/p><ol style=\"list-style-type:decimal;\"><li>Une analyse juridique des éventuelles prétentions en responsabilité civile contre des tiers, en particulier contre les mandataires juridiques ayant conseillé la Confédération lors du processus ayant conduit à l’achat du F-35.<\/li><li>L’exposé de toutes les mesures prises ou à prendre destinées à préserver les droits et éventuelles prétentions en responsabilité de la Confédération contre des tiers dans le cadre du contrat d’achat des avions de combat F-35 soient sauvegardés ;<\/li><li>L’analyse des possibles démarches juridiques ou actions judiciaires que la Confédération pourrait envisager aux fins de faire valoir ses prétentions en responsabilité contre des tiers.<\/li><li>Une analyse complète des enseignements qu’il est possible de tirer pour l’avenir quant à l’expertise juridique nécessaire pour l’acquisition internationales d’armement. L’analyse portera notamment sur les possibilités de développer l’expertise en droit international au sein d’armasuisse ou de la Confédération, au besoin en recourant à une collaboration interdépartementale (OFJ, DFAE, etc.) accrue.<\/li><li>L’exposé des mesures à prendre pour améliorer la prise en compte et la mise en œuvre des recommandations du Contrôle fédéral des finances (CDF) concernant la gestion des risques financiers au sein du département et en particulier d’armasuisse.<\/li><li>L’étude des instruments contractuels utilisés, dans le cas spécifique des avions de combat F-35, pour garantir que l’ensemble de l’équipement technologique soit inclus dans le périmètre de livraison, afin d’éviter toute défaillance ou lacune dans l’équipement livré et l’exposé des enseignements à tirer pour la préparation et la rédaction des futurs contrats d’armement international comparables.<\/li><\/ol>",
+      "text_de": "<p>Der Bundesrat wird ersucht, erstens die allfällige zivilrechtliche Haftung von Dritten (namentlich Rechtsvertretungen), die ihn bei der Beschaffung der F-35-Kampfflugzeuge beraten haben, zu prüfen, zweitens die nötigen Massnahmen zur Wahrung der diesbezüglichen Rechte und Ansprüche des Bundes zu ergreifen, sowie drittens die Möglichkeit von gerichtlichen Schritten gegen diese Dritten zu prüfen. Der Bundesrat wird zudem ersucht, in Sachen internationale Rüstungsbeschaffungen die rechtlichen Strukturen und das Risikomanagement von Armasuisse in Sachen internationale Rüstungsbeschaffungen zu überprüfen. Der Postulatsbericht soll im Besonderen folgende Abklärungen enthalten:<\/p><ol style=\"list-style-type:decimal;\"><li>Eine Rechtsanalyse der allfälligen zivilrechtlichen Haftungsansprüche gegen Dritte, namentlich gegen die Rechtsvertretungen, die den Bund im Prozess zur Beschaffung der F-35 beraten haben.<\/li><li>Eine Übersicht über alle ergriffenen oder noch zu ergreifenden Massnahmen zur Wahrung der Rechte und allfälligen Haftungsansprüche des Bundes gegen Dritte im Zusammenhang mit der Beschaffung der F-35-Kampfflugzeuge.<\/li><li>Eine Analyse der rechtlichen Schritte oder gerichtlichen Massnahmen, die der Bund in Betracht ziehen könnte, um seine Haftungsansprüche gegen Dritten geltend zu machen.<\/li><li>Eine umfassende Analyse der Lehren, die für die Zukunft hinsichtlich der für internationale Rüstungsbeschaffungen erforderlichen juristischen Fachkompetenzen gezogen werden können. Im Mittelpunkt soll dabei die Frage stehen, wie die völkerrechtlichen Fachkompetenzen bei Armasuisse und beim Bund – gegebenenfalls durch eine departementsübergreifende Zusammenarbeit (BJ, EDA usw.) – verbessert werden können.<\/li><li>Eine Übersicht über die Massnahmen, mit denen sichergestellt werden kann, dass das Departement und insbesondere Armasuisse die Empfehlungen der Eidgenössischen Finanzkontrolle (EFK) zum Management der finanziellen Risiken stärker berücksichtigt und besser umsetzt.<\/li><li>Eine Untersuchung der im konkreten Fall der F-35-Kampfflugzeuge eingesetzten Vertragsinstrumente. Zu überprüfen ist, ob die gesamte technologische Ausrüstung im Lieferumfang enthalten ist, um Schwachstellen oder Lücken in der gelieferten Ausrüstung zu vermeiden. Ausserdem sind die Lehren aufzuzeigen, die im Hinblick auf die Vorbereitung und Ausarbeitung vergleichbarer internationaler Rüstungsverträge aus dem vorliegenden Fall gezogen werden können.<\/li><\/ol>",
+      "tags": "Politique d'Etat|Politique de sécurité|Transports|Droit civil",
+      "tags_de": "Staatspolitik|Sicherheitspolitik|Verkehr|Zivilrecht",
+      "tags_it": "Politica nazionale|Politica di sicurezza|Trasporti|Diritto civile"
     },
     {
       "shortId": "26.4908",
@@ -390,29 +412,6 @@
       "tags": "Santé",
       "tags_de": "Gesundheit",
       "tags_it": "Salute"
-    },
-    {
-      "shortId": "26.4713",
-      "title": "Responsabilité civile dans le dossier du F-35 et gestion des risques juridiques à l'avenir au sein d'armasuisse",
-      "title_de": "Zivilrechtliche Haftung im F-35-Dossier und künftiges Rechtsrisikomanagement bei Armasuisse",
-      "title_it": "Responsabilità civile nel dossier F-35 e futura gestione dei rischi giuridici presso armasuisse",
-      "author": "CAJ-N",
-      "party": "Commissions",
-      "type": "Po.",
-      "status": "Überwiesen an den Bundesrat / Transmis au Conseil fédéral",
-      "council": "NR",
-      "department": "VBS",
-      "date": "2026-10-29",
-      "date_maj": "2026-12-17",
-      "statut_change_date": "2026-12-17",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264713",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264713",
-      "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est invité à examiner l’éventuelle responsabilité civile de tiers (mandataires juridiques en particulier) l’ayant conseillé au sujet de l’achat des F-35, de sauvegarder par toutes mesures utiles les droits et prétentions de la Confédération à cet égard et d’évaluer les possibilités d’actions judiciaires à l’encontre de ces tiers. Le Conseil fédéral est également invité à étudier les structures juridiques et de gestion des risques au sein d’armasuisse en lien avec les acquisitions internationales d’armement.&nbsp;Le rapport devra en particulier contenir les éléments suivants :<\/p><ol style=\"list-style-type:decimal;\"><li>Une analyse juridique des éventuelles prétentions en responsabilité civile contre des tiers, en particulier contre les mandataires juridiques ayant conseillé la Confédération lors du processus ayant conduit à l’achat du F-35.<\/li><li>L’exposé de toutes les mesures prises ou à prendre destinées à préserver les droits et éventuelles prétentions en responsabilité de la Confédération contre des tiers dans le cadre du contrat d’achat des avions de combat F-35 soient sauvegardés ;<\/li><li>L’analyse des possibles démarches juridiques ou actions judiciaires que la Confédération pourrait envisager aux fins de faire valoir ses prétentions en responsabilité contre des tiers.<\/li><li>Une analyse complète des enseignements qu’il est possible de tirer pour l’avenir quant à l’expertise juridique nécessaire pour l’acquisition internationales d’armement. L’analyse portera notamment sur les possibilités de développer l’expertise en droit international au sein d’armasuisse ou de la Confédération, au besoin en recourant à une collaboration interdépartementale (OFJ, DFAE, etc.) accrue.<\/li><li>L’exposé des mesures à prendre pour améliorer la prise en compte et la mise en œuvre des recommandations du Contrôle fédéral des finances (CDF) concernant la gestion des risques financiers au sein du département et en particulier d’armasuisse.<\/li><li>L’étude des instruments contractuels utilisés, dans le cas spécifique des avions de combat F-35, pour garantir que l’ensemble de l’équipement technologique soit inclus dans le périmètre de livraison, afin d’éviter toute défaillance ou lacune dans l’équipement livré et l’exposé des enseignements à tirer pour la préparation et la rédaction des futurs contrats d’armement international comparables.<\/li><\/ol>",
-      "text_de": "<p>Der Bundesrat wird ersucht, erstens die allfällige zivilrechtliche Haftung von Dritten (namentlich Rechtsvertretungen), die ihn bei der Beschaffung der F-35-Kampfflugzeuge beraten haben, zu prüfen, zweitens die nötigen Massnahmen zur Wahrung der diesbezüglichen Rechte und Ansprüche des Bundes zu ergreifen, sowie drittens die Möglichkeit von gerichtlichen Schritten gegen diese Dritten zu prüfen. Der Bundesrat wird zudem ersucht, in Sachen internationale Rüstungsbeschaffungen die rechtlichen Strukturen und das Risikomanagement von Armasuisse in Sachen internationale Rüstungsbeschaffungen zu überprüfen. Der Postulatsbericht soll im Besonderen folgende Abklärungen enthalten:<\/p><ol style=\"list-style-type:decimal;\"><li>Eine Rechtsanalyse der allfälligen zivilrechtlichen Haftungsansprüche gegen Dritte, namentlich gegen die Rechtsvertretungen, die den Bund im Prozess zur Beschaffung der F-35 beraten haben.<\/li><li>Eine Übersicht über alle ergriffenen oder noch zu ergreifenden Massnahmen zur Wahrung der Rechte und allfälligen Haftungsansprüche des Bundes gegen Dritte im Zusammenhang mit der Beschaffung der F-35-Kampfflugzeuge.<\/li><li>Eine Analyse der rechtlichen Schritte oder gerichtlichen Massnahmen, die der Bund in Betracht ziehen könnte, um seine Haftungsansprüche gegen Dritten geltend zu machen.<\/li><li>Eine umfassende Analyse der Lehren, die für die Zukunft hinsichtlich der für internationale Rüstungsbeschaffungen erforderlichen juristischen Fachkompetenzen gezogen werden können. Im Mittelpunkt soll dabei die Frage stehen, wie die völkerrechtlichen Fachkompetenzen bei Armasuisse und beim Bund – gegebenenfalls durch eine departementsübergreifende Zusammenarbeit (BJ, EDA usw.) – verbessert werden können.<\/li><li>Eine Übersicht über die Massnahmen, mit denen sichergestellt werden kann, dass das Departement und insbesondere Armasuisse die Empfehlungen der Eidgenössischen Finanzkontrolle (EFK) zum Management der finanziellen Risiken stärker berücksichtigt und besser umsetzt.<\/li><li>Eine Untersuchung der im konkreten Fall der F-35-Kampfflugzeuge eingesetzten Vertragsinstrumente. Zu überprüfen ist, ob die gesamte technologische Ausrüstung im Lieferumfang enthalten ist, um Schwachstellen oder Lücken in der gelieferten Ausrüstung zu vermeiden. Ausserdem sind die Lehren aufzuzeigen, die im Hinblick auf die Vorbereitung und Ausarbeitung vergleichbarer internationaler Rüstungsverträge aus dem vorliegenden Fall gezogen werden können.<\/li><\/ol>",
-      "tags": "Politique d'Etat|Politique de sécurité|Transports|Droit civil",
-      "tags_de": "Staatspolitik|Sicherheitspolitik|Verkehr|Zivilrecht",
-      "tags_it": "Politica nazionale|Politica di sicurezza|Trasporti|Diritto civile"
     },
     {
       "shortId": "26.4580",
