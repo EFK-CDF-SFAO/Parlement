@@ -73,8 +73,24 @@ function translateParty(party) {
 // Vérifier si le titre est manquant
 function isTitleMissing(title) {
     if (!title) return true;
-    const missing = ['titre suit', 'titel folgt', 'titolo segue', ''];
+    const missing = ['titre suit', 'titel folgt', 'titolo segue', 'titolo seque', ''];
     return missing.includes(title.toLowerCase().trim());
+}
+
+function objectTitle(item, summary = {}) {
+    const choices = [
+        ['title', ''],
+        ['title_de', 'Titre en allemand'],
+        ['title_it', 'Titre en italien']
+    ];
+    for (const [field, label] of choices) {
+        const title = [item?.[field], summary[field]].find(value => !isTitleMissing(value));
+        if (title) {
+            const langWarning = label ? `<span class="lang-warning">🌐 ${label}</span>` : '';
+            return { displayTitle: title, langWarning };
+        }
+    }
+    return { displayTitle: 'Titre à venir', langWarning: '' };
 }
 
 // Couleurs par type d'objet
@@ -543,9 +559,7 @@ function displayLatestUpdatedObjects(allItems) {
         const mentionData = getMentionEmojis(item.mention);
         
         // Gestion titre manquant
-        const frMissing = isTitleMissing(item.title);
-        const displayTitle = frMissing && item.title_de ? item.title_de : (item.title || item.title_de || '');
-        const langWarning = frMissing && item.title_de ? '<span class="lang-warning">🌐 Uniquement en allemand</span>' : '';
+        const { displayTitle, langWarning } = objectTitle(item);
         
         // Bande verte si mis à jour il y a moins de 4 jours
         const itemDateStr = item.date_maj || item.date || '';
@@ -707,9 +721,7 @@ function displayNewObjectsDuringSession(allItems, newIds, activeSession) {
         const mentionData = getMentionEmojis(item.mention);
         
         // Gestion titre manquant
-        const frMissing = isTitleMissing(item.title);
-        const displayTitle = frMissing && item.title_de ? item.title_de : (item.title || item.title_de || '');
-        const langWarning = frMissing && item.title_de ? '<span class="lang-warning">🌐 Uniquement en allemand</span>' : '';
+        const { displayTitle, langWarning } = objectTitle(item);
         
         // Bande verte si mis à jour il y a moins de 4 jours
         const itemDateStr = item.date_maj || item.date || '';
@@ -784,9 +796,7 @@ function displayObjectsList(summary, newIds = [], allItems = [], currentSession 
         const typeColor = typeColors[type] || '#6B7280';
         const partyColor = partyColors[party] || partyColors[item.party] || '#6B7280';
         const mentionData = getMentionEmojis(item.mention);
-        const frMissing = isTitleMissing(item.title);
-        const displayTitle = frMissing && item.title_de ? item.title_de : (item.title || item.title_de || '');
-        const langWarning = frMissing && item.title_de ? '<span class="lang-warning">🌐 Uniquement en allemand</span>' : '';
+        const { displayTitle, langWarning } = objectTitle(item);
         const itemDateStr = item.date_maj || item.date || '';
         const itemDate = itemDateStr ? new Date(itemDateStr + 'T12:00:00') : null;
         const isNew = itemDate ? itemDate >= fourDaysAgo : false;
@@ -824,11 +834,11 @@ function displayObjectsList(summary, newIds = [], allItems = [], currentSession 
         const mentionData = getMentionEmojis(itemData?.mention);
         
         // Gestion titre manquant
-        const frTitle = itemData?.title || interventions.title[i];
-        const deTitle = itemData?.title_de || '';
-        const frMissing = isTitleMissing(frTitle);
-        const displayTitle = frMissing && !isTitleMissing(deTitle) ? deTitle : (frTitle || deTitle || '');
-        const langWarning = frMissing && !isTitleMissing(deTitle) ? '<span class="lang-warning">🌐 Uniquement en allemand</span>' : '';
+        const { displayTitle, langWarning } = objectTitle(itemData, {
+            title: interventions.title?.[i],
+            title_de: interventions.title_de?.[i],
+            title_it: interventions.title_it?.[i]
+        });
         
         html += `
             <a href="${interventions.url_fr[i]}" target="_blank" class="intervention-card${isNew ? ' card-new' : ''}">

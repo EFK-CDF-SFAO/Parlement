@@ -51,8 +51,24 @@ function translateParty(party) {
 // Prüfen ob Titel fehlt
 function isTitleMissing(title) {
     if (!title) return true;
-    const missing = ['titre suit', 'titel folgt', 'titolo segue', ''];
+    const missing = ['titre suit', 'titel folgt', 'titolo segue', 'titolo seque', ''];
     return missing.includes(title.toLowerCase().trim());
+}
+
+function objectTitle(item, summary = {}) {
+    const choices = [
+        ['title_de', ''],
+        ['title', 'Titel auf Französisch'],
+        ['title_it', 'Titel auf Italienisch']
+    ];
+    for (const [field, label] of choices) {
+        const title = [item?.[field], summary[field]].find(value => !isTitleMissing(value));
+        if (title) {
+            const langWarning = label ? `<span class="lang-warning">🌐 ${label}</span>` : '';
+            return { displayTitle: title, langWarning };
+        }
+    }
+    return { displayTitle: 'Titel folgt', langWarning: '' };
 }
 
 // Couleurs par type d'objet
@@ -490,9 +506,7 @@ function displayLatestUpdatedObjects(allItems) {
         const mentionData = getMentionEmojis(item.mention);
         
         // Titel-Handling
-        const deMissing = isTitleMissing(item.title_de);
-        const displayTitle = deMissing && item.title ? item.title : (item.title_de || item.title || '');
-        const langWarning = deMissing && item.title ? '<span class="lang-warning">🌐 Derzeit nur auf Französisch</span>' : '';
+        const { displayTitle, langWarning } = objectTitle(item);
         
         // Grüner Balken wenn < 4 Tage
         const itemDateStr = item.date_maj || item.date || '';
@@ -647,9 +661,7 @@ function displayObjectsList(summary, newIds = [], allItems = [], currentSession 
         const type = item.type;
         const partyColor = partyColors[party] || partyColors[item.party] || '#6B7280';
         const mentionData = getMentionEmojis(item.mention);
-        const deMissing = isTitleMissing(item.title_de);
-        const displayTitle = deMissing && item.title ? item.title : (item.title_de || item.title || '');
-        const langWarning = deMissing && item.title ? '<span class="lang-warning">🌐 Derzeit nur auf Französisch</span>' : '';
+        const { displayTitle, langWarning } = objectTitle(item);
         const itemDateStr = item.date_maj || item.date || '';
         const itemDate = itemDateStr ? new Date(itemDateStr + 'T12:00:00') : null;
         const isNew = itemDate ? itemDate >= fourDaysAgo : false;
@@ -686,11 +698,11 @@ function displayObjectsList(summary, newIds = [], allItems = [], currentSession 
         const mentionData = getMentionEmojis(itemData?.mention);
         
         // Gestion titre manquant
-        const deTitle = itemData?.title_de || interventions.title_de[i];
-        const frTitle = itemData?.title || '';
-        const deMissing = isTitleMissing(deTitle);
-        const displayTitle = deMissing && !isTitleMissing(frTitle) ? frTitle : (deTitle || frTitle || '');
-        const langWarning = deMissing && !isTitleMissing(frTitle) ? '<span class="lang-warning">🌐 Derzeit nur auf Französisch</span>' : '';
+        const { displayTitle, langWarning } = objectTitle(itemData, {
+            title: interventions.title?.[i],
+            title_de: interventions.title_de?.[i],
+            title_it: interventions.title_it?.[i]
+        });
         
         html += `
             <a href="${interventions.url_de[i]}" target="_blank" class="intervention-card${isNew ? ' card-new' : ''}">
@@ -763,9 +775,7 @@ function displayNewObjectsDuringSession(allItems, newIds, activeSession) {
         const mentionData = getMentionEmojis(item.mention);
         
         // Gestion titre manquant
-        const deMissing = isTitleMissing(item.title_de);
-        const displayTitle = deMissing && item.title ? item.title : (item.title_de || item.title || '');
-        const langWarning = deMissing && item.title ? '<span class="lang-warning">🌐 Derzeit nur auf Französisch</span>' : '';
+        const { displayTitle, langWarning } = objectTitle(item);
         
         // Grüner Balken wenn in den letzten 4 Tagen aktualisiert
         const itemDateStr = item.date_maj || item.date || '';
