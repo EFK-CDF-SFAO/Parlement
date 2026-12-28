@@ -45,8 +45,24 @@ function translateParty(party) {
 // Verificare se il titolo manca
 function isTitleMissing(title) {
     if (!title) return true;
-    const missing = ['titre suit', 'titel folgt', 'titolo segue', ''];
+    const missing = ['titre suit', 'titel folgt', 'titolo segue', 'titolo seque', ''];
     return missing.includes(title.toLowerCase().trim());
+}
+
+function objectTitle(item, summary = {}) {
+    const choices = [
+        ['title_it', ''],
+        ['title', 'Titolo in francese'],
+        ['title_de', 'Titolo in tedesco']
+    ];
+    for (const [field, label] of choices) {
+        const title = [item?.[field], summary[field]].find(value => !isTitleMissing(value));
+        if (title) {
+            const langWarning = label ? `<span class="lang-warning">🌐 ${label}</span>` : '';
+            return { displayTitle: title, langWarning };
+        }
+    }
+    return { displayTitle: 'Titolo segue', langWarning: '' };
 }
 
 // Nomi delle sessioni in italiano
@@ -506,19 +522,7 @@ function displayLatestUpdatedObjects(allItems) {
         const url = item.url_fr ? item.url_fr.replace('/fr/', '/it/') : '#';
         
         // Gestion titre - priorité: IT > FR > DE
-        const itMissing = isTitleMissing(item.title_it);
-        const frMissing = isTitleMissing(item.title);
-        let displayTitle = '';
-        let langWarning = '';
-        if (!itMissing) {
-            displayTitle = item.title_it;
-        } else if (!frMissing) {
-            displayTitle = item.title;
-            langWarning = '<span class="lang-warning">🌐 Solo in francese</span>';
-        } else if (item.title_de) {
-            displayTitle = item.title_de;
-            langWarning = '<span class="lang-warning">🌐 Solo in tedesco</span>';
-        }
+        const { displayTitle, langWarning } = objectTitle(item);
         
         // Banda verde se < 4 giorni
         const itemDateStr = item.date_maj || item.date || '';
@@ -687,19 +691,7 @@ function displayObjectsList(summary, newIds = [], allItems = [], currentSession 
         const partyColor = partyColors[party] || partyColors[item.party] || '#6B7280';
         const mentionData = getMentionEmojis(item.mention);
         const url = item.url_fr ? item.url_fr.replace('/fr/', '/it/') : '#';
-        const itMissing = isTitleMissing(item.title_it);
-        const frMissing = isTitleMissing(item.title);
-        let displayTitle = '';
-        let langWarning = '';
-        if (!itMissing) {
-            displayTitle = item.title_it;
-        } else if (!frMissing) {
-            displayTitle = item.title;
-            langWarning = '<span class="lang-warning">🌐 Solo in francese</span>';
-        } else if (item.title_de) {
-            displayTitle = item.title_de;
-            langWarning = '<span class="lang-warning">🌐 Solo in tedesco</span>';
-        }
+        const { displayTitle, langWarning } = objectTitle(item);
         const itemDateStr = item.date_maj || item.date || '';
         const itemDate = itemDateStr ? new Date(itemDateStr + 'T12:00:00') : null;
         const isNew = itemDate ? itemDate >= fourDaysAgo : false;
@@ -739,22 +731,11 @@ function displayObjectsList(summary, newIds = [], allItems = [], currentSession 
         const url = interventions.url_fr[i].replace('/fr/', '/it/');
         
         // Gestion titre manquant - priorité: IT > FR > DE
-        const itTitle = (interventions.title_it ? interventions.title_it[i] : null) || itemData?.title_it || '';
-        const frTitle = interventions.title[i] || itemData?.title || '';
-        const deTitle = itemData?.title_de || '';
-        let displayTitle = '';
-        let langWarning = '';
-        if (!isTitleMissing(itTitle)) {
-            displayTitle = itTitle;
-        } else if (!isTitleMissing(frTitle)) {
-            displayTitle = frTitle;
-            langWarning = '<span class="lang-warning">🌐 Solo in francese</span>';
-        } else if (!isTitleMissing(deTitle)) {
-            displayTitle = deTitle;
-            langWarning = '<span class="lang-warning">🌐 Solo in tedesco</span>';
-        } else {
-            displayTitle = frTitle || deTitle || '';
-        }
+        const { displayTitle, langWarning } = objectTitle(itemData, {
+            title: interventions.title?.[i],
+            title_de: interventions.title_de?.[i],
+            title_it: interventions.title_it?.[i]
+        });
         
         html += `
             <a href="${url}" target="_blank" class="intervention-card${isNew ? ' card-new' : ''}">
@@ -828,19 +809,7 @@ function displayNewObjectsDuringSession(allItems, newIds, activeSession) {
         const url = item.url_fr.replace('/fr/', '/it/');
         
         // Gestion titre manquant - priorité: IT > FR > DE
-        const itMissing = isTitleMissing(item.title_it);
-        const frMissing = isTitleMissing(item.title);
-        let displayTitle = '';
-        let langWarning = '';
-        if (!itMissing) {
-            displayTitle = item.title_it;
-        } else if (!frMissing) {
-            displayTitle = item.title;
-            langWarning = '<span class="lang-warning">🌐 Solo in francese</span>';
-        } else if (item.title_de) {
-            displayTitle = item.title_de;
-            langWarning = '<span class="lang-warning">🌐 Solo in tedesco</span>';
-        }
+        const { displayTitle, langWarning } = objectTitle(item);
         
         // Barra verde se aggiornato negli ultimi 4 giorni
         const itemDateStr = item.date_maj || item.date || '';

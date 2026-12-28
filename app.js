@@ -607,7 +607,8 @@ function applyFilters() {
                 // Recherche uniquement dans les titres
                 searchFields = [
                     item.title,
-                    item.title_de
+                    item.title_de,
+                    item.title_it
                 ].filter(Boolean).join(' ');
             } else {
                 // Recherche dans tous les champs
@@ -615,6 +616,7 @@ function applyFilters() {
                     item.shortId,
                     item.title,
                     item.title_de,
+                    item.title_it,
                     item.author,
                     item.type,
                     item.status,
@@ -884,8 +886,24 @@ function translateType(type) {
 
 function isTitleMissing(title) {
     if (!title) return true;
-    const missing = ['titre suit', 'titel folgt', 'titolo segue', ''];
+    const missing = ['titre suit', 'titel folgt', 'titolo segue', 'titolo seque', ''];
     return missing.includes(title.toLowerCase().trim());
+}
+
+function objectTitle(item, summary = {}) {
+    const choices = [
+        ['title', ''],
+        ['title_de', 'Titre en allemand'],
+        ['title_it', 'Titre en italien']
+    ];
+    for (const [field, label] of choices) {
+        const title = [item?.[field], summary[field]].find(value => !isTitleMissing(value));
+        if (title) {
+            const langWarning = label ? `<span class="lang-warning">🌐 ${label}</span>` : '';
+            return { displayTitle: title, langWarning };
+        }
+    }
+    return { displayTitle: 'Titre à venir', langWarning: '' };
 }
 
 function isRecentlyUpdated(dateStr, days) {
@@ -898,11 +916,9 @@ function isRecentlyUpdated(dateStr, days) {
 }
 
 function createCard(item, searchTerm) {
-    const frMissing = isTitleMissing(item.title);
-    const displayTitle = frMissing && item.title_de ? item.title_de : (item.title || item.title_de);
+    const { displayTitle, langWarning } = objectTitle(item);
     const title = highlightText(displayTitle, searchTerm);
-    const langWarning = frMissing && item.title_de ? '<span class="lang-warning">🌐 Uniquement en allemand</span>' : '';
-    
+
     const authorName = translateAuthor(item.author || '');
     const partyFR = translateParty(item.party || '');
     const isCommissionParty = ['Commissions', 'Kommissionen', 'Commissioni'].includes(partyFR);
@@ -1070,8 +1086,7 @@ function downloadFilteredData() {
     const headers = ['ID', 'Type', 'Titre', 'Auteur', 'Parti', 'Conseil', 'Date', 'Statut', 'Lien'];
     const rows = filteredData.map(item => {
         // Gestion titre manquant pour export
-        const frMissing = isTitleMissing(item.title);
-        const exportTitle = frMissing && item.title_de ? item.title_de : (item.title || item.title_de || '');
+        const exportTitle = objectTitle(item).displayTitle;
         return [
         item.id || '',
         translateType(item.type) || '',
