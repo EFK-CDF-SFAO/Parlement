@@ -169,6 +169,22 @@ body[data-view="council_stats"] #council h2 { font-size: 1.4rem; }
 #council .more-passages { margin-top: .9rem; border-top: 1px solid var(--border); padding-top: .6rem; }
 #council .card-id { white-space: normal; }
 #council #combined { grid-template-columns: repeat(3,minmax(0,1fr)); gap: .6rem; }
+#council #reportSummary .summary-card { justify-content: flex-start; overflow-wrap: anywhere; }
+#reportSummary a .summary-label::after { content: ' ›'; }
+#council #reportReferences .links {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(4.5rem, 1fr));
+    gap: .4rem;
+    margin-top: .6rem;
+}
+#reportReferences .links a {
+    padding: .55rem .2rem;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+    background: var(--background);
+    border-radius: 6px;
+}
+#reportReferences .links a:hover { box-shadow: inset 0 0 0 1px var(--secondary); }
 #council .legend { margin: .6rem 0; font-size: .9rem; }
 #council .legend span { margin-left: 1rem; }
 #council .legend::before, #council .legend span::before {

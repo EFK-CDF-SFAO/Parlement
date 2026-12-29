@@ -121,8 +121,11 @@
     const reports = t('Rapports', 'Berichte', 'Rapporti');
     const reportView = document.body.dataset.view === 'reports';
 
-    function reportURL(year) {
-        return 'reports' + suffix + '.html' + (year ? '?year=' + year : '');
+    function reportURL(year, query) {
+        const q = new URLSearchParams();
+        if (year) q.set('year', year);
+        if (query) q.set('q', query);
+        return 'reports' + suffix + '.html' + (q.size ? '?' + q : '');
     }
 
     // Keep the document, its excerpt and the page number in the same language.
@@ -342,6 +345,42 @@
         };
     }
 
+    function tile(value, label, href) {
+        const inner = `<span class="summary-number">${value}</span><span class="summary-label">${label}</span>`;
+        return href ? `<a class="summary-card" href="${esc(href)}">${inner}</a>`
+            : `<div class="summary-card">${inner}</div>`;
+    }
+
+    function renderReportStats(rows, year) {
+        const objects = new Set(), audits = new Set();
+        let linked = 0;
+        for (const row of rows) {
+            // The same reference can occur in several passages and language editions.
+            const passages = Object.values(row.versions).flatMap(v => v.passages || []);
+            if (passages.some(p => p.businesses.length)) linked++;
+            for (const p of passages) {
+                p.businesses.forEach(id => objects.add(id));
+                p.audits.forEach(id => audits.add(auditNumbers.format(id)));
+            }
+        }
+        byId('reportSummary').innerHTML =
+            tile(rows.length, t('Rapports mentionnant le CDF','Berichte mit Erwähnung der EFK','Rapporti che citano il CDF'),
+                rows.length ? reportURL(year) : null)
+            + tile(linked, t('Rapports liés à un objet','Berichte mit Bezug zu einem Geschäft','Rapporti collegati a un oggetto'))
+            + tile(objects.size, t('Objets parlementaires distincts','Verschiedene parlamentarische Geschäfte','Oggetti parlamentari distinti'))
+            + tile(audits.size, t('N° d’audit distincts','Verschiedene Prüfungsnummern','Numeri di verifica distinti'));
+
+        function references(ids, title) {
+            if (!ids.size) return '';
+            const links = [...ids].sort().reverse().map(id =>
+                `<a href="${esc(reportURL(year, id))}">${esc(id)}</a>`);
+            return `<details><summary>${title}</summary><p class="links">${links.join(' ')}</p></details>`;
+        }
+        byId('reportReferences').innerHTML =
+            references(objects, t('Rapports par objet parlementaire','Berichte nach parlamentarischem Geschäft','Rapporti per oggetto parlamentare'))
+            + references(audits, t('Rapports par audit','Berichte nach Prüfung','Rapporti per verifica'));
+    }
+
     function showStats(data, yearOptions, initialYear, period, inventory) {
         const share = t('Part des messages','Anteil der Botschaften','Quota dei messaggi');
         const count = t('Nombre de messages','Anzahl Botschaften','Numero di messaggi');
@@ -372,6 +411,11 @@
             <h3>${messages}</h3>
             <div id="summary" class="summary-cards" aria-live="polite"></div>
         </section>
+        ${inventory ? `<section class="stat-card" aria-labelledby="reportTitle">
+            <h3 id="reportTitle">${reports}</h3>
+            <div id="reportSummary" class="summary-cards" aria-live="polite"></div>
+            <div id="reportReferences"></div>
+        </section>` : ''}
         <section class="stat-card">
             <div class="chart-title">
                 <h3>${t('Évolution annuelle des messages','Botschaften nach Jahr','Messaggi per anno')}</h3>
@@ -441,7 +485,9 @@
             const y = year.value;
             const rows = data.messages.filter(r => !y || yearOf(r) === y);
             if (inventory) {
-                const n = inventory.reports.filter(r => !y || yearOf(r) === y).length;
+                const selectedReports = inventory.reports.filter(r => !y || yearOf(r) === y);
+                if (renderedYear !== y) renderReportStats(selectedReports, y);
+                const n = selectedReports.length;
                 const counter = (count, label, url) => `<a class="summary-card" href="${url}">
                     <span class="summary-number">${count}</span><span class="summary-label">${label} ›</span></a>`;
                 byId('combined').innerHTML = counter(rows.length, messages, listURL(y)) + counter(n, reports, reportURL(y))
@@ -457,12 +503,7 @@
             }
             const total = y ? data.reviewedByYear[y] : annual.reduce((sum, a) => sum + a.total, 0);
             const audits = new Set(rows.flatMap(r => r.audits.map(a => a.number)));
-            function tile(value, label, linked = false) {
-                const inner = `<span class="summary-number">${value}</span><span class="summary-label">${label}</span>`;
-                return !linked ? `<div class="summary-card">${inner}</div>`
-                    : `<a class="summary-card" href="${listURL(y)}">${inner}</a>`;
-            }
-            byId('summary').innerHTML = tile(total, read) + tile(rows.length, withMention, true)
+            byId('summary').innerHTML = tile(total, read) + tile(rows.length, withMention, listURL(y))
                 + tile(pct(rows.length, total), share) + tile(audits.size, t('N° d’audit distincts',
                     'Verschiedene Prüfungsnummern','Numeri di verifica distinti'));
 
