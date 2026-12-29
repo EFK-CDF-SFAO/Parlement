@@ -92,12 +92,11 @@ body[data-view="council_stats"] #council h2 { font-size: 1.4rem; }
 #council .topic-note { margin: .65rem 0 1rem; }
 #council .topic-row {
     display: grid;
-    grid-template-columns: minmax(0, 30%) minmax(0, 1fr) 5.5rem 4.5rem 1rem;
-    gap: .8rem;
+    grid-template-columns: minmax(0, 1fr) 2.5rem 4.5rem 1rem;
+    gap: .35rem .6rem;
     align-items: center;
-    padding: .45rem .5rem;
+    padding: .55rem 0;
     min-height: 44px;
-    border-top: 1px solid var(--border);
     color: var(--text);
     text-decoration: none;
     font-size: .92rem;
@@ -106,10 +105,21 @@ body[data-view="council_stats"] #council h2 { font-size: 1.4rem; }
 #council .topic-row:is(:hover, :focus-visible) { background: #f2f7f7; }
 #council .topic-row:is(:hover, :focus-visible) .topic-name { text-decoration: underline; }
 #council .topic-name { color: var(--secondary); font-weight: 500; overflow-wrap: anywhere; }
-#council .topic-bar { background: #0d7377; border-radius: 0 3px 3px 0; height: .75rem; }
+#council .topic-track { grid-column: 1 / -1; background: #edf2f3; border-radius: 2px; overflow: hidden; }
+#council .topic-bar { display: block; background: #0d7377; height: 6px; }
+#council .topic-row:is(:hover, :focus-visible) .topic-bar { background: var(--secondary); }
 #council .topic-count, #council .topic-share { text-align: right; white-space: nowrap; }
-#council .topic-count { color: #595959; }
-#council .topic-count strong { color: var(--text); }
+#council #topicControls:not([hidden]) {
+    display: flex; justify-content: space-between; align-items: center; gap: .75rem;
+    margin-top: .75rem; padding-top: .5rem; border-top: 1px solid var(--border);
+}
+#topicToggle {
+    background: transparent; border: none; padding: .5rem 0; cursor: pointer;
+    font: inherit; font-size: .9rem; font-weight: 600; color: var(--secondary);
+    text-align: left; min-height: 44px;
+}
+#topicToggle:hover { text-decoration: underline; }
+#topicProgress { color: #595959; font-size: .85rem; white-space: nowrap; }
 #council .topic-arrow { color: var(--secondary); text-align: center; font-size: 1.3rem; line-height: 1; }
 #council details { margin-top: 1rem; }
 #council summary { color: var(--secondary); cursor: pointer; }
@@ -123,7 +133,7 @@ body[data-view="council_stats"] #council h2 { font-size: 1.4rem; }
         gap: .45rem .65rem;
         padding: .75rem 0;
     }
-    #council .topic-bar { grid-area: 2 / 1 / 3 / -1; height: .45rem; }
+    #topicProgress { display: none; }
     #council .topic-count, #council .topic-share { font-size: .84rem; }
     #council { padding: 1rem; }
     #council .status-date { order: 2; flex-basis: 100%; }

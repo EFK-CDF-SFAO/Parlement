@@ -12,7 +12,7 @@ Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamen
 - **Debates.** Read individual contributions from the Official Bulletin and filter them by speaker, party or session. The monitor counts speeches individually, so several entries can relate to the same object.
 - **Statistics.** Compare activity by year, party and council. Select a word in the title word cloud to open the corresponding objects. The word cloud follows the selected language and filters.
 - **Federal Council.** Filter messages by year, dossier status and topic. Search by title, excerpt, message number, audit or motion. Select a title to open the Curia Vista dossier, or follow the PDF link to the page that mentions the SFAO in your selected language. Cards also show the Federal Gazette reference and link to available audits.
-- **Federal Council statistics.** Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to update the summary and topic breakdown. Select a topic to read the matching messages for that year.
+- **Federal Council statistics.** Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to update the summary and topic breakdown. The chart shows the six most frequent topics first. Expand it to see all topics, or select a topic to read the matching messages for that year.
 - **Political finance.** The TPF label highlights potential references to transparency in political financing from 2020 onward.
 
 The [session calendar](sessions.json) starts with the 50th legislature in November 2015. The home page follows the calendar in all three languages.

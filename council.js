@@ -214,10 +214,14 @@
     }
 
     function renderTopics(rows, year) {
+        const limit = 6;
         // Each Curia Vista ID occurs at most once per message, even with three translations.
         const topics = new Map();
+        let multiple = 0;
         for (const row of rows) {
-            for (const [id, labels] of Object.entries(row.topics || {})) {
+            const entries = Object.entries(row.topics || {});
+            if (entries.length > 1) multiple++;
+            for (const [id, labels] of entries) {
                 if (!topics.has(id)) topics.set(id, {id, label: labels[lang], count: 0});
                 topics.get(id).count++;
             }
@@ -225,21 +229,50 @@
         const ranked = [...topics.values()].sort((a, b) =>
             b.count - a.count || a.label.localeCompare(b.label, lang + '-CH'));
         const chart = byId('topicChart');
+        const note = byId('topicNote');
+        const toggle = byId('topicToggle');
+        const extra = byId('extraTopics');
+        const total = ranked.length;
+        byId('topicControls').hidden = total <= limit;
+        note.hidden = !total;
+        extra.replaceChildren();
         if (!ranked.length) {
             chart.textContent = t('Aucun domaine pour cette période.', 'Keine Themen für diesen Zeitraum.',
                 'Nessuna tematica per questo periodo.');
             return;
         }
-        chart.innerHTML = ranked.map(({id, label, count}) => {
+        const n = rows.length;
+        note.textContent = n === 1 ? t('Un seul message pour cette période.',
+            'Eine Botschaft in diesem Zeitraum.', 'Un solo messaggio in questo periodo.') : t(
+            `Sur les ${n} messages mentionnant le CDF, ${multiple} ${multiple === 1 ? 'traite' : 'traitent'} de plusieurs domaines.`,
+            `Von ${n} Botschaften mit Erwähnung der EFK ${multiple === 1 ? 'behandelt eine' : 'behandeln ' + multiple} mehrere Themen.`,
+            `Dei ${n} messaggi che menzionano il CDF, ${multiple === 1 ? 'uno tratta' : multiple + ' trattano'} più tematiche.`);
+        function topicRow({id, label, count}) {
             const proportion = pct(count, rows.length);
             return `<a class="topic-row" href="${esc(listURL(year, id))}">
                 <span class="topic-name">${esc(label)}</span>
-                <span class="topic-bar" aria-hidden="true" style="width:${100 * count / ranked[0].count}%"></span>
-                <span class="topic-count"><strong>${count}</strong> / ${rows.length}</span>
+                <strong class="topic-count">${count}</strong>
                 <span class="topic-share">${proportion}</span>
                 <span aria-hidden="true" class="topic-arrow">›</span>
+                <span class="topic-track" aria-hidden="true"><span class="topic-bar" style="width:${100 * count / n}%"></span></span>
             </a>`;
-        }).join('');
+        }
+        chart.innerHTML = ranked.slice(0, limit).map(topicRow).join('');
+        extra.innerHTML = ranked.slice(limit).map(topicRow).join('');
+        function expand(open) {
+            extra.hidden = !open;
+            toggle.setAttribute('aria-expanded', String(open));
+            toggle.textContent = open
+                ? t(`Afficher les ${limit} premiers ↑`, `Nur die ersten ${limit} anzeigen ↑`, `Mostra solo le prime ${limit} ↑`)
+                : t(`Voir les ${total} domaines ↓`, `Alle ${total} Themen anzeigen ↓`, `Mostra tutte le ${total} tematiche ↓`);
+            byId('topicProgress').textContent = [open ? total : limit, t('sur', 'von', 'su'), total].join(' ');
+        }
+        expand(false);
+        toggle.onclick = event => {
+            expand(extra.hidden);
+            if (extra.hidden) byId('topicTitle').scrollIntoView({block: 'nearest'});
+            else if (event.detail === 0) extra.firstElementChild.focus();
+        };
     }
 
     function showStats(data, yearOptions, initialYear, period) {
@@ -282,11 +315,13 @@
                     <label>${t('Année','Jahr','Anno')} <select id="topicYear">${yearOptions}</select></label>
                 </div>
             </div>
-            <p class="hint topic-note">${t(
-                'Sélectionnez un domaine pour lire les messages. Un message peut relever de plusieurs domaines.',
-                'Wählen Sie ein Thema, um die Botschaften zu lesen. Eine Botschaft kann mehrere Themen behandeln.',
-                'Seleziona una tematica per leggere i messaggi. Un messaggio può riguardare più tematiche.')}</p>
+            <p id="topicNote" class="hint topic-note"></p>
             <div id="topicChart"></div>
+            <div id="extraTopics" hidden></div>
+            <div id="topicControls" hidden>
+                <button type="button" id="topicToggle" aria-expanded="false" aria-controls="extraTopics"></button>
+                <span id="topicProgress" role="status"></span>
+            </div>
         </section>
         <details class="stat-card">
             <summary>${t('Sources et méthode','Quellen und Methode','Fonti e metodo')}</summary>
@@ -303,11 +338,15 @@
         const year = byId('year'), topicYear = byId('topicYear'), metric = byId('metric');
         year.value = initialYear;
         if (params.get('metric') === 'share') metric.value = 'share';
+        let renderedYear;
         function render() {
             const y = year.value;
             const rows = data.messages.filter(r => !y || yearOf(r) === y);
-            topicYear.value = y;
-            renderTopics(rows, y);
+            if (renderedYear !== y) {
+                renderedYear = y;
+                topicYear.value = y;
+                renderTopics(rows, y);
+            }
             const total = y ? data.reviewedByYear[y] : annual.reduce((sum, a) => sum + a.total, 0);
             const audits = new Set(rows.flatMap(r => r.audits.map(a => a.number)));
             function tile(value, label, linked = false) {
