@@ -94,7 +94,7 @@
         const pdf = new URL(report ? row.versions[edition].passages[0].url : v.pdf);
         if (!report) pdf.hash = 'page=' + v.page;
         const page = pdf.hash.match(/^#page=([1-9]\d*)$/)?.[1];
-        if (!page || !/^https:\/\/(fedlex\.data\.admin|www\.parlament|www\.(?:bsv|bag|newsd|efd|efv|bakom|bk)\.admin)\.ch\//.test(pdf.href)) {
+        if (!page || !/^https:\/\/(fedlex\.data\.admin|www\.sem\.admin|backend\.bag\.admin|www\.parlament|www\.(?:bsv|bag|newsd|efd|efv|bakom|bk)\.admin)\.ch\//.test(pdf.href)) {
             throw new Error('Invalid Federal Council reference');
         }
         const type = report ? t('Rapport','Bericht','Rapporto') : t('Message','Botschaft','Messaggio');
