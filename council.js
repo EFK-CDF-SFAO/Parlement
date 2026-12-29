@@ -12,6 +12,7 @@
     const message = t('Message', 'Botschaft', 'Messaggio');
     const messages = t('Messages', 'Botschaften', 'Messaggi');
     const pageLabel = t('p.', 'S.', 'pag.');
+    const pageLinkLabel = (label, page) => label + ' (' + pageLabel + page + ')';
     const allYears = t('Toutes les années', 'Alle Jahre', 'Tutti gli anni');
     const motion = t('Motion', 'Motion', 'Mozione');
     const statusLabel = t('État du dossier', 'Stand der Beratungen', 'Stato delle deliberazioni');
@@ -109,7 +110,7 @@
             </div>
             <blockquote>${excerpt}</blockquote>
             <div class="links">
-                ${external(pdf(v,v.page), 'PDF · ' + pageLabel + ' ' + v.page)}
+                ${external(pdf(v, v.page), pageLinkLabel(message, v.page))}
                 ${external(parliament(row.id), 'Curia Vista')}
                 ${audits.join(' ')}
             </div>
@@ -138,7 +139,7 @@
         function passage(x) {
             const page = new URL(x.url).hash.match(/^#page=([1-9]\d*)$/)[1];
             const volume = x.vol ? ' · ' + t('vol.', 'Bd.', 'vol.') + ' ' + x.vol : '';
-            const links = [external(x.url, label + volume + ' (' + pageLabel + page + ')')];
+            const links = [external(x.url, pageLinkLabel(label + volume, page))];
             for (const id of x.businesses) {
                 const name = x.businesses.length === 1 ? 'Curia Vista' : 'Curia Vista ' + id;
                 links.push(external(parliament(id), name));
