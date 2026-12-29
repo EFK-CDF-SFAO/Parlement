@@ -12,6 +12,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="session-animation.css">
+    <link rel="stylesheet" href="home-feed.css">
 </head>
 <body>
     <header>
@@ -124,6 +125,14 @@
             </div>
             <a href="debates_de.html" id="btnViewDebates" class="btn-view-all">Alle Debatten anzeigen →</a>
         </section>
+
+        <section class="home-section">
+            <h2>🏛️ Botschaften des Bundesrates</h2>
+            <div id="messageList" class="home-cards">
+                <p>Laden…</p>
+            </div>
+            <a href="council_de.html" class="btn-view-all">Alle Botschaften anzeigen →</a>
+        </section>
     </main>
 
     <footer>
@@ -135,7 +144,8 @@
     </footer>
 
     <button id="scrollTopBtn" class="scroll-top-btn" title="Nach oben">↑</button>
-    <script src="home_de.js"></script>
+    <script src="home_de.js?v=2"></script>
+    <script src="home-feed.js"></script>
     <script>
         const scrollBtn = document.getElementById('scrollTopBtn');
         window.addEventListener('scroll', () => {

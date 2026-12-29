@@ -13,6 +13,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="session-animation.css">
+    <link rel="stylesheet" href="home-feed.css">
 </head>
 <body>
     <header>
@@ -138,6 +139,14 @@
             </div>
             <a href="debates.html" id="btnViewDebates" class="btn-view-all">Voir tous les débats →</a>
         </section>
+
+        <section class="home-section">
+            <h2>🏛️ Messages du Conseil fédéral</h2>
+            <div id="messageList" class="home-cards">
+                <p>Chargement…</p>
+            </div>
+            <a href="council.html" class="btn-view-all">Voir tous les messages →</a>
+        </section>
     </main>
 
     <footer>
@@ -149,7 +158,8 @@
     </footer>
 
     <button id="scrollTopBtn" class="scroll-top-btn" title="Retour en haut">↑</button>
-    <script src="home.js"></script>
+    <script src="home.js?v=2"></script>
+    <script src="home-feed.js"></script>
     <script>
         if ('serviceWorker' in navigator) {
             navigator.serviceWorker.register('./sw.js')

@@ -132,96 +132,7 @@ function getMentionEmojis(mention) {
     }
 }
 
-// Initialize
-document.addEventListener('DOMContentLoaded', init);
-
-async function init() {
-    try {
-        // Load sessions data
-        const sessionsResponse = await fetch(SESSIONS_URL);
-        const sessionsJson = await sessionsResponse.json();
-        
-        // Vérifier si une session est active
-        const activeSession = getActiveSession(sessionsJson.sessions);
-        
-        if (isNationalDay()) {
-            showNationalDayBanner('Bonne fête nationale !', '1er août ' + new Date().getFullYear());
-            document.getElementById('sessionAnimation').style.display = 'none';
-            document.getElementById('heroBanner').style.display = 'none';
-        } else if (activeSession) {
-            // Session active : afficher l'animation
-            showSessionAnimation(activeSession);
-        } else {
-            // Pas de session active : afficher le résumé classique
-            document.getElementById('heroBanner').style.display = 'block';
-            document.getElementById('sessionAnimation').style.display = 'none';
-        }
-        
-        // Déterminer la session à afficher (dernière session terminée ou active)
-        const currentSession = activeSession || getCurrentSession(sessionsJson.sessions);
-        
-        // Load objects data
-        const objectsResponse = await fetch(DATA_URL);
-        const objectsJson = await objectsResponse.json();
-        
-        // Display session summary ou message session active
-        const newIds = objectsJson.meta?.new_ids || '';
-        
-        if (activeSession) {
-            // Session active: afficher les nouveaux objets déposés
-            displayNewObjectsDuringSession(objectsJson.items, newIds, activeSession);
-            // Cacher le texte de résumé et la légende verte
-            const summaryText = document.getElementById('summaryText');
-            if (summaryText) summaryText.style.display = 'none';
-            const legendHint = document.querySelector('.legend-hint');
-            if (legendHint) legendHint.style.display = 'none';
-        } else {
-            // Hors session: affichage normal
-            const summary = objectsJson.session_summary;
-            const summaryMatchesSession = !currentSession || !summary || 
-                currentSession.id === summary.session_id;
-            
-            if (summaryMatchesSession && summary && summary.interventions) {
-                displaySessionSummary(summary, currentSession);
-                displayObjectsList(summary, newIds, objectsJson.items, currentSession);
-            } else {
-                // Pas de résumé valide: afficher les derniers objets mis à jour
-                displayLatestUpdatedTitle();
-                displayLatestUpdatedObjects(objectsJson.items);
-            }
-        }
-        
-        // Load debates data (session active et hors session)
-        const debatesResponse = await fetch(DEBATES_URL);
-        const debatesJson = await debatesResponse.json();
-        displayDebatesSummary(debatesJson, currentSession);
-        
-    } catch (error) {
-        console.error('Error loading data:', error);
-    }
-}
-
-// Vérifier si une session est actuellement active (du premier jour 12h jusqu'au dernier jour 12h)
-function getActiveSession(sessions) {
-    const now = new Date();
-    
-    for (const session of sessions) {
-        const startDate = new Date(session.start);
-        startDate.setHours(12, 0, 0, 0); // Début à 12h le premier jour
-        
-        const endDate = new Date(session.end);
-        endDate.setHours(12, 0, 0, 0); // Fin à 12h le dernier jour
-        
-        // Si on est entre le premier jour 12h et le dernier jour 12h
-        if (now >= startDate && now <= endDate) {
-            return session;
-        }
-    }
-    
-    return null;
-}
-
-// Afficher l'animation de session
+// Home page orchestration and session dates are shared in home-feed.js.
 function showSessionAnimation(session) {
     const container = document.getElementById('sessionAnimation');
     const heroBanner = document.getElementById('heroBanner');
@@ -444,48 +355,6 @@ function updateSessionSky() {
     gererBullesSession();
 }
 
-// Déterminer la dernière session terminée (afficher jusqu'au vendredi 9h de fin de session suivante)
-function getCurrentSession(sessions) {
-    const now = new Date();
-    
-    // Trier les sessions par date de début
-    const sortedSessions = sessions
-        .sort((a, b) => new Date(a.start) - new Date(b.start));
-    
-    // Trouver la dernière session terminée
-    let lastEndedSession = null;
-    let nextSession = null;
-    
-    for (let i = 0; i < sortedSessions.length; i++) {
-        const session = sortedSessions[i];
-        const endDate = new Date(session.end);
-        
-        // Calculer le vendredi 9h après la fin de session (dernier jour + 9h)
-        const displayUntil = new Date(endDate);
-        displayUntil.setHours(9, 0, 0, 0);
-        
-        // Si la session suivante existe, afficher jusqu'au début de celle-ci
-        if (i + 1 < sortedSessions.length) {
-            const nextStart = new Date(sortedSessions[i + 1].start);
-            if (now < nextStart && now >= displayUntil) {
-                lastEndedSession = session;
-                nextSession = sortedSessions[i + 1];
-                break;
-            }
-        }
-        
-        // Si on est après la fin de cette session
-        if (now >= endDate) {
-            lastEndedSession = session;
-            if (i + 1 < sortedSessions.length) {
-                nextSession = sortedSessions[i + 1];
-            }
-        }
-    }
-    
-    return lastEndedSession;
-}
-
 function formatDate(dateStr) {
     const date = new Date(dateStr);
     const day = String(date.getDate()).padStart(2, '0');
@@ -533,7 +402,7 @@ function displayLatestUpdatedTitle() {
     }
 }
 
-function displayLatestUpdatedObjects(allItems) {
+function displayLatestUpdatedObjects(allItems, dateLabel) {
     const container = document.getElementById('objectsList');
     if (!container || !allItems || allItems.length === 0) return;
     
@@ -544,8 +413,7 @@ function displayLatestUpdatedObjects(allItems) {
         return dateB.localeCompare(dateA);
     });
     
-    // Limiter à 3 objets maximum
-    const objectsToShow = sorted.slice(0, 3);
+    const objectsToShow = sorted.slice(0, dateLabel ? 6 : 3);
     
     // Bande verte si mis à jour dans les 4 derniers jours
     const now = new Date();
@@ -573,6 +441,7 @@ function displayLatestUpdatedObjects(allItems) {
                     ${getTPFBadgeHome(item)}
                     <span class="card-id">${item.shortId}</span>
                 </div>
+                ${dateLabel ? dateLabel(item) : ''}
                 <div class="card-title">${displayTitle}</div>
                 ${langWarning}
                 <div class="card-footer">
@@ -861,7 +730,7 @@ function displayObjectsList(summary, newIds = [], allItems = [], currentSession 
     container.innerHTML = html;
 }
 
-function displayDebatesSummary(debatesData, currentSession) {
+function displayDebatesSummary(debatesData, currentSession, dateLabel) {
     const container = document.getElementById('debatesSummary');
     if (!container) return 0;
     
@@ -893,8 +762,7 @@ function displayDebatesSummary(debatesData, currentSession) {
             return (b.sort_order || 0) - (a.sort_order || 0);
         });
         
-        // Afficher 6 débats (desktop) ou 3 débats (mobile)
-        const maxDebates = window.innerWidth <= 768 ? 3 : 6;
+        const maxDebates = currentSession && window.innerWidth <= 768 ? 3 : 6;
         const latestDebates = sessionDebates.slice(0, maxDebates);
         const newDebateIds = debatesData.new_ids || [];
         
@@ -922,6 +790,7 @@ function displayDebatesSummary(debatesData, currentSession) {
                         ${getTPFBadgeDebateHome(debate)}
                         <span class="card-id">${businessNumber}</span>
                     </div>
+                    ${dateLabel ? dateLabel(debate) : ''}
                     <div class="card-title">${title}</div>
                     <div class="card-footer">
                         <span class="card-author">${debate.speaker}</span>

@@ -15,7 +15,13 @@ Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamen
 - **Federal Council statistics.** Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to update the summary and topic breakdown. Select a topic to read the matching messages for that year.
 - **Political finance.** The TPF label highlights potential references to transparency in political financing from 2020 onward.
 
-The [session calendar](sessions.json) starts with the 50th legislature in November 2015. During a session, the home page displays a pixel-art Federal Palace and highlights newly submitted objects.
+The [session calendar](sessions.json) starts with the 50th legislature in November 2015. The home page follows the calendar in all three languages.
+
+- **In session.** The animated Federal Palace appears alongside newly submitted objects and recent debates.
+- **After a session.** The session recap stays on the home page for up to 14 days after the session closes. A new session takes priority.
+- **Between sessions.** The page shows up to six objects submitted or updated in the last 14 days and up to six speeches delivered during the same period.
+
+All three views end with up to three Federal Council messages dated less than one calendar month ago. Each card opens the Fedlex PDF in the selected language at the page mentioning the SFAO. A pixel-text notice indicates an empty period. The archive links remain available.
 
 <details>
 <summary>View a screenshot of the public site</summary>
