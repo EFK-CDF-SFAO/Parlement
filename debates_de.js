@@ -588,7 +588,8 @@ function applyFilters() {
             
             // Suche mit Wortgrenzen und zweisprachigen Synonymen
             const searchTerms = getSearchTerms(searchTerm);
-            const found = searchTerms.some(term => searchWholeWord(searchFields, term));
+            const searchable = auditNumbers.searchable(searchFields);
+            const found = searchTerms.some(term => searchWholeWord(searchable, term));
             if (!found) {
                 return false;
             }
@@ -715,7 +716,7 @@ function formatDate(dateStr) {
 
 function highlightEFK(text, searchTerm = '') {
     // Nettoyer les bugs de mise en forme - supprimer tout entre crochets
-    let result = text
+    let result = auditNumbers.text(text)
         .replace(/\[[^\]]*\]/g, ' ')
         .replace(/\(NB\)/gi, ' ')
         .replace(/\(AB\)/gi, ' ')
@@ -735,7 +736,7 @@ function highlightEFK(text, searchTerm = '') {
     
     // Suchbegriff und zweisprachige Synonyme hervorheben
     if (searchTerm && searchTerm.length >= 2) {
-        const searchTerms = getSearchTerms(searchTerm);
+        const searchTerms = getSearchTerms(auditNumbers.format(searchTerm));
         searchTerms.forEach(term => {
             const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
             const searchRegex = new RegExp(`(${escapedTerm})`, 'gi');
@@ -780,7 +781,7 @@ function createCard(item, searchTerm = '') {
         : `<span class="card-id">${item.business_number || ''}</span>`;
     
     // Titre avec lien bulletin (intervention) - toujours en allemand pour la page DE
-    const businessTitle = item.business_title_de || item.business_title || '';
+    const businessTitle = auditNumbers.text(item.business_title_de || item.business_title || '');
     const businessTitleLink = (businessTitle && bulletinUrl)
         ? `<a href="${bulletinUrl}" target="_blank" title="Vollständige Intervention ansehen">${businessTitle}</a>`
         : businessTitle;

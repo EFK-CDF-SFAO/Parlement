@@ -160,6 +160,7 @@
         </section>
     </main>
 
+    <script src="audit-numbers.js"></script>
     <script>
         const councilLabels = {
             'N': 'Conseil national',
@@ -243,7 +244,7 @@
         }
         
         function highlightCDF(text) {
-            let result = text
+            let result = auditNumbers.text(text)
                 .replace(/\[[^\]]*\]/g, ' ')
                 .replace(/\s+/g, ' ')
                 .trim();
@@ -275,7 +276,7 @@
                     rapportBadge = `
                         <a href="${rapportUrl}" target="_blank" class="rapport-badge" title="Rapport CDF mentionné directement">
                             <span class="pa-icon">📋</span>
-                            PA ${paNum}
+                            PA ${auditNumbers.format(paNum)}
                         </a>
                     `;
                 } else if (match.type === 'office' && rapport) {
@@ -286,7 +287,7 @@
                     rapportBadge = `
                         <a href="${rapportUrl}" target="_blank" class="rapport-badge" style="background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%);" title="Rapport CDF identifié par office (${match.rapport_office})">
                             <span class="pa-icon">📋</span>
-                            PA ${paNum}
+                            PA ${auditNumbers.format(paNum)}
                         </a>
                     `;
                     
@@ -308,7 +309,7 @@
                     rapportBadge = `
                         <a href="${rapportUrl}" target="_blank" class="rapport-badge" title="Rapport CDF potentiel (score ${score})">
                             <span class="pa-icon">📋</span>
-                            PA ${paNum}
+                            PA ${auditNumbers.format(paNum)}
                             <span class="match-score">~${score}</span>
                         </a>
                     `;

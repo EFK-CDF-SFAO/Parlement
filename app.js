@@ -78,7 +78,7 @@ function getRapportBadgeHtml(shortId) {
     if (!shortId) return '';
     const rapport = businessRapportsMap[shortId];
     if (!rapport) return '';
-    const pa = rapport.pa ? `PA ${rapport.pa}` : 'Rapport CDF';
+    const pa = rapport.pa ? `PA ${auditNumbers.format(rapport.pa)}` : 'Rapport CDF';
     const tooltip = rapport.title || 'Rapport du CDF lié';
     return `<a href="${rapport.url}" target="_blank" class="card-rapport" title="${tooltip}" onclick="event.stopPropagation();">📄 ${pa}</a>`;
 }
@@ -625,7 +625,7 @@ function applyFilters() {
                 ].filter(Boolean).join(' ');
             }
             
-            if (!searchWholeWord(searchFields, searchTerm)) {
+            if (!searchWholeWord(auditNumbers.searchable(searchFields, searchInTitle ? null : businessRapportsMap[item.shortId]?.pa), searchTerm)) {
                 return false;
             }
         }
@@ -917,7 +917,7 @@ function isRecentlyUpdated(dateStr, days) {
 
 function createCard(item, searchTerm) {
     const { displayTitle, langWarning } = objectTitle(item);
-    const title = highlightText(displayTitle, searchTerm);
+    const title = highlightText(auditNumbers.text(displayTitle), searchTerm);
 
     const authorName = translateAuthor(item.author || '');
     const partyFR = translateParty(item.party || '');
@@ -958,7 +958,7 @@ function createCard(item, searchTerm) {
                     <span class="badge badge-council">${item.council === 'NR' ? 'CN' : 'CE'}</span>
                     <span class="badge badge-mention" title="${mentionData.tooltip}">${mentionData.emojis}</span>
                     ${getTPFBadge(item)}
-                    ${getRapportBadgeHtml(shortId)}
+                    ${getRapportBadgeHtml(item.shortId)}
                 </div>
             </div>
             <h3 class="card-title">

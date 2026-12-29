@@ -110,7 +110,7 @@
             <div class="card-footer"><span class="card-author"></span><time></time></div>
             <span class="sr-only"></span>`;
         card.querySelector('.card-id').textContent = report ? v.reference : row.id + ' (' + v.reference + ')';
-        card.querySelector('.card-title').textContent = v.title;
+        card.querySelector('.card-title').textContent = auditNumbers.text(v.title);
         card.querySelector('.card-author').textContent = report
             ? type + (edition === lang ? '' : ' (' + edition.toUpperCase() + ')')
             : type + (v.status ? ' · ' + v.status : '');

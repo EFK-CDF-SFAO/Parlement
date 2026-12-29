@@ -313,6 +313,7 @@
         <div class="matches-grid" id="matchesGrid" style="display: none;"></div>
     </div>
     
+    <script src="audit-numbers.js"></script>
     <script>
         let matchesData = null;
         let rapportsData = null;
@@ -441,13 +442,13 @@
                                 <div class="match-speaker">${m.speaker || m.object_id}</div>
                                 <div class="match-object">${m.business_number || m.title?.substring(0, 50) + '...'}</div>
                             </div>
-                            <span class="badge badge-pa">PA ${m.pa_numbers?.join(', ')}</span>
+                            <span class="badge badge-pa">PA ${m.pa_numbers?.map(auditNumbers.format).join(', ')}</span>
                         </div>
                         <div class="match-body">
                             <div class="match-section">
                                 <div class="match-section-title">Numéro PA trouvé</div>
                                 <div class="keywords">
-                                    ${m.pa_numbers.map(pa => `<span class="keyword">PA ${pa}</span>`).join('')}
+                                    ${m.pa_numbers.map(pa => `<span class="keyword">PA ${auditNumbers.format(pa)}</span>`).join('')}
                                 </div>
                             </div>
                         </div>

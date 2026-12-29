@@ -577,7 +577,8 @@ function applyFilters() {
             ].filter(Boolean).join(' ');
             
             const searchTerms = getSearchTerms(searchTerm);
-            const found = searchTerms.some(term => searchWholeWord(searchFields, term));
+            const searchable = auditNumbers.searchable(searchFields);
+            const found = searchTerms.some(term => searchWholeWord(searchable, term));
             if (!found) {
                 return false;
             }
@@ -701,7 +702,7 @@ function formatDate(dateStr) {
 }
 
 function highlightCDF(text, searchTerm = '') {
-    let result = text
+    let result = auditNumbers.text(text)
         .replace(/\[[^\]]*\]/g, ' ')
         .replace(/\(NB\)/gi, ' ')
         .replace(/\(AB\)/gi, ' ')
@@ -719,7 +720,7 @@ function highlightCDF(text, searchTerm = '') {
     result = result.replace(/Finanzkontrolle/gi, '<mark class="highlight">$&</mark>');
     
     if (searchTerm && searchTerm.length >= 2) {
-        const searchTerms = getSearchTerms(searchTerm);
+        const searchTerms = getSearchTerms(auditNumbers.format(searchTerm));
         searchTerms.forEach(term => {
             const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
             const searchRegex = new RegExp(`(${escapedTerm})`, 'gi');
@@ -760,7 +761,7 @@ function createCard(item, searchTerm = '') {
         ? `<a href="${curiaVistaUrl}" target="_blank" class="card-id" title="Vedere l'oggetto su Curia Vista">${item.business_number}</a>`
         : `<span class="card-id">${item.business_number || ''}</span>`;
     
-    const businessTitle = item.business_title_fr || item.business_title || '';
+    const businessTitle = auditNumbers.text(item.business_title_fr || item.business_title || '');
     const businessTitleLink = (businessTitle && bulletinUrl)
         ? `<a href="${bulletinUrl}" target="_blank" title="Vedere l'intervento completo">${businessTitle}</a>`
         : businessTitle;

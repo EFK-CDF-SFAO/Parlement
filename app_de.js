@@ -573,7 +573,7 @@ function applyFilters() {
                 ].filter(Boolean).join(' ');
             }
             
-            if (!searchWholeWord(searchFields, searchTerm)) {
+            if (!searchWholeWord(auditNumbers.searchable(searchFields), searchTerm)) {
                 return false;
             }
         }
@@ -842,7 +842,7 @@ function isRecentlyUpdated(dateStr, days) {
 
 function createCard(item, searchTerm) {
     const { displayTitle, langWarning } = objectTitle(item);
-    const title = highlightText(displayTitle, searchTerm);
+    const title = highlightText(auditNumbers.text(displayTitle), searchTerm);
 
     const authorName = translateAuthor(item.author || '');
     const partyDE = translateParty(item.party || '');

@@ -59,7 +59,7 @@ function objectTitle(item, summary = {}) {
         const title = [item?.[field], summary[field]].find(value => !isTitleMissing(value));
         if (title) {
             const langWarning = label ? `<span class="lang-warning">🌐 ${label}</span>` : '';
-            return { displayTitle: title, langWarning };
+            return { displayTitle: auditNumbers.text(title), langWarning };
         }
     }
     return { displayTitle: 'Titolo segue', langWarning: '' };
@@ -775,7 +775,7 @@ function displayDebatesSummary(debatesData, currentSession, dateLabel) {
                         <span class="card-id">${businessNumber}</span>
                     </div>
                     ${dateLabel ? dateLabel(debate) : ''}
-                    <div class="card-title">${title}</div>
+                    <div class="card-title">${auditNumbers.text(title)}</div>
                     <div class="card-footer">
                         <span class="card-author">${debate.speaker}</span>
                         <span class="card-party" style="background: ${partyColor};">${party}</span>

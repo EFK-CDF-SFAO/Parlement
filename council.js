@@ -79,9 +79,9 @@
     function card(row) {
         const v = row.versions[lang];
         const domains = Object.values(row.topics || {}).map(topic => topic[lang]).join(' · ');
-        const excerpt = esc(v.excerpt).replace(/Contrôle fédéral de[s]? finances|Eidgenössische[snrm]? Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)(?![a-z])/gi, '<mark>$&</mark>');
+        const excerpt = esc(auditNumbers.text(v.excerpt)).replace(/Contrôle fédéral de[s]? finances|Eidgenössische[snrm]? Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)(?![a-z])/gi, '<mark>$&</mark>');
         const audits = row.audits.map(a => {
-            const label = t('Audit','Prüfung','Verifica') + ' ' + a.number;
+            const label = t('Audit','Prüfung','Verifica') + ' ' + auditNumbers.format(a.number);
             const url = a.urls?.[lang] || a.url;
             return url ? external(url, label) : `<span>${esc(label)}</span>`;
         });
@@ -101,7 +101,7 @@
                     </span>
                 </div>
             </div>
-            <h3 class="card-title">${external(parliament(row.id), v.title)}</h3>
+            <h3 class="card-title">${external(parliament(row.id), auditNumbers.text(v.title))}</h3>
             <div class="card-meta">
                 <span>🏛️ ${council}</span><time datetime="${esc(row.date)}">${date(row.date)}</time>
                 ${domains ? `<span class="card-topics">${esc(domains)}</span>` : ''}
@@ -124,8 +124,6 @@
         return 'reports' + suffix + '.html' + (year ? '?year=' + year : '');
     }
 
-    const auditLabel = id => String(id).replace(/^(\d{2})(\d{3})$/, '$1.$2');
-
     // Keep the document, its excerpt and the page number in the same language.
     function reportCard(row, audits) {
         const v = row.versions[lang];
@@ -146,11 +144,11 @@
                 links.push(external(parliament(id), name));
             }
             for (const id of x.audits) {
-                if (audits[id]) links.push(external(audits[id], t('Audit ', 'Prüfung ', 'Verifica ') + auditLabel(id)));
+                if (audits[id]) links.push(external(audits[id], t('Audit ', 'Prüfung ', 'Verifica ') + auditNumbers.format(id)));
             }
-            const quote = esc(x.quote).replace(/Contrôle fédéral des finances|Eidg(?:enössische[nsrm]?|\.) Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)\b/gi, '<mark>$&</mark>');
+            const quote = esc(auditNumbers.text(x.quote)).replace(/Contrôle fédéral des finances|Eidg(?:enössische[nsrm]?|\.) Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)\b/gi, '<mark>$&</mark>');
             const context = edition === lang ? x.note : label;
-            return `${context ? `<p class="report-note">${esc(context)}</p>` : ''}
+            return `${context ? `<p class="report-note">${esc(auditNumbers.text(context))}</p>` : ''}
                 <blockquote lang="${edition}">${quote}</blockquote>
                 <div class="links">${links.join(' ')}</div>`;
         }
@@ -159,7 +157,7 @@
                 <span class="card-id">${esc(v.reference)}</span>
                 <span class="badge badge-type report-badge">${report}</span>
             </div>
-            <h3 class="card-title">${external(first.url, v.title)}</h3>
+            <h3 class="card-title">${external(first.url, auditNumbers.text(v.title))}</h3>
             <div class="card-meta"><span>🏛️ ${council}</span>
                 <time datetime="${esc(row.date)}">${date(row.date)}</time><span>${esc(v.source)}</span>
             </div>
@@ -171,7 +169,7 @@
     function reportSearch(row) {
         return [date(row.date), ...Object.values(row.versions).flatMap(v =>
             [v.title, v.reference, v.source, ...(v.passages || []).flatMap(x =>
-                [x.note, x.quote, ...x.businesses, ...x.audits, ...x.audits.map(auditLabel)])])].join(' ');
+                [x.note, x.quote, ...x.businesses, ...x.audits, ...x.audits.map(auditNumbers.format)])])].join(' ');
     }
 
     function showList(data, yearOptions, initialYear, period) {
@@ -227,12 +225,12 @@
         let page = Math.max(1, parseInt(params.get('page'), 10) || 1);
         // Keep searches valid across language switches.
         const index = reportView
-            ? data.reports.map(row => ({row, text: fold(reportSearch(row))}))
+            ? data.reports.map(row => ({row, text: fold(auditNumbers.searchable(reportSearch(row)))}))
             : data.messages.map(row => ({
-            row, text: fold([row.id, date(row.date), ...row.audits.map(a => a.number),
+            row, text: fold(auditNumbers.searchable([row.id, date(row.date), ...row.audits.flatMap(a => [a.number, auditNumbers.format(a.number)]),
                 ...Object.values(row.topics || {}).flatMap(labels => Object.values(labels)),
                 ...row.motions.map(m => m.number), ...Object.values(row.versions)
-                    .flatMap(v => [v.title, v.reference, v.excerpt, v.status])].join(' '))
+                    .flatMap(v => [v.title, v.reference, v.excerpt, v.status])].join(' ')))
         }));
         function draw() {
             const words = fold(input.value.trim()).split(/\s+/);

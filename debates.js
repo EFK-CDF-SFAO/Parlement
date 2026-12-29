@@ -636,7 +636,8 @@ function applyFilters() {
             
             // Recherche par mot entier avec synonymes bilingues
             const searchTerms = getSearchTerms(searchTerm);
-            const found = searchTerms.some(term => searchWholeWord(searchFields, term));
+            const searchable = auditNumbers.searchable(searchFields, businessRapportsMap[item.business_number]?.pa);
+            const found = searchTerms.some(term => searchWholeWord(searchable, term));
             if (!found) {
                 return false;
             }
@@ -765,7 +766,7 @@ function formatDate(dateStr) {
 
 function highlightCDF(text, searchTerm = '') {
     // Nettoyer les bugs de mise en forme - supprimer tout entre crochets
-    let result = text
+    let result = auditNumbers.text(text)
         .replace(/\[[^\]]*\]/g, ' ')
         .replace(/\(NB\)/gi, ' ')
         .replace(/\(AB\)/gi, ' ')
@@ -785,7 +786,7 @@ function highlightCDF(text, searchTerm = '') {
     
     // Surligner le terme de recherche et ses synonymes bilingues
     if (searchTerm && searchTerm.length >= 2) {
-        const searchTerms = getSearchTerms(searchTerm);
+        const searchTerms = getSearchTerms(auditNumbers.format(searchTerm));
         searchTerms.forEach(term => {
             const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
             const searchRegex = new RegExp(`(${escapedTerm})`, 'gi');
@@ -830,7 +831,7 @@ function createCard(item, searchTerm = '') {
         : `<span class="card-id">${item.business_number || ''}</span>`;
     
     // Titre avec lien bulletin (intervention) - toujours en français pour la page FR
-    const businessTitle = item.business_title_fr || item.business_title || '';
+    const businessTitle = auditNumbers.text(item.business_title_fr || item.business_title || '');
     const businessTitleLink = (businessTitle && bulletinUrl)
         ? `<a href="${bulletinUrl}" target="_blank" title="Voir l'intervention complète">${businessTitle}</a>`
         : businessTitle;
@@ -975,7 +976,7 @@ function getRapportBadgeHtml(businessNumber) {
     const rapport = businessRapportsMap[businessNumber];
     if (!rapport) return '';
     
-    const pa = rapport.pa ? `PA ${rapport.pa}` : 'Rapport CDF';
+    const pa = rapport.pa ? `PA ${auditNumbers.format(rapport.pa)}` : 'Rapport CDF';
     const tooltip = rapport.title || 'Rapport du CDF lié';
     
     return `<a href="${rapport.url}" target="_blank" class="card-rapport" title="${tooltip}" onclick="event.stopPropagation();">📄 ${pa}</a>`;
