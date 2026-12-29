@@ -1,185 +1,130 @@
-<h1 align="center">🏛️ SFAO Parliament Monitor</h1>
+# SFAO Parliament Monitor
 
-<p align="center">
-  <strong>Parliamentary monitoring tool for the Swiss Federal Audit Office</strong>
-</p>
+Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamentary business and plenary debates. The public site is available in French, German and Italian.
 
-<p align="center">
-  <a href="https://efk-cdf-sfao.github.io/Parlement/">
-    <img src="https://img.shields.io/badge/🌐_Website-Open-EA5A4F?style=for-the-badge" alt="Website">
-  </a>
-  <img src="https://img.shields.io/badge/Objects-348+-003399?style=for-the-badge" alt="Objects">
-  <img src="https://img.shields.io/badge/Debates-729+-003399?style=for-the-badge" alt="Debates">
-  <img src="https://img.shields.io/badge/Languages-FR_DE_IT-gray?style=for-the-badge" alt="Languages">
-</p>
+**Open the monitor** · [Français](https://efk-cdf-sfao.github.io/Parlement/home.html) · [Deutsch](https://efk-cdf-sfao.github.io/Parlement/home_de.html) · [Italiano](https://efk-cdf-sfao.github.io/Parlement/home_it.html)
 
-<br>
+[Parliamentary objects](https://efk-cdf-sfao.github.io/Parlement/objects.html) · [Debates](https://efk-cdf-sfao.github.io/Parlement/debates.html) · [Statistics](https://efk-cdf-sfao.github.io/Parlement/stats.html) · [Download the data](#published-data)
 
-<p align="center">
-  <img width="1032" height="1194" alt="CDF_Parlement" src="https://github.com/user-attachments/assets/b0748c06-6318-47c2-b879-8b135a524841" />
-</p>
+## What you can explore
 
----
+- **Parliamentary objects.** Search motions, postulates, interpellations and questions. Filter by council, party, department, topic, legislature or session. See whether the author, the Federal Council or both mentioned the SFAO.
+- **Debates.** Read individual contributions from the Official Bulletin and filter them by speaker, party or session. The monitor counts speeches individually, so several entries can relate to the same object.
+- **Statistics.** Compare activity by year, party and council. Select a word in the title word cloud to open the corresponding objects. The word cloud follows the selected language and filters.
+- **Political finance.** The TPF label highlights potential references to transparency in political financing from 2020 onward.
 
-## ✨ Features
+The [session calendar](sessions.json) starts with the 50th legislature in November 2015. During a session, the home page displays a pixel-art Federal Palace and highlights newly submitted objects.
 
-| 📊 **Parliamentary Objects** | 🎤 **Debates** | 📈 **Statistics** |
-|:---:|:---:|:---:|
-| Motions, postulates, interpellations, questions | Plenary session transcripts | Analysis by year, party, council |
-| Full-text search | Speaker and party filters | Interactive charts |
-| Advanced filters (themes, department, session) | Full intervention text | Export options |
+<details>
+<summary>View a screenshot of the public site</summary>
 
-### 🔎 SFAO Mention Detection
-The core of the tool: it identifies every parliamentary object that mentions the Swiss Federal Audit Office (SFAO / CDF / EFK).
-- **Strict regex matching** on the full name and the official acronym (FR `CDF`, DE `EFK`, IT `CDF`) across title, submitted text, reason and Federal Council response
-- **False-positive filtering**: excludes lookalikes such as the Finance Committee (`CdF`) or the Committee on Enforced Disappearances
-- **Mention source** shown via emoji on each card: author (🧑), Federal Council (🏛️), or both
+![SFAO Parliament Monitor public interface](https://github.com/user-attachments/assets/b0748c06-6318-47c2-b879-8b135a524841)
 
-### 🏛️ Commission Objects
-Objects submitted by parliamentary committees have no session (`SubmissionSession = null`) and are therefore invisible to the standard session-based search.
-- Retrieved via `Committee` + `BusinessRole` (Role = 7) by committee number
-- Author displayed as the committee acronym only (e.g. `CSSS-E`)
-- A **safety net** guarantees the persistence of specific mandatory commission objects on every run
+</details>
 
-### 🏷️ Thematic Labels
-- **TPF** (Transparency of Political Financing): automatic detection of items related to campaign financing, party funding, and political transparency
-- Keyword-based regex matching on titles and texts (FR/DE/IT)
-- Displayed as badges on object and debate cards (homepage, objects, debates)
-- Available as a filter in the tags dropdown
-- Only applies to items from 2020 onwards
+<details>
+<summary>Session coverage and home page animation</summary>
 
-### 🔍 Advanced Search
-- **Full-text search** in titles and submitted texts
-- **Multiple filters**: type, council, year, party, department, themes, legislature, session
-- **Highlighting** of search terms
-- **Responsive interface** (desktop + mobile)
+| Legislature | Period | Session codes |
+| --- | --- | --- |
+| 50th | November 2015 to September 2019 | 5001–5019 |
+| 51st | December 2019 to September 2023 | 5101–5122 |
+| 52nd | From December 2023 | 5201 onward |
 
-### ☁️ Word Cloud (Statistics)
-Interactive word cloud showing the 20 most frequent words from parliamentary object titles:
-- **Multilingual**: uses French titles on the FR page, German on DE, Italian on IT
-- **Smart filtering**: excludes stop words, generic terms (SFAO/CDF/EFK mentions), and XML artifacts
-- **Proportional sizing**: word size reflects occurrence count
-- **Clickable words**: redirects to the objects page filtered by title search
-- **Filter-aware**: updates dynamically based on active statistics filters (legislature, year, party, etc.)
+The animation uses the browser's local clock from noon on the first day of a session until noon on the last day. The sky changes throughout the day. Characters and speech bubbles follow the timetable below.
 
-### 🏛️ Live Session Animation
-During parliamentary sessions, the homepage displays an animated pixel art Federal Palace:
-- **Dynamic sky**: changes based on time of day (morning 7:45-8:00, day 8:00-19:00, evening 19:00-21:00, night 21:00-7:45)
-- **Auto-activation**: starts at 12:00 on the first day of session, ends at 12:00 on the last day
-- **New objects display**: shows newly submitted parliamentary objects during the session
+| Day | Characters | Speech bubbles |
+| --- | --- | --- |
+| Monday | 14:30–15:00 | 15:00–19:00 |
+| Tuesday to Thursday | 07:45–08:00 and 14:30–15:00 | 08:00–13:00 and 15:00–19:00 |
+| Friday when the session ends | 07:45–08:00 | 08:00–12:00 |
+| Other Fridays and weekends | None | None |
 
-**Animation schedule by day:**
+</details>
 
-| Day | Characters | Debate bubbles |
-|-----|------------|----------------|
-| **Monday** | 14:30-15:00 | 15:00-19:00 |
-| **Tuesday-Thursday** | 7:45-8:00 + 14:30-15:00 | 8:00-13:00 + 15:00-19:00 |
-| **Friday (1st & 2nd)** | — | — |
-| **Friday (last)** | 7:45-8:00 | 8:00-12:00 |
-| **Saturday-Sunday** | — | — |
+## How updates reach the site
 
-> The sky background always changes according to the time, even on days without animations.
+A **Raspberry Pi** collects and validates the two federal datasets. **GitHub** stores the published files on `main`. **GitHub Pages** serves the website. Visitors read the published data directly from the site, so the last deployed version remains available if the Pi or Parliament's API is temporarily offline.
 
----
+1. **Collect.** The Pi runs separate R jobs for objects and debates against the [Swiss Parliament web service](https://ws.parl.ch/) (OWS v1, `https://ws.parl.ch/api/v1/`). The objects job normally reviews the last six months, including committee submissions. The debates job reads recent sessions, council meetings and minutes, then extracts individual speeches.
+2. **Validate.** Each job works on a local copy. Checks cover missing or duplicate identifiers, preservation of existing records and consistency between JSON and Excel. A failed collection leaves the last validated copy in place.
+3. **Publish.** A separate service checks for validated changes. It uses a short-lived GitHub App token to commit the relevant files to `main`. An unchanged dataset needs no new commit. A correction to an existing speech can trigger a commit even if the record count stays the same.
+4. **Deploy and verify.** A push to `main` triggers [Deploy static content to Pages](.github/workflows/static.yml). The private monitoring dashboard then compares the two public JSON files with their counterparts on `main`.
 
-## 📱 Progressive Web App (PWA)
+### Raspberry Pi schedule
 
-The site can be installed as a **standalone app** on any device — no app store required.
+The Pi uses systemd timers in **Swiss local time** (`Europe/Zurich`, including daylight saving time).
 
-### How to install
+| Task | Schedule |
+| --- | --- |
+| Parliamentary objects | Every two hours at 10 minutes past the hour, starting at 00:10 |
+| Debates during a session | Every three hours at 35 minutes past the hour, starting at 00:35 |
+| Debates outside a session | One successful collection per day, normally at 03:35. Later slots can retry if needed. |
+| Publication check | Every five minutes |
 
-| Platform | Steps |
-|:--------:|:------|
-| **Chrome / Edge (desktop)** | Click the install icon (⊕) in the address bar → *Install* |
-| **Android (Chrome)** | Tap the browser menu → *Add to Home screen* |
-| **iPhone / iPad (Safari)** | Tap the Share icon → *Add to Home Screen* |
+These are scheduled start times. Collection, validation and Pages deployment take additional time. If the Pi finds no changes, it skips the commit and the site stays on its current deployment.
 
-Once installed, the app:
-- Opens in **standalone mode** (no browser UI)
-- Is accessible via **home screen / dock shortcuts**
-- Includes **quick shortcuts** to Objects, Debates and Statistics
-- Uses a **network-first** service worker — always loads fresh data when online, falls back to cache when offline
+### What still runs on GitHub Actions
 
-### Technical details
-- [`manifest.json`](manifest.json) — app metadata, theme color, icons
-- [`sw.js`](sw.js) — service worker (network-first strategy, no pre-caching)
-- Icons available in SVG (192×192 and 512×512, maskable)
+| Workflow | Trigger and purpose |
+| --- | --- |
+| [Deploy static content to Pages](.github/workflows/static.yml) | Push to `main` or manual dispatch. Publishes the site from the repository. |
+| [Update Parliament Data](.github/workflows/update-data.yml) | Manual fallback for federal parliamentary objects. |
+| [Update Debates Data](.github/workflows/update-debates.yml) | Manual fallback for federal debates. |
+| [Update Cantonal Data](.github/workflows/update-cantons.yml) | Scheduled for 06:00 UTC on the 1st and 15th of each month. Also available manually. |
+| [Update Session Codes](.github/workflows/update-session-codes.yml) | Scheduled daily at 07:00 UTC to check for missing codes seven days before a session starts. Also available manually. |
 
----
+The two federal update workflows have no GitHub cron schedule. Their R scripts, [Recherche_CDF_EFK.R](Recherche_CDF_EFK.R) and [Recherche_Debats.R](Recherche_Debats.R), still use `swissparl`. The Pi has its own OWS collectors, timers, publication service and local copy of the session calendar. When adding future session dates, update the calendar on the Pi as well as [sessions.json](sessions.json).
 
-## ️ Coverage
+> **For maintainers**
+>
+> To redeploy existing files, run **Deploy static content to Pages**. A manual data workflow can write to `main`. Coordinate recovery with the Pi operator first. The publisher checks for unexpected changes to managed files and workflow definitions and can block publication until they are reviewed.
 
-| Legislature | Period | Sessions |
-|:-----------:|:------:|:--------:|
-| 50th | Dec. 2015 – Sept. 2019 | 5001-5019 |
-| 51st | Dec. 2019 – Sept. 2023 | 5101-5122 |
-| 52nd | Dec. 2023 – ongoing | 5201+ |
+## Published data
 
----
+| Dataset | Website data | Excel export | Record identifier |
+| --- | --- | --- | --- |
+| Parliamentary objects | [cdf_efk_data.json](cdf_efk_data.json) | [Objects workbook](Objets_parlementaires_CDF_EFK.xlsx) | `shortId` |
+| Debate contributions | [debates_data.json](debates_data.json) | [Debates workbook](Debats_CDF_EFK.xlsx) | `id` |
 
-## ⚙️ Technical Architecture
+Both JSON files contain a `meta` object and an `items` array. Use the **debates JSON** for historical analysis. The debates workbook covers the sessions examined in the latest run, so its row count can be smaller than the archive. [new_ids_debates_tracking.json](new_ids_debates_tracking.json) tracks recently added contributions.
 
-```
-📁 Parlement/
-├── 🌐 Website (GitHub Pages)
-│   ├── index.html / index_de.html / index_it.html
-│   ├── objects.html / debates.html / stats.html
-│   └── app.js / stats.js
-├── 📊 R Scripts
-│   ├── Recherche_CDF_EFK.R    → Parliamentary objects
-│   └── Recherche_Debats.R     → Debates
-└── 📄 Data
-    ├── cdf_efk_data.json      → Objects
-    └── debates_data.json      → Debates
-```
+### How mentions are identified
 
----
+The collectors use language-specific patterns for the office's name and abbreviations, including **CDF** in French and Italian and **EFK** in German. For objects, the search covers titles, submitted texts, statements of reasons and Federal Council replies. For debates, it covers the text of each speech.
 
-## 🔧 Developer Setup
+The filters exclude known ambiguous references, such as the Finance Committees (`CdF`). Automated matching can still miss a reference or include an unrelated one. Consult the original parliamentary record when interpreting a match.
 
-### Requirements
-- **R 4.0+** with packages: `swissparl`, `dplyr`, `stringr`, `tidyr`, `jsonlite`, `openxlsx`
-- **Git** for version control
+## Checking an update
 
-### R Package Installation
+The private dashboard separates collection, publication and deployment. A successful collection can appear before GitHub receives a change or Pages serves it.
 
-```r
-install.packages(c("dplyr", "stringr", "tidyr", "xfun", "openxlsx", "jsonlite", "httr", "lubridate"))
-remotes::install_github("zumbov2/swissparl")
-```
+| Dashboard label | Meaning |
+| --- | --- |
+| **Planifié sur le Pi** | A recent check confirmed that the collection timers are active. |
+| **Contrôles OK** | The local data checks passed. |
+| **Aucun changement** | The comparison found no change requiring a commit. |
+| **Mise à jour envoyée** | The Pi confirmed a push to `main`. |
+| **Conforme à main** | Both public JSON files matched `main` at the last website check. |
 
-### Running the Scripts
+The **CDF** card shows the latest successful collection time across the two jobs. Open the project details to check objects and debates separately. If a change is on `main` but missing from the website, check the [Pages workflow runs](https://github.com/EFK-CDF-SFAO/Parlement/actions/workflows/static.yml) before starting another collection.
+
+## Run the website locally
+
+The website uses static HTML, CSS, JavaScript and the published JSON files. With Git and Python 3 installed, run the following commands.
 
 ```bash
-# Parliamentary objects (incremental mode: last 6 months)
-Rscript Recherche_CDF_EFK.R
-
-# Debates (scan only recent sessions)
-Rscript Recherche_Debats.R
+git clone https://github.com/EFK-CDF-SFAO/Parlement.git
+cd Parlement
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
----
+Open [http://127.0.0.1:8000/home.html](http://127.0.0.1:8000/home.html). You can work on the site without R, a Parliament API key or access to the Pi. Keep API credentials, GitHub App private keys and private dashboard configuration outside the repository.
 
-## 🤖 Automation
+## Install the web app
 
-Data is automatically updated via **GitHub Actions**:
+Open the public site in Safari on iPhone or iPad and choose **Share → Add to Home Screen**. In Chrome or Edge, use the browser's installation option. The [web app manifest](manifest.json) provides shortcuts to objects, debates and statistics. The [service worker](sw.js) tries the network first and can serve previously cached pages and data offline.
 
-| Frequency | Action |
-|:---------:|:------:|
-| Three times daily at 08:00, 13:00 and 22:00 (Swiss time) | Update parliamentary objects |
-| Three times daily at 08:00, 13:00 and 22:00 (Swiss time) | Update debates (during sessions only) |
+## License
 
-> **Manual trigger**: *Actions* tab → Select workflow → *Run workflow*
-
----
-
-## 📚 APIs Used
-
-- [Swiss Parliament Open Data API](https://ws.parlament.ch/)
-- [swissparl R package](https://github.com/zumbov2/swissparl) by zumbov2 (David Zumbach)
-
----
-
-## 📄 License
-
-MIT License
+See [LICENSE.txt](LICENSE.txt) for the license text included in this repository.
