@@ -104,7 +104,9 @@ The objects and debates JSON files contain a `meta` object and an `items` array.
 
 ### Federal Council reports
 
-The initial [report inventory](council_reports.json) contains 74 reports identified for 2015–2026. It combines Federal Gazette references with full texts from Parliament, the Federal Chancellery and federal offices. Coverage outside Fedlex is partial. It is a reviewed snapshot. The existing Raspberry Pi message collector does not update it.
+The initial [report inventory](council_reports.json) contains 74 reports identified for 2015–2026. It combines Federal Gazette references with full texts from Parliament, the Federal Chancellery and federal offices. Coverage outside Fedlex is partial. A separate Raspberry Pi service checks Fedlex and ten federal office indexes at 07:12 Zurich time. The French reference documents and their parliamentary copies are rechecked over a seven-day rotation.
+
+When publication is enabled, the reports service adds verified reports to `council_reports.json` on `main`. It checks the official document, date, reference, excerpt and page, and looks for German and Italian editions. Unclear matches, conflicting references and changes to existing documents require review. A scan with no additions creates no commit. The home page, report archive and combined statistics read the same JSON file.
 
 Reports are counted once across translations, multiple passages and joint responses to several parliamentary requests. Some entries only have a publication year or month. They appear in annual totals and are excluded from the rolling one-month home feed. The title is localized for navigation. The excerpt, page and source document always use the same edition. The Italian list identifies French passages where Italian evidence was unavailable.
 
