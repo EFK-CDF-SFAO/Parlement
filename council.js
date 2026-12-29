@@ -69,9 +69,10 @@
         });
     }
 
-    function listURL(year) {
+    function listURL(year, topic) {
         const q = new URLSearchParams();
         if (year) q.set('year', year);
+        if (topic) q.set('topic', topic);
         return 'council' + suffix + '.html' + (q.size ? '?' + q : '');
     }
 
@@ -212,6 +213,35 @@
         draw();
     }
 
+    function renderTopics(rows, year) {
+        // Each Curia Vista ID occurs at most once per message, even with three translations.
+        const topics = new Map();
+        for (const row of rows) {
+            for (const [id, labels] of Object.entries(row.topics || {})) {
+                if (!topics.has(id)) topics.set(id, {id, label: labels[lang], count: 0});
+                topics.get(id).count++;
+            }
+        }
+        const ranked = [...topics.values()].sort((a, b) =>
+            b.count - a.count || a.label.localeCompare(b.label, lang + '-CH'));
+        const chart = byId('topicChart');
+        if (!ranked.length) {
+            chart.textContent = t('Aucun domaine pour cette période.', 'Keine Themen für diesen Zeitraum.',
+                'Nessuna tematica per questo periodo.');
+            return;
+        }
+        chart.innerHTML = ranked.map(({id, label, count}) => {
+            const proportion = pct(count, rows.length);
+            return `<a class="topic-row" href="${esc(listURL(year, id))}">
+                <span class="topic-name">${esc(label)}</span>
+                <span class="topic-bar" aria-hidden="true" style="width:${100 * count / ranked[0].count}%"></span>
+                <span class="topic-count"><strong>${count}</strong> / ${rows.length}</span>
+                <span class="topic-share">${proportion}</span>
+                <span aria-hidden="true" class="topic-arrow">›</span>
+            </a>`;
+        }).join('');
+    }
+
     function showStats(data, yearOptions, initialYear, period) {
         const share = t('Part des messages','Anteil der Botschaften','Quota dei messaggi');
         const count = t('Nombre de messages','Anzahl Botschaften','Numero di messaggi');
@@ -245,6 +275,19 @@
             <div class="breakdown" id="breakdown"></div>
             <p id="related" class="links"></p>
         </section>
+        <section class="stat-card" aria-labelledby="topicTitle">
+            <div class="chart-title">
+                <h3 id="topicTitle">${t('Répartition par domaine','Verteilung nach Themen','Ripartizione per tematica')}</h3>
+                <div class="filters">
+                    <label>${t('Année','Jahr','Anno')} <select id="topicYear">${yearOptions}</select></label>
+                </div>
+            </div>
+            <p class="hint topic-note">${t(
+                'Sélectionnez un domaine pour lire les messages. Un message peut relever de plusieurs domaines.',
+                'Wählen Sie ein Thema, um die Botschaften zu lesen. Eine Botschaft kann mehrere Themen behandeln.',
+                'Seleziona una tematica per leggere i messaggi. Un messaggio può riguardare più tematiche.')}</p>
+            <div id="topicChart"></div>
+        </section>
         <details class="stat-card">
             <summary>${t('Sources et méthode','Quellen und Methode','Fonti e metodo')}</summary>
             <p class="hint">${t(
@@ -257,12 +300,14 @@
                 'La quota è calcolata sul totale dei messaggi analizzati. Ogni numero di verifica conta una sola volta per periodo. I lavori senza numero e le mozioni costituiscono una selezione verificata.')}</p>
             <p class="hint">Fedlex · ${date(data.asOf)} · ${data.excludedNotices} ${t('renvois exclus','Verweise ausgeschlossen','rimandi esclusi')}</p>
         </details>`;
-        const year = byId('year'), metric = byId('metric');
+        const year = byId('year'), topicYear = byId('topicYear'), metric = byId('metric');
         year.value = initialYear;
         if (params.get('metric') === 'share') metric.value = 'share';
         function render() {
             const y = year.value;
             const rows = data.messages.filter(r => !y || yearOf(r) === y);
+            topicYear.value = y;
+            renderTopics(rows, y);
             const total = y ? data.reviewedByYear[y] : annual.reduce((sum, a) => sum + a.total, 0);
             const audits = new Set(rows.flatMap(r => r.audits.map(a => a.number)));
             function tile(value, label, linked = false) {
@@ -299,6 +344,7 @@
             saveState({year:y, metric: asShare ? 'share' : ''});
         }
         year.onchange = metric.onchange = render;
+        topicYear.onchange = () => { year.value = topicYear.value; render(); };
         render();
     }
 

@@ -12,7 +12,7 @@ Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamen
 - **Debates.** Read individual contributions from the Official Bulletin and filter them by speaker, party or session. The monitor counts speeches individually, so several entries can relate to the same object.
 - **Statistics.** Compare activity by year, party and council. Select a word in the title word cloud to open the corresponding objects. The word cloud follows the selected language and filters.
 - **Federal Council.** Filter messages by year, dossier status and topic. Search by title, excerpt, message number, audit or motion. Select a title to open the Curia Vista dossier, or follow the PDF link to the page that mentions the SFAO in your selected language. Cards also show the Federal Gazette reference and link to available audits.
-- **Federal Council statistics.** Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to see the messages behind the figures.
+- **Federal Council statistics.** Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to update the summary and topic breakdown. Select a topic to read the matching messages for that year.
 - **Political finance.** The TPF label highlights potential references to transparency in political financing from 2020 onward.
 
 The [session calendar](sessions.json) starts with the 50th legislature in November 2015. During a session, the home page displays a pixel-art Federal Palace and highlights newly submitted objects.
@@ -104,7 +104,7 @@ The original 2015–2026 inventory covers 766 French full texts, excluding 45 no
 
 **Update dates.** The date beside the sort button shows the latest change to either the Fedlex inventory (`asOf`) or dossier statuses (`statusAsOf`). The Fedlex date also appears below the list. A check that finds no changes leaves the dates unchanged.
 
-**Statistics.** The annual share divides the number of retained messages by all full texts reviewed for that year (`reviewedByYear`). A message counts once regardless of how many topics it has. The audit count uses distinct audit numbers. Motion references distinguish explicit links to the SFAO from mentions elsewhere in the same document.
+**Statistics.** The annual share divides the number of retained messages by all full texts reviewed for that year (`reviewedByYear`). Each message counts once in the annual total. The topic chart shows the share of messages mentioning the SFAO in the selected period that cover each topic. A message counts once per topic, so percentages can add up to more than 100%. The audit count uses distinct audit numbers. Motion references distinguish explicit links to the SFAO from mentions elsewhere in the same document.
 
 ### How mentions are identified
 
