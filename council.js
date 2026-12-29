@@ -124,6 +124,8 @@
         return 'reports' + suffix + '.html' + (year ? '?year=' + year : '');
     }
 
+    const auditLabel = id => String(id).replace(/^(\d{2})(\d{3})$/, '$1.$2');
+
     // Keep the document, its excerpt and the page number in the same language.
     function reportCard(row, audits) {
         const v = row.versions[lang];
@@ -138,10 +140,13 @@
         function passage(x) {
             const page = new URL(x.url).hash.match(/^#page=([1-9]\d*)$/)[1];
             const volume = x.vol ? ' · ' + t('vol.', 'Bd.', 'vol.') + ' ' + x.vol : '';
-            const links = [external(x.url, label + volume + ' · ' + pageLabel + ' ' + page)];
-            for (const id of x.businesses) links.push(external(parliament(id), 'Curia Vista ' + id));
+            const links = [external(x.url, label + volume + ' (' + pageLabel + page + ')')];
+            for (const id of x.businesses) {
+                const name = x.businesses.length === 1 ? 'Curia Vista' : 'Curia Vista ' + id;
+                links.push(external(parliament(id), name));
+            }
             for (const id of x.audits) {
-                if (audits[id]) links.push(external(audits[id], t('Audit ', 'Prüfung ', 'Verifica ') + id));
+                if (audits[id]) links.push(external(audits[id], t('Audit ', 'Prüfung ', 'Verifica ') + auditLabel(id)));
             }
             const quote = esc(x.quote).replace(/Contrôle fédéral des finances|Eidg(?:enössische[nsrm]?|\.) Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)\b/gi, '<mark>$&</mark>');
             const context = edition === lang ? x.note : label;
@@ -166,7 +171,7 @@
     function reportSearch(row) {
         return [date(row.date), ...Object.values(row.versions).flatMap(v =>
             [v.title, v.reference, v.source, ...(v.passages || []).flatMap(x =>
-                [x.note, x.quote, ...x.businesses, ...x.audits])])].join(' ');
+                [x.note, x.quote, ...x.businesses, ...x.audits, ...x.audits.map(auditLabel)])])].join(' ');
     }
 
     function showList(data, yearOptions, initialYear, period) {
