@@ -1,7 +1,9 @@
 {
-  "name": "CDF/EFK - Le CDF aux Chambres fédérales",
-  "short_name": "CDF Parlement",
-  "description": "Suivez les objets parlementaires et débats concernant le Contrôle fédéral des finances",
+  "name": "Monitoring CDF",
+  "short_name": "Monitoring CDF",
+  "name_localized": {"de": "EFK Monitoring", "it": "Monitoring CDF", "fr": "Monitoring CDF"},
+  "short_name_localized": {"de": "EFK Monitoring", "it": "Monitoring CDF", "fr": "Monitoring CDF"},
+  "description": "Suivez les mentions du Contrôle fédéral des finances dans les objets parlementaires, les débats et les messages du Conseil fédéral.",
   "start_url": "./home.html",
   "scope": "./",
   "display": "standalone",
