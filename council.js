@@ -116,6 +116,8 @@
     }
 
     function showList(data, yearOptions, initialYear, period) {
+        // The Fedlex inventory and dossier statuses use independent ISO dates.
+        const updated = data.statusAsOf > data.asOf ? data.statusAsOf : data.asOf;
         const placeholder = t('Titre, extrait, n° de message, audit ou motion…',
             'Titel, Auszug, Geschäftsnummer, Prüfung oder Motion…',
             'Titolo, estratto, numero del messaggio, verifica o mozione…');
@@ -149,7 +151,7 @@
         <section class="results-section" aria-labelledby="resultsCount">
             <div class="results-header">
                 <span id="resultsCount" tabindex="-1" role="status"></span>
-                <span class="status-date">${t('États au','Stand am','Stato al')} ${date(data.statusAsOf || data.asOf)} · Curia Vista</span>
+                <span class="status-date">${t('Mise à jour:', 'Aktualisiert:', 'Aggiornamento:')} ${date(updated)}</span>
                 <button id="sort" class="btn-sort"></button>
             </div>
             <div id="results" class="results-grid"></div>

@@ -4,14 +4,15 @@ Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamen
 
 **Open the monitor** · [Français](https://efk-cdf-sfao.github.io/Parlement/home.html) · [Deutsch](https://efk-cdf-sfao.github.io/Parlement/home_de.html) · [Italiano](https://efk-cdf-sfao.github.io/Parlement/home_it.html)
 
-[Parliamentary objects](https://efk-cdf-sfao.github.io/Parlement/objects.html) · [Debates](https://efk-cdf-sfao.github.io/Parlement/debates.html) · [Statistics](https://efk-cdf-sfao.github.io/Parlement/stats.html) · [Download the data](#published-data)
+[Parliamentary objects](https://efk-cdf-sfao.github.io/Parlement/objects.html) · [Debates](https://efk-cdf-sfao.github.io/Parlement/debates.html) · [Statistics](https://efk-cdf-sfao.github.io/Parlement/stats.html) · [Federal Council](https://efk-cdf-sfao.github.io/Parlement/council.html) · [Federal Council statistics](https://efk-cdf-sfao.github.io/Parlement/council_stats.html) · [Download the data](#published-data)
 
 ## What you can explore
 
 - **Parliamentary objects.** Search motions, postulates, interpellations and questions. Filter by council, party, department, topic, legislature or session. See whether the author, the Federal Council or both mentioned the SFAO.
 - **Debates.** Read individual contributions from the Official Bulletin and filter them by speaker, party or session. The monitor counts speeches individually, so several entries can relate to the same object.
 - **Statistics.** Compare activity by year, party and council. Select a word in the title word cloud to open the corresponding objects. The word cloud follows the selected language and filters.
-- **Federal Council.** [Browse messages](council.html) by year, dossier status, Curia Vista topic, number, title, excerpt, audit or motion. [Separate statistics](council_stats.html) show annual counts and the share of messages that mention the SFAO. Each language opens its own Fedlex PDF at the cited page. Select a title to open the corresponding Curia Vista dossier. Cards show the Federal Gazette reference and the Curia Vista status, with links to the message, the parliamentary dossier and available audits in the selected language.
+- **Federal Council.** Filter messages by year, dossier status and topic. Search by title, excerpt, message number, audit or motion. Select a title to open the Curia Vista dossier, or follow the PDF link to the page that mentions the SFAO in your selected language. Cards also show the Federal Gazette reference and link to available audits.
+- **Federal Council statistics.** Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to see the messages behind the figures.
 - **Political finance.** The TPF label highlights potential references to transparency in political financing from 2020 onward.
 
 The [session calendar](sessions.json) starts with the 50th legislature in November 2015. During a session, the home page displays a pixel-art Federal Palace and highlights newly submitted objects.
@@ -45,12 +46,12 @@ The animation uses the browser's local clock from noon on the first day of a ses
 
 ## How updates reach the site
 
-A **Raspberry Pi** collects and validates the two federal datasets. **GitHub** stores the published files on `main`. **GitHub Pages** serves the website. Visitors read the published data directly from the site, so the last deployed version remains available if the Pi or Parliament's API is temporarily offline.
+A **Raspberry Pi** collects and validates parliamentary objects, debates and Federal Council messages. **GitHub** stores the published files on `main`. **GitHub Pages** serves the website. Visitors read the published data directly from the site, so the last deployed version remains available if the Pi or Parliament's API is temporarily offline.
 
-1. **Collect.** The Pi runs separate R jobs for objects and debates against the [Swiss Parliament web service](https://ws.parl.ch/) (OWS v1, `https://ws.parl.ch/api/v1/`). The objects job normally reviews the last six months, including committee submissions. The debates job reads recent sessions, council meetings and minutes, then extracts individual speeches.
-2. **Validate.** Each job works on a local copy. Checks cover missing or duplicate identifiers, preservation of existing records and consistency between JSON and Excel. A failed collection leaves the last validated copy in place.
+1. **Collect.** The Pi runs separate R jobs for objects and debates against the [Swiss Parliament web service](https://ws.parl.ch/) (OWS v1, `https://ws.parl.ch/api/v1/`). The objects job normally reviews the last six months, including committee submissions. The debates job reads recent sessions, council meetings and minutes, then extracts individual speeches. A separate service checks [Fedlex](https://www.fedlex.admin.ch/) for new Federal Council messages and retrieves their topics and initial status from Curia Vista.
+2. **Validate.** Each job works on a local copy. Checks cover duplicate identifiers and preservation of existing records. The Pi compares JSON and Excel for objects and debates, and checks all three language editions of new messages. A failed collection leaves the last validated copy in place.
 3. **Publish.** A separate service checks for validated changes. It uses a short-lived GitHub App token to commit the relevant files to `main`. An unchanged dataset needs no new commit. A correction to an existing speech can trigger a commit even if the record count stays the same.
-4. **Deploy and verify.** A push to `main` triggers [Deploy static content to Pages](.github/workflows/static.yml). The private monitoring dashboard then compares the two public JSON files with their counterparts on `main`.
+4. **Deploy and verify.** A push to `main` triggers [Deploy static content to Pages](.github/workflows/static.yml). The private monitoring dashboard then compares the public JSON files with their counterparts on `main`.
 
 ### Raspberry Pi schedule
 
@@ -61,7 +62,9 @@ The Pi uses systemd timers in **Swiss local time** (`Europe/Zurich`, including d
 | Parliamentary objects | Every two hours at 10 minutes past the hour, starting at 00:10 |
 | Debates during a session | Every three hours at 35 minutes past the hour, starting at 00:35 |
 | Debates outside a session | One successful collection per day, normally at 03:35. Later slots can retry if needed. |
-| Publication check | Every five minutes |
+| Objects and debates publication check | Every five minutes |
+| New Federal Council messages and their topics | Daily at 05:12 |
+| Federal Council dossier statuses | Daily at 06:22 |
 
 These are scheduled start times. Collection, validation and Pages deployment take additional time. If the Pi finds no changes, it skips the commit and the site stays on its current deployment.
 
@@ -87,18 +90,21 @@ The two federal update workflows have no GitHub cron schedule. Their R scripts, 
 | --- | --- | --- | --- |
 | Parliamentary objects | [cdf_efk_data.json](cdf_efk_data.json) | [Objects workbook](Objets_parlementaires_CDF_EFK.xlsx) | `shortId` |
 | Debate contributions | [debates_data.json](debates_data.json) | [Debates workbook](Debats_CDF_EFK.xlsx) | `id` |
+| Federal Council messages | [council_data.json](council_data.json) | JSON only | `id` (business number) |
 
-Both JSON files contain a `meta` object and an `items` array. Use the **debates JSON** for historical analysis. The debates workbook covers the sessions examined in the latest run, so its row count can be smaller than the archive. [new_ids_debates_tracking.json](new_ids_debates_tracking.json) tracks recently added contributions.
+The objects and debates JSON files contain a `meta` object and an `items` array. Use the **debates JSON** for historical analysis. The debates workbook covers the sessions examined in the latest run, so its row count can be smaller than the archive. [new_ids_debates_tracking.json](new_ids_debates_tracking.json) tracks recently added contributions.
 
 ### Federal Council messages
 
-[council_data.json](council_data.json) contains the Federal Council messages. The Pi checks Fedlex for new messages and refreshes dossier statuses separately. The original 2015–2026 inventory covers 766 French full texts, excluding 45 notices that only refer to an external document. Each of the 103 retained messages was checked against the German and Italian editions. Annual reports on motions and postulates fall outside this inventory.
+The original 2015–2026 inventory covers 766 French full texts, excluding 45 notices that only refer to an external document. Each of the 103 retained messages was checked against the German and Italian editions. Annual reports on motions and postulates fall outside this inventory.
 
-Each record maps Curia Vista topic IDs (`Tags`) to French, German and Italian labels (`TagNames`) in `topics`. A message matches any of its topics. Switching languages preserves the selected ID.
+**New messages.** The Pi checks new Federal Gazette references against the inventory. It reads the French, German and Italian PDFs and checks that the business number agrees and the SFAO appears in all three editions. Ambiguous cases are flagged for review. The `messages` array stores one record per business number, with a title, excerpt, Federal Gazette reference and PDF page for each language.
 
-The Pi checks dossier statuses against OWS and can fall back to Curia Vista. The status date in `statusAsOf` applies to all three languages and is independent of the Fedlex inventory date.
+**Topics and statuses.** Each record maps Curia Vista topic IDs (`Tags`) to translated labels (`TagNames`) in `topics`. A message can appear under several topics. Switching languages keeps the selected topic. The Pi refreshes dossier statuses through OWS and can fall back to Curia Vista.
 
-For a refresh, update the message records, the annual denominators in `reviewedByYear` and the snapshot date together. Keep one record per business number with localized titles, Federal Gazette citations, excerpts and PDF page numbers. The sample of motions distinguishes explicit links to the SFAO from mentions elsewhere in the same document. The audit count uses distinct numbers only.
+**Update dates.** The date beside the sort button shows the latest change to either the Fedlex inventory (`asOf`) or dossier statuses (`statusAsOf`). The Fedlex date also appears below the list. A check that finds no changes leaves the dates unchanged.
+
+**Statistics.** The annual share divides the number of retained messages by all full texts reviewed for that year (`reviewedByYear`). A message counts once regardless of how many topics it has. The audit count uses distinct audit numbers. Motion references distinguish explicit links to the SFAO from mentions elsewhere in the same document.
 
 ### How mentions are identified
 
@@ -116,9 +122,9 @@ The private dashboard separates collection, publication and deployment. A succes
 | **Contrôles OK** | The local data checks passed. |
 | **Aucun changement** | The comparison found no change requiring a commit. |
 | **Mise à jour envoyée** | The Pi confirmed a push to `main`. |
-| **Conforme à main** | Both public JSON files matched `main` at the last website check. |
+| **Conforme à main** | The checked public data matched `main` at the last website check. |
 
-The **CDF** card shows the latest successful collection time across the two jobs. Open the project details to check objects and debates separately. If a change is on `main` but missing from the website, check the [Pages workflow runs](https://github.com/EFK-CDF-SFAO/Parlement/actions/workflows/static.yml) before starting another collection.
+Open **CDF** to check objects and debates separately. The Federal Council section shows the Fedlex scan, cases awaiting review and the dossier status check. If a change is on `main` but missing from the website, check the [Pages workflow runs](https://github.com/EFK-CDF-SFAO/Parlement/actions/workflows/static.yml) before starting another collection.
 
 ## Run the website locally
 
