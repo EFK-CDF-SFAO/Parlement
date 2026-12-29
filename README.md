@@ -11,7 +11,7 @@ Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamen
 - **Parliamentary objects.** Search motions, postulates, interpellations and questions. Filter by council, party, department, topic, legislature or session. See whether the author, the Federal Council or both mentioned the SFAO.
 - **Debates.** Read individual contributions from the Official Bulletin and filter them by speaker, party or session. The monitor counts speeches individually, so several entries can relate to the same object.
 - **Statistics.** Compare activity by year, party and council. Select a word in the title word cloud to open the corresponding objects. The word cloud follows the selected language and filters.
-- **Federal Council.** [Browse messages](council.html) by year, number, title, excerpt, audit or motion. [Separate statistics](council_stats.html) show annual counts and the share of messages that mention the SFAO. Each language opens its own Fedlex PDF at the cited page. Evidence links marked PDF FR use the French edition.
+- **Federal Council.** [Browse messages](council.html) by year, dossier status, number, title, excerpt, audit or motion. [Separate statistics](council_stats.html) show annual counts and the share of messages that mention the SFAO. Each language opens its own Fedlex PDF at the cited page. Cards show the Federal Gazette reference and the Curia Vista status, with links to the message, the parliamentary dossier and available audits in the selected language.
 - **Political finance.** The TPF label highlights potential references to transparency in political financing from 2020 onward.
 
 The [session calendar](sessions.json) starts with the 50th legislature in November 2015. During a session, the home page displays a pixel-art Federal Palace and highlights newly submitted objects.
@@ -93,6 +93,8 @@ Both JSON files contain a `meta` object and an `items` array. Use the **debates 
 ### Federal Council messages
 
 [council_data.json](council_data.json) is a reviewed Fedlex snapshot for 2015–2026, separate from both Pi datasets. The Pi does not refresh this file. The inventory covers 766 French full texts, excluding 45 notices that only refer to an external document. Each of the 103 retained messages was checked against the German and Italian editions. Annual reports on motions and postulates fall outside this inventory.
+
+The status comes from the public Curia Vista BusinessStatusText field. The status date in `statusAsOf` applies to all three languages and is independent of the Fedlex inventory date.
 
 For a refresh, update the message records, the annual denominators in `reviewedByYear` and the snapshot date together. Keep one record per business number with localized titles, Federal Gazette citations, excerpts and PDF page numbers. The sample of motions distinguishes explicit links to the SFAO from mentions elsewhere in the same document. The audit count uses distinct numbers only.
 

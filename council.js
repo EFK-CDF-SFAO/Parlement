@@ -14,11 +14,19 @@
     const pageLabel = t('p.', 'S.', 'pag.');
     const allYears = t('Toutes les années', 'Alle Jahre', 'Tutti gli anni');
     const motion = t('Motion', 'Motion', 'Mozione');
-    const filters = {
-        '': t('Toutes les mentions', 'Alle Erwähnungen', 'Tutte le menzioni'),
-        work: t('Travaux du CDF cités', 'Arbeiten der EFK zitiert', 'Lavori del CDF citati'),
+    const statusLabel = t('État du dossier', 'Stand der Beratungen', 'Stato delle deliberazioni');
+    // Use the same Curia Vista status key in all three language editions.
+    const statusOf = row => row.versions.fr.status;
+    const shortStatuses = new Map([
+        ['Liquidé', t('Terminé', 'Erledigt', 'Concluso')],
+        ['En commission du Conseil des États', t('Commission des États', 'Kommission Ständerat', 'Commissione degli Stati')],
+        ['En commission du Conseil national', t('Commission du National', 'Kommission Nationalrat', 'Commissione del Nazionale')],
+        ['Plusieurs projets en délibération', t('En délibération', 'In Beratung', 'In deliberazione')]
+    ]);
+    const categories = {
+        work: t('Rapport, audit ou étude du CDF', 'Bericht, Prüfung oder Studie der EFK', 'Rapporto, verifica o studio del CDF'),
         audit: t('Avec numéro d’audit', 'Mit Prüfungsnummer', 'Con numero di verifica'),
-        otherWork: t('Travaux sans numéro relevé', 'Arbeiten ohne erfasste Nummer', 'Lavori senza numero rilevato'),
+        otherWork: t('Référence sans numéro d’audit', 'Verweis ohne Prüfungsnummer', 'Riferimento senza numero di verifica'),
         mention: t('Autres mentions du CDF', 'Weitere Erwähnungen der EFK', 'Altre menzioni del CDF'),
         motion: t('Avec motion répertoriée', 'Mit erfasster Motion', 'Con mozione censita')
     };
@@ -44,7 +52,6 @@
     const yearOf = row => row.date.slice(0, 4);
     const category = row => row.audits.length ? 'audit' : row.workPagesFR.length ? 'otherWork' : 'mention';
     function matches(row, type) {
-        if (!type) return true;
         if (type === 'work') return row.workPagesFR.length > 0;
         if (type === 'motion') return row.motions.length > 0;
         return category(row) === type;
@@ -61,46 +68,47 @@
         });
     }
 
-    function listURL(year, type = '') {
+    function listURL(year) {
         const q = new URLSearchParams();
         if (year) q.set('year', year);
-        if (type) q.set('type', type);
         return 'council' + suffix + '.html' + (q.size ? '?' + q : '');
     }
 
     function card(row) {
         const v = row.versions[lang];
         const excerpt = esc(v.excerpt).replace(/Contrôle fédéral de[s]? finances|Eidgenössische[snrm]? Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)(?![a-z])/gi, '<mark>$&</mark>');
-        const workBadge = row.workPagesFR.length ? `<span class="badge badge-theme badge-theme-tpf">${t('Travaux du CDF','EFK-Arbeiten','Lavori del CDF')}</span>` : '';
-        const links = row.audits.map(a => external(a.url || pdf(row.versions.fr, a.frPage),
-            t('Audit','Prüfung','Verifica') + ' ' + a.number + (a.url ? '' : ' (PDF FR)')));
-        const references = row.workPagesFR.map(n => external(pdf(row.versions.fr, n), pageLabel + ' ' + n));
+        const audits = row.audits.map(a => {
+            const label = t('Audit','Prüfung','Verifica') + ' ' + a.number;
+            const url = a.urls?.[lang] || a.url;
+            return url ? external(url, label) : `<span>${esc(label)}</span>`;
+        });
         const motions = row.motions.map(m => {
             const relation = m.direct
-                ? t('Lien explicite avec le CDF', 'Direkter Bezug zur EFK', 'Legame esplicito con il CDF')
-                : t('Citée dans un autre passage', 'An anderer Stelle erwähnt', 'Citata in un altro passaggio');
-            const pages = m.frPages.map(n => external(pdf(row.versions.fr,n), pageLabel + ' ' + n));
-            return `<div class="links">${external(parliament(m.number), motion + ' ' + m.number)}
-                <span>${relation}</span><span class="pages">PDF FR · ${pages.join(' ')}</span></div>`;
+                ? t('lien explicite avec le CDF', 'direkter Bezug zur EFK', 'legame esplicito con il CDF')
+                : t('citée dans un autre passage', 'an anderer Stelle erwähnt', 'citata in un altro passaggio');
+            return `<span>${motion} ${esc(m.number)} (${relation})</span>`;
         });
         return `<article class="card">
             <div class="card-header">
-                <span class="card-id">${esc(row.id)}</span>
-                <div class="card-badges"><span class="badge badge-type">${message}</span>${workBadge}</div>
+                <span class="card-id">${esc(row.id)} <span class="gazette">(${esc(v.reference)})</span></span>
+                <div class="card-badges">
+                    <span class="badge badge-type">${message}</span>
+                    <span class="badge dossier-status${statusOf(row) === 'Liquidé' ? ' closed' : ''}" title="${statusLabel}">
+                        ${esc(v.status || t('État non renseigné','Stand unbekannt','Stato non disponibile'))}
+                    </span>
+                </div>
             </div>
-            <h3 class="card-title">${external(pdf(v,v.page), v.title)}</h3>
+            <h3 class="card-title">${esc(v.title)}</h3>
             <div class="card-meta">
                 <span>🏛️ ${council}</span><time datetime="${esc(row.date)}">${date(row.date)}</time>
-                <span>${esc(v.reference)}</span>
+                ${motions.join('')}
             </div>
             <blockquote>${excerpt}</blockquote>
             <div class="links">
                 ${external(pdf(v,v.page), 'PDF · ' + pageLabel + ' ' + v.page)}
                 ${external(parliament(row.id), 'Curia Vista')}
-                ${links.join(' ')}
+                ${audits.join(' ')}
             </div>
-            ${references.length ? `<div class="links"><span class="pages">${t('Références','Belege','Riferimenti')} · PDF FR ${references.join(' ')}</span></div>` : ''}
-            ${motions.join('')}
         </article>`;
     }
 
@@ -109,6 +117,11 @@
             'Titel, Auszug, Geschäftsnummer, Prüfung oder Motion…',
             'Titolo, estratto, numero del messaggio, verifica o mozione…');
         const reset = t('Réinitialiser','Zurücksetzen','Ripristina');
+        const statuses = new Map(data.messages.map(row => [statusOf(row), row.versions[lang].status]));
+        const statusOptions = option('', t('Tous les états', 'Alle Beratungsstände', 'Tutti gli stati'))
+            + [...new Set([...shortStatuses.keys(), ...statuses.keys()])]
+                .filter(key => key && statuses.has(key))
+                .map(key => option(key, shortStatuses.get(key) || statuses.get(key))).join('');
         main.innerHTML = `<section class="search-section">
             <h2>${heading}</h2>
             <p class="intro">${t('Mentions du Contrôle fédéral des finances',
@@ -118,37 +131,39 @@
                 <input id="query" aria-label="${placeholder}" placeholder="${placeholder}" autocomplete="off">
                 <button class="btn-clear" id="clear" aria-label="${t('Effacer','Löschen','Cancella')}">×</button>
             </div>
-            <div class="filters">
+            <div class="filters list-controls">
                 <select id="year" aria-label="${t('Année','Jahr','Anno')}">${yearOptions}</select>
-                <select id="type" aria-label="${t('Mention','Erwähnung','Menzione')}">${Object.entries(filters).map(pair => option(...pair)).join('')}</select>
+                <select id="status" aria-label="${statusLabel}">${statusOptions}</select>
                 <button id="reset" class="quiet">↻ ${reset}</button>
             </div>
         </section>
         <section class="results-section" aria-labelledby="resultsCount">
             <div class="results-header">
                 <span id="resultsCount" tabindex="-1" role="status"></span>
+                <span class="status-date">${t('États au','Stand am','Stato al')} ${date(data.statusAsOf || data.asOf)} · Curia Vista</span>
                 <button id="sort" class="btn-sort"></button>
             </div>
             <div id="results" class="results-grid"></div>
             <div id="pager"></div>
         </section>
         <p class="hint period">${t('Relevé du','Stand','Rilevamento del')} ${date(data.asOf)} · Fedlex</p>`;
-        const input = byId('query'), year = byId('year'), type = byId('type');
+        const input = byId('query'), year = byId('year'), status = byId('status');
         input.value = params.get('q') || '';
         year.value = initialYear;
-        if (Object.hasOwn(filters, params.get('type'))) type.value = params.get('type');
+        if (statuses.has(params.get('status'))) status.value = params.get('status');
         let asc = params.get('sort') === 'asc';
         let page = Math.max(1, parseInt(params.get('page'), 10) || 1);
         // Keep searches valid across language switches.
         const index = data.messages.map(row => ({
             row, text: fold([row.id, date(row.date), ...row.audits.map(a => a.number),
                 ...row.motions.map(m => m.number), ...Object.values(row.versions)
-                    .flatMap(v => [v.title, v.reference, v.excerpt])].join(' '))
+                    .flatMap(v => [v.title, v.reference, v.excerpt, v.status])].join(' '))
         }));
         function draw() {
             const words = fold(input.value.trim()).split(/\s+/);
             const rows = index.filter(({row, text}) =>
-                (!year.value || yearOf(row) === year.value) && matches(row, type.value)
+                (!year.value || yearOf(row) === year.value)
+                && (!status.value || statusOf(row) === status.value)
                 && words.every(w => text.includes(w))).map(x => x.row);
             if (asc) rows.reverse();
             const pages = Math.ceil(rows.length / pageSize);
@@ -165,7 +180,7 @@
                 <span>${page} / ${pages}</span>
                 <button id="next" ${page === pages ? 'disabled' : ''}>${t('Suivant','Weiter','Avanti')} →</button>
             </div>`;
-            saveState({q: input.value, year: year.value, type: type.value, sort: asc ? 'asc' : '', page: page > 1 ? page : ''});
+            saveState({q: input.value, year: year.value, status: status.value, sort: asc ? 'asc' : '', page: page > 1 ? page : ''});
         }
         function refresh() { page = 1; draw(); }
         byId('pager').onclick = event => {
@@ -175,9 +190,9 @@
             byId('resultsCount').focus();
             byId('resultsCount').scrollIntoView({block: 'start'});
         };
-        input.oninput = year.onchange = type.onchange = refresh;
+        input.oninput = year.onchange = status.onchange = refresh;
         byId('clear').onclick = () => { input.value = ''; input.focus(); refresh(); };
-        byId('reset').onclick = () => { input.value = year.value = type.value = ''; asc = false; refresh(); };
+        byId('reset').onclick = () => { input.value = year.value = status.value = ''; asc = false; refresh(); };
         byId('sort').onclick = () => { asc = !asc; refresh(); };
         draw();
     }
@@ -235,14 +250,14 @@
             const rows = data.messages.filter(r => !y || yearOf(r) === y);
             const total = y ? data.reviewedByYear[y] : annual.reduce((sum, a) => sum + a.total, 0);
             const audits = new Set(rows.flatMap(r => r.audits.map(a => a.number)));
-            function tile(value, label, type) {
+            function tile(value, label, linked = false) {
                 const inner = `<span class="summary-number">${value}</span><span class="summary-label">${label}</span>`;
-                return type === undefined ? `<div class="summary-card">${inner}</div>`
-                    : `<a class="summary-card" href="${listURL(y,type)}">${inner}</a>`;
+                return !linked ? `<div class="summary-card">${inner}</div>`
+                    : `<a class="summary-card" href="${listURL(y)}">${inner}</a>`;
             }
-            byId('summary').innerHTML = tile(total, read) + tile(rows.length, withMention, '')
+            byId('summary').innerHTML = tile(total, read) + tile(rows.length, withMention, true)
                 + tile(pct(rows.length, total), share) + tile(audits.size, t('N° d’audit distincts',
-                    'Verschiedene Prüfungsnummern','Numeri di verifica distinti'), 'audit');
+                    'Verschiedene Prüfungsnummern','Numeri di verifica distinti'));
 
             const asShare = metric.value === 'share';
             const value = a => asShare ? a.n / a.total : a.n;
@@ -260,11 +275,11 @@
                 'Ripartizione dei messaggi') + ' · ' + (y || period);
             byId('breakdown').innerHTML = ['audit','otherWork','mention'].map(type => {
                 const n = rows.filter(r => matches(r,type)).length;
-                return `<a href="${listURL(y,type)}"><span>${filters[type]}</span>
-                    <b>${n} / ${rows.length}</b><meter aria-hidden="true" max="${rows.length}" value="${n}"></meter></a>`;
+                return `<div><span>${categories[type]}</span>
+                    <b>${n} / ${rows.length}</b><meter aria-hidden="true" max="${rows.length}" value="${n}"></meter></div>`;
             }).join('');
             byId('related').innerHTML = ['work','motion'].map(type =>
-                `<a href="${listURL(y,type)}">${filters[type]} (${rows.filter(r => matches(r,type)).length}) →</a>`
+                `<span>${categories[type]} (${rows.filter(r => matches(r,type)).length})</span>`
             ).join('');
             saveState({year:y, metric: asShare ? 'share' : ''});
         }

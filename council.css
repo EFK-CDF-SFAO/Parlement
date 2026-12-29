@@ -11,13 +11,34 @@
     border-radius: 6px; font-size: .9rem; padding: .5rem .8rem; min-height: 40px;
 }
 #council .quiet:hover { border-color: var(--primary); color: #b43830; }
+#council .list-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+}
+#council .list-controls select { width: 100%; min-width: 0; }
+#council .list-controls :is(select, button) {
+    box-sizing: border-box;
+    height: 42px;
+    padding-block: 0;
+    font-family: inherit;
+    font-size: .94rem;
+    line-height: 1.25;
+    border-radius: 6px;
+}
 #council .results-header { display: flex; }
 #council #resultsCount { flex: 1 0 auto; }
 #council .btn-sort { width: auto; order: 1; }
 #council .card { min-width: 0; overflow-wrap: anywhere; }
 #council .card-header { flex-wrap: wrap; }
-#council .card-title a { color: var(--text); font-weight: 600; font-size: 1.05rem; }
-#council .card-title a:hover { color: var(--primary-dark); }
+#council .card-title { color: var(--text); font-weight: 600; font-size: 1.05rem; }
+#council .gazette { font: 500 .9rem/1.3 system-ui, sans-serif; color: #545d6a; }
+#council .card-badges { align-items: center; }
+#council .dossier-status {
+    background: #fff2d8; color: #774100; text-transform: none;
+    font-size: .82rem; line-height: 1.5; text-align: left;
+}
+#council .dossier-status.closed { background: #e7f5ed; color: #226742; }
+#council .status-date { color: #595959; font-size: .82rem; margin-right: .5rem; }
 #council .card-id { color: #bc4036; font-size: 1rem; }
 #council .card-meta { gap: .3rem 1rem; color: #595959; }
 #council blockquote {
@@ -30,8 +51,7 @@
     align-items: baseline;
 }
 #council .links a { font-weight: 500; }
-#council .links + .links { margin-top: .5rem; }
-#council .pages { display: inline-flex; gap: .6rem; flex-wrap: wrap; }
+#council .links span { color: #595959; }
 #council .pagination { flex-wrap: wrap; }
 #council .summary-cards { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; }
 #council .summary-card {
@@ -63,10 +83,9 @@
 #council .bar:hover i, #council .bar.selected i { background: var(--secondary); }
 #council .bar span { background: white; width: 100%; text-align: center; padding: .35rem 0; }
 #council .breakdown { display: grid; gap: .9rem; margin-block: .75rem; }
-#council .breakdown a {
+#council .breakdown > div {
     display: grid; grid-template-columns: 1fr auto; gap: .25rem .75rem; text-decoration: none;
 }
-#council .breakdown a:hover span { text-decoration: underline; }
 #council .breakdown meter { grid-column: 1 / -1; width: 100%; height: 14px; }
 #council meter::-webkit-meter-optimum-value { background: #0d7377; }
 #council meter::-moz-meter-bar { background: #0d7377; }
@@ -75,7 +94,9 @@
 #council .empty-state { padding: 2rem 0; }
 @media (max-width: 768px) {
     #council { padding: 1rem; }
+    #council .status-date { order: 2; flex-basis: 100%; }
     #council .filters { align-items: stretch; gap: .55rem; }
+    #council .list-controls select { padding-inline: .45rem; }
     #council .filters label { flex-wrap: wrap; }
     #council .filters select, #council .search-box input { font-size: 1rem; }
     #council .results-section, #council .search-section,
@@ -93,4 +114,8 @@
     #council .card-meta { font-size: .84rem; }
     #council .card { padding: .85rem; }
     #council blockquote { padding: .6rem; }
+}
+
+@media (max-width: 680px) {
+    #council .list-controls { grid-template-columns: minmax(0, 1fr); }
 }
