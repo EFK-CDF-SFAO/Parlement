@@ -144,10 +144,11 @@ body[data-view="council_stats"] #council h2 { font-size: 1.4rem; }
     #council .results-section, #council .search-section,
     #council .global-summary, #council .stat-card { padding: 1rem; }
     #council .summary-cards { grid-template-columns: repeat(2,1fr); gap: .6rem; }
-    #council .bars { flex-direction: column; gap: .45rem; }
+    #council .bars { display: grid; gap: .25rem; }
     #council .bar {
         display: grid; grid-template-columns: 3rem 1fr 4rem;
-        padding: 0; background: none; text-align: right; min-height: 28px;
+        height: auto; min-height: 40px;
+        padding: 0; background: none; text-align: right;
     }
     #council .bar span { grid-area: 1 / 1; text-align: left; padding: 0; }
     #council .bar i { grid-area: 1 / 2; height: 17px; width: var(--size); max-width: none; border-radius: 0 4px 4px 0; }
