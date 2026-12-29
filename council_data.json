@@ -50,6 +50,18 @@
           "page": 7,
           "status": "Nella Commissione del Consiglio degli Stati"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        }
       }
     },
     {
@@ -84,6 +96,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2026/2647/it/pdf-a/fedlex-data-admin-ch-eli-fga-2026-2647-it-pdf-a.pdf",
           "page": 19,
           "status": "Nella Commissione del Consiglio degli Stati"
+        }
+      },
+      "topics": {
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
         }
       }
     },
@@ -120,6 +139,13 @@
           "page": 10,
           "status": "Nella Commissione del Consiglio nazionale"
         }
+      },
+      "topics": {
+        "2831": {
+          "fr": "Culture",
+          "de": "Kultur",
+          "it": "Cultura"
+        }
       }
     },
     {
@@ -152,6 +178,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2026/1529/it/pdf-a/fedlex-data-admin-ch-eli-fga-2026-1529-it-pdf-a-1.pdf",
           "page": 12,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "2846": {
+          "fr": "Aménagement du territoire et logement",
+          "de": "Raumplanung und Wohnungswesen",
+          "it": "Pianificazione territoriale e alloggi"
         }
       }
     },
@@ -210,6 +248,38 @@
           "page": 569,
           "status": "Diversi progetti in deliberazione"
         }
+      },
+      "topics": {
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "36": {
+          "fr": "Science et recherche",
+          "de": "Wissenschaft und Forschung",
+          "it": "Scienza e ricerca"
+        },
+        "66": {
+          "fr": "Énergie",
+          "de": "Energie",
+          "it": "Energia"
+        },
+        "2811": {
+          "fr": "Politique migratoire",
+          "de": "Migration",
+          "it": "Migrazione"
+        },
+        "2841": {
+          "fr": "Santé",
+          "de": "Gesundheit",
+          "it": "Salute"
+        }
       }
     },
     {
@@ -242,6 +312,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2026/796/it/pdf-a/fedlex-data-admin-ch-eli-fga-2026-796-it-pdf-a.pdf",
           "page": 24,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
         }
       }
     },
@@ -289,6 +371,23 @@
           "page": 13,
           "status": "Nella Commissione del Consiglio nazionale"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "28": {
+          "fr": "Questions sociales",
+          "de": "Soziale Fragen",
+          "it": "Questioni sociali"
+        },
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
+        }
       }
     },
     {
@@ -321,6 +420,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2026/47/it/pdf-a/fedlex-data-admin-ch-eli-fga-2026-47-it-pdf-a.pdf",
           "page": 10,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "66": {
+          "fr": "Énergie",
+          "de": "Energie",
+          "it": "Energia"
         }
       }
     },
@@ -368,6 +484,23 @@
           "page": 11,
           "status": "Nella Commissione del Consiglio degli Stati"
         }
+      },
+      "topics": {
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        },
+        "1236": {
+          "fr": "Droits de l'homme",
+          "de": "Menschenrechte",
+          "it": "Diritti umani"
+        },
+        "2841": {
+          "fr": "Santé",
+          "de": "Gesundheit",
+          "it": "Salute"
+        }
       }
     },
     {
@@ -400,6 +533,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2025/3136/it/pdf-a/fedlex-data-admin-ch-eli-fga-2025-3136-it-pdf-a.pdf",
           "page": 35,
           "status": "Nella Commissione del Consiglio degli Stati"
+        }
+      },
+      "topics": {
+        "55": {
+          "fr": "Agriculture",
+          "de": "Landwirtschaft",
+          "it": "Agricoltura"
+        },
+        "2846": {
+          "fr": "Aménagement du territoire et logement",
+          "de": "Raumplanung und Wohnungswesen",
+          "it": "Pianificazione territoriale e alloggi"
         }
       }
     },
@@ -478,6 +623,18 @@
           "page": 25,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -524,6 +681,18 @@
           "page": 17,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        },
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
+        }
       }
     },
     {
@@ -556,6 +725,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2025/3117/it/pdf-a/fedlex-data-admin-ch-eli-fga-2025-3117-it-pdf-a-1.pdf",
           "page": 158,
           "status": "Nella Commissione del Consiglio nazionale"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "2841": {
+          "fr": "Santé",
+          "de": "Gesundheit",
+          "it": "Salute"
         }
       }
     },
@@ -590,6 +771,33 @@
           "page": 21,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "44": {
+          "fr": "Emploi et travail",
+          "de": "Beschäftigung und Arbeit",
+          "it": "Occupazione e lavoro"
+        },
+        "1236": {
+          "fr": "Droits de l'homme",
+          "de": "Menschenrechte",
+          "it": "Diritti umani"
+        },
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
+        }
       }
     },
     {
@@ -623,6 +831,23 @@
           "page": 272,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "2811": {
+          "fr": "Politique migratoire",
+          "de": "Migration",
+          "it": "Migrazione"
+        }
       }
     },
     {
@@ -655,6 +880,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2025/960/it/pdf-a/fedlex-data-admin-ch-eli-fga-2025-960-it-pdf-a.pdf",
           "page": 54,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
         }
       }
     },
@@ -717,6 +954,28 @@
           "page": 2,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "44": {
+          "fr": "Emploi et travail",
+          "de": "Beschäftigung und Arbeit",
+          "it": "Occupazione e lavoro"
+        },
+        "1211": {
+          "fr": "Droit civil",
+          "de": "Zivilrecht",
+          "it": "Diritto civile"
+        }
       }
     },
     {
@@ -759,6 +1018,23 @@
           "page": 7,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "44": {
+          "fr": "Emploi et travail",
+          "de": "Beschäftigung und Arbeit",
+          "it": "Occupazione e lavoro"
+        }
       }
     },
     {
@@ -791,6 +1067,33 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/2316/it/pdf-a/fedlex-data-admin-ch-eli-fga-2024-2316-it-pdf-a-1.pdf",
           "page": 16,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "12": {
+          "fr": "Droit",
+          "de": "Recht Allgemein",
+          "it": "Diritto generale"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        },
+        "44": {
+          "fr": "Emploi et travail",
+          "de": "Beschäftigung und Arbeit",
+          "it": "Occupazione e lavoro"
+        },
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
         }
       }
     },
@@ -838,6 +1141,18 @@
           "page": 25,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "55": {
+          "fr": "Agriculture",
+          "de": "Landwirtschaft",
+          "it": "Agricoltura"
+        }
       }
     },
     {
@@ -873,6 +1188,13 @@
           "page": 22,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        }
       }
     },
     {
@@ -906,6 +1228,23 @@
           "page": 18,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        }
       }
     },
     {
@@ -938,6 +1277,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/1201/it/pdf-a/fedlex-data-admin-ch-eli-fga-2024-1201-it-pdf-a.pdf",
           "page": 24,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "52": {
+          "fr": "Environnement",
+          "de": "Umwelt",
+          "it": "Ambiente"
         }
       }
     },
@@ -984,6 +1335,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/1216/it/pdf-a/fedlex-data-admin-ch-eli-fga-2024-1216-it-pdf-a-1.pdf",
           "page": 11,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
         }
       }
     },
@@ -1043,6 +1401,23 @@
           "page": 23,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "32": {
+          "fr": "Éducation",
+          "de": "Bildung",
+          "it": "Formazione"
+        },
+        "36": {
+          "fr": "Science et recherche",
+          "de": "Wissenschaft und Forschung",
+          "it": "Scienza e ricerca"
+        }
       }
     },
     {
@@ -1076,6 +1451,18 @@
           "page": 126,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "2831": {
+          "fr": "Culture",
+          "de": "Kultur",
+          "it": "Cultura"
+        }
       }
     },
     {
@@ -1108,6 +1495,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/527/it/pdf-a/fedlex-data-admin-ch-eli-fga-2024-527-it-pdf-a.pdf",
           "page": 9,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "52": {
+          "fr": "Environnement",
+          "de": "Umwelt",
+          "it": "Ambiente"
         }
       }
     },
@@ -1155,6 +1554,18 @@
           "page": 9,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "32": {
+          "fr": "Éducation",
+          "de": "Bildung",
+          "it": "Formazione"
+        }
       }
     },
     {
@@ -1189,6 +1600,28 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2023/2245/it/pdf-a/fedlex-data-admin-ch-eli-fga-2023-2245-it-pdf-a-1.pdf",
           "page": 4,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "28": {
+          "fr": "Questions sociales",
+          "de": "Soziale Fragen",
+          "it": "Questioni sociali"
+        },
+        "44": {
+          "fr": "Emploi et travail",
+          "de": "Beschäftigung und Arbeit",
+          "it": "Occupazione e lavoro"
+        },
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
         }
       }
     },
@@ -1225,6 +1658,23 @@
           "page": 6,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        },
+        "2841": {
+          "fr": "Santé",
+          "de": "Gesundheit",
+          "it": "Salute"
+        }
       }
     },
     {
@@ -1258,6 +1708,18 @@
           "page": 37,
           "status": "Nella Commissione del Consiglio nazionale"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -1290,6 +1752,28 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2023/2107/it/pdf-a/fedlex-data-admin-ch-eli-fga-2023-2107-it-pdf-a.pdf",
           "page": 13,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "2811": {
+          "fr": "Politique migratoire",
+          "de": "Migration",
+          "it": "Migrazione"
         }
       }
     },
@@ -1337,6 +1821,28 @@
           "page": 85,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "44": {
+          "fr": "Emploi et travail",
+          "de": "Beschäftigung und Arbeit",
+          "it": "Occupazione e lavoro"
+        },
+        "52": {
+          "fr": "Environnement",
+          "de": "Umwelt",
+          "it": "Ambiente"
+        }
       }
     },
     {
@@ -1372,6 +1878,28 @@
           "page": 4,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "52": {
+          "fr": "Environnement",
+          "de": "Umwelt",
+          "it": "Ambiente"
+        }
       }
     },
     {
@@ -1404,6 +1932,28 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2023/7/it/pdf-a/fedlex-data-admin-ch-eli-fga-2023-7-it-pdf-a.pdf",
           "page": 53,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "12": {
+          "fr": "Droit",
+          "de": "Recht Allgemein",
+          "it": "Diritto generale"
+        },
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "36": {
+          "fr": "Science et recherche",
+          "de": "Wissenschaft und Forschung",
+          "it": "Scienza e ricerca"
         }
       }
     },
@@ -1451,6 +2001,13 @@
           "page": 7,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "48": {
+          "fr": "Transports",
+          "de": "Verkehr",
+          "it": "Trasporti"
+        }
       }
     },
     {
@@ -1485,6 +2042,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2022/2651/it/pdf-a/fedlex-data-admin-ch-eli-fga-2022-2651-it-pdf-a.pdf",
           "page": 36,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "52": {
+          "fr": "Environnement",
+          "de": "Umwelt",
+          "it": "Ambiente"
+        },
+        "66": {
+          "fr": "Énergie",
+          "de": "Energie",
+          "it": "Energia"
+        },
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
         }
       }
     },
@@ -1564,6 +2138,48 @@
           "page": 17,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        },
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
+        },
+        "2811": {
+          "fr": "Politique migratoire",
+          "de": "Migration",
+          "it": "Migrazione"
+        }
       }
     },
     {
@@ -1596,6 +2212,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2022/1183/it/pdf-a/fedlex-data-admin-ch-eli-fga-2022-1183-it-pdf-a-1.pdf",
           "page": 25,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "66": {
+          "fr": "Énergie",
+          "de": "Energie",
+          "it": "Energia"
         }
       }
     },
@@ -1652,6 +2280,18 @@
           "page": 15,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        }
       }
     },
     {
@@ -1687,6 +2327,23 @@
           "page": 2,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "28": {
+          "fr": "Questions sociales",
+          "de": "Soziale Fragen",
+          "it": "Questioni sociali"
+        },
+        "55": {
+          "fr": "Agriculture",
+          "de": "Landwirtschaft",
+          "it": "Agricoltura"
+        },
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
+        }
       }
     },
     {
@@ -1719,6 +2376,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2021/2363/it/pdf-a/fedlex-data-admin-ch-eli-fga-2021-2363-it-pdf-a-1.pdf",
           "page": 10,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
         }
       }
     },
@@ -1766,6 +2430,23 @@
           "page": 2,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        }
       }
     },
     {
@@ -1798,6 +2479,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2021/1485/it/pdf-a/fedlex-data-admin-ch-eli-fga-2021-1485-it-pdf-a.pdf",
           "page": 18,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "48": {
+          "fr": "Transports",
+          "de": "Verkehr",
+          "it": "Trasporti"
         }
       }
     },
@@ -1832,6 +2520,23 @@
           "page": 8,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "2811": {
+          "fr": "Politique migratoire",
+          "de": "Migration",
+          "it": "Migrazione"
+        }
       }
     },
     {
@@ -1864,6 +2569,28 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/2359/it/pdf-a/fedlex-data-admin-ch-eli-fga-2020-2359-it-pdf-a.pdf",
           "page": 11,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "44": {
+          "fr": "Emploi et travail",
+          "de": "Beschäftigung und Arbeit",
+          "it": "Occupazione e lavoro"
+        },
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
+        },
+        "2841": {
+          "fr": "Santé",
+          "de": "Gesundheit",
+          "it": "Salute"
         }
       }
     },
@@ -1900,6 +2627,18 @@
           "page": 5,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
+        }
       }
     },
     {
@@ -1933,6 +2672,23 @@
           "page": 20,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "2841": {
+          "fr": "Santé",
+          "de": "Gesundheit",
+          "it": "Salute"
+        }
       }
     },
     {
@@ -1965,6 +2721,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/1857/it/pdf-a/fedlex-data-admin-ch-eli-fga-2020-1857-it-pdf-a.pdf",
           "page": 12,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "12": {
+          "fr": "Droit",
+          "de": "Recht Allgemein",
+          "it": "Diritto generale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
         }
       }
     },
@@ -2012,6 +2785,18 @@
           "page": 16,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "48": {
+          "fr": "Transports",
+          "de": "Verkehr",
+          "it": "Trasporti"
+        }
       }
     },
     {
@@ -2058,6 +2843,23 @@
           "page": 59,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "36": {
+          "fr": "Science et recherche",
+          "de": "Wissenschaft und Forschung",
+          "it": "Scienza e ricerca"
+        }
       }
     },
     {
@@ -2092,6 +2894,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/1161/it/pdf-a/fedlex-data-admin-ch-eli-fga-2020-1161-it-pdf-a.pdf",
           "page": 18,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "48": {
+          "fr": "Transports",
+          "de": "Verkehr",
+          "it": "Trasporti"
         }
       }
     },
@@ -2138,6 +2952,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/725/it/pdf-a/fedlex-data-admin-ch-eli-fga-2020-725-it-pdf-a.pdf",
           "page": 20,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "2831": {
+          "fr": "Culture",
+          "de": "Kultur",
+          "it": "Cultura"
         }
       }
     },
@@ -2196,6 +3022,23 @@
           "page": 77,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "52": {
+          "fr": "Environnement",
+          "de": "Umwelt",
+          "it": "Ambiente"
+        },
+        "55": {
+          "fr": "Agriculture",
+          "de": "Landwirtschaft",
+          "it": "Agricoltura"
+        }
       }
     },
     {
@@ -2228,6 +3071,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/452/it/pdf-a/fedlex-data-admin-ch-eli-fga-2020-452-it-pdf-a.pdf",
           "page": 10,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
         }
       }
     },
@@ -2262,6 +3112,23 @@
           "page": 9,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -2294,6 +3161,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/69/it/pdf-a/fedlex-data-admin-ch-eli-fga-2020-69-it-pdf-a.pdf",
           "page": 2,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "32": {
+          "fr": "Éducation",
+          "de": "Bildung",
+          "it": "Formazione"
+        },
+        "36": {
+          "fr": "Science et recherche",
+          "de": "Wissenschaft und Forschung",
+          "it": "Scienza e ricerca"
         }
       }
     },
@@ -2328,6 +3207,13 @@
           "page": 25,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "32": {
+          "fr": "Éducation",
+          "de": "Bildung",
+          "it": "Formazione"
+        }
       }
     },
     {
@@ -2360,6 +3246,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/18/it/pdf-a/fedlex-data-admin-ch-eli-fga-2020-18-it-pdf-a.pdf",
           "page": 22,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
         }
       }
     },
@@ -2396,6 +3294,13 @@
           "page": 4,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
+        }
       }
     },
     {
@@ -2428,6 +3333,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/2218/it/pdf-a/fedlex-data-admin-ch-eli-fga-2019-2218-it-pdf-a.pdf",
           "page": 23,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "2811": {
+          "fr": "Politique migratoire",
+          "de": "Migration",
+          "it": "Migrazione"
         }
       }
     },
@@ -2475,6 +3397,18 @@
           "page": 8,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -2510,6 +3444,18 @@
           "page": 43,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -2542,6 +3488,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/615/it/pdf-a/fedlex-data-admin-ch-eli-fga-2019-615-it-pdf-a.pdf",
           "page": 16,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
         }
       }
     },
@@ -2578,6 +3541,23 @@
           "page": 15,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -2610,6 +3590,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/1/it/pdf-a/fedlex-data-admin-ch-eli-fga-2019-1-it-pdf-a.pdf",
           "page": 48,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "2841": {
+          "fr": "Santé",
+          "de": "Gesundheit",
+          "it": "Salute"
         }
       }
     },
@@ -2645,6 +3642,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/16/it/pdf-a/fedlex-data-admin-ch-eli-fga-2019-16-it-pdf-a.pdf",
           "page": 36,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
         }
       }
     },
@@ -2692,6 +3701,13 @@
           "page": 19,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "48": {
+          "fr": "Transports",
+          "de": "Verkehr",
+          "it": "Trasporti"
+        }
       }
     },
     {
@@ -2725,6 +3741,18 @@
           "page": 11,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -2757,6 +3785,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/2189/it/pdf-a/fedlex-data-admin-ch-eli-fga-2018-2189-it-pdf-a-1.pdf",
           "page": 14,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
         }
       }
     },
@@ -2793,6 +3828,18 @@
           "page": 59,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "28": {
+          "fr": "Questions sociales",
+          "de": "Soziale Fragen",
+          "it": "Questioni sociali"
+        }
       }
     },
     {
@@ -2827,6 +3874,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/671/it/pdf-a/fedlex-data-admin-ch-eli-fga-2018-671-it-pdf-a-1.pdf",
           "page": 47,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
         }
       }
     },
@@ -2863,6 +3917,18 @@
           "page": 12,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -2895,6 +3961,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/513/it/pdf-a/fedlex-data-admin-ch-eli-fga-2018-513-it-pdf-a-1.pdf",
           "page": 26,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
         }
       }
     },
@@ -2929,6 +4002,18 @@
           "page": 136,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "52": {
+          "fr": "Environnement",
+          "de": "Umwelt",
+          "it": "Ambiente"
+        }
       }
     },
     {
@@ -2961,6 +4046,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2017/1834/it/pdf-a/fedlex-data-admin-ch-eli-fga-2017-1834-it-pdf-a-1.pdf",
           "page": 28,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
         }
       }
     },
@@ -2995,6 +4097,13 @@
           "page": 136,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "1236": {
+          "fr": "Droits de l'homme",
+          "de": "Menschenrechte",
+          "it": "Diritti umani"
+        }
       }
     },
     {
@@ -3027,6 +4136,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2017/458/it/pdf-a/fedlex-data-admin-ch-eli-fga-2017-458-it-pdf-a-1.pdf",
           "page": 5,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
         }
       }
     },
@@ -3063,6 +4184,18 @@
           "page": 16,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        }
       }
     },
     {
@@ -3097,6 +4230,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2017/544/it/pdf-a/fedlex-data-admin-ch-eli-fga-2017-544-it-pdf-a-1.pdf",
           "page": 25,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
         }
       }
     },
@@ -3144,6 +4284,18 @@
           "page": 7,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        }
       }
     },
     {
@@ -3176,6 +4328,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2017/419/it/pdf-a/fedlex-data-admin-ch-eli-fga-2017-419-it-pdf-a-1.pdf",
           "page": 78,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
         }
       }
     },
@@ -3218,6 +4382,13 @@
           "page": 32,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        }
       }
     },
     {
@@ -3250,6 +4421,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2017/3/it/pdf-a/fedlex-data-admin-ch-eli-fga-2017-3-it-pdf-a-1.pdf",
           "page": 45,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
         }
       }
     },
@@ -3303,6 +4491,18 @@
           "page": 1,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -3335,6 +4535,23 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/1107/it/pdf-a/fedlex-data-admin-ch-eli-fga-2016-1107-it-pdf-a-1.pdf",
           "page": 32,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
         }
       }
     },
@@ -3369,6 +4586,13 @@
           "page": 85,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        }
       }
     },
     {
@@ -3402,6 +4626,23 @@
           "page": 16,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "9": {
+          "fr": "Politique de sécurité",
+          "de": "Sicherheitspolitik",
+          "it": "Politica di sicurezza"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        }
       }
     },
     {
@@ -3434,6 +4675,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/997/it/pdf-a/fedlex-data-admin-ch-eli-fga-2016-997-it-pdf-a-1.pdf",
           "page": 50,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "55": {
+          "fr": "Agriculture",
+          "de": "Landwirtschaft",
+          "it": "Agricoltura"
         }
       }
     },
@@ -3470,6 +4723,18 @@
           "page": 12,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "32": {
+          "fr": "Éducation",
+          "de": "Bildung",
+          "it": "Formazione"
+        },
+        "36": {
+          "fr": "Science et recherche",
+          "de": "Wissenschaft und Forschung",
+          "it": "Scienza e ricerca"
+        }
       }
     },
     {
@@ -3505,6 +4770,13 @@
           "page": 103,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        }
       }
     },
     {
@@ -3538,6 +4810,18 @@
           "page": 10,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "421": {
+          "fr": "Parlement",
+          "de": "Parlament",
+          "it": "Parlamento"
+        }
       }
     },
     {
@@ -3570,6 +4854,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/68/it/pdf-a/fedlex-data-admin-ch-eli-fga-2016-68-it-pdf-a-1.pdf",
           "page": 7,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "2836": {
+          "fr": "Protection sociale",
+          "de": "Sozialer Schutz",
+          "it": "Protezione sociale"
         }
       }
     },
@@ -3606,6 +4902,18 @@
           "page": 37,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "36": {
+          "fr": "Science et recherche",
+          "de": "Wissenschaft und Forschung",
+          "it": "Scienza e ricerca"
+        }
       }
     },
     {
@@ -3638,6 +4946,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/2141/it/pdf-a/fedlex-data-admin-ch-eli-fga-2015-2141-it-pdf-a.pdf",
           "page": 7,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
         }
       }
     },
@@ -3672,6 +4987,23 @@
           "page": 21,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "24": {
+          "fr": "Finances",
+          "de": "Finanzwesen",
+          "it": "Finanze"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
+        }
       }
     },
     {
@@ -3704,6 +5036,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/1318/it/pdf-a/fedlex-data-admin-ch-eli-fga-2015-1318-it-pdf-a.pdf",
           "page": 4,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "4": {
+          "fr": "Politique d'Etat",
+          "de": "Staatspolitik",
+          "it": "Politica nazionale"
+        },
+        "34": {
+          "fr": "Médias et communication",
+          "de": "Medien und Kommunikation",
+          "it": "Media e comunicazione"
         }
       }
     },
@@ -3738,6 +5082,23 @@
           "page": 44,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "10": {
+          "fr": "Politique européenne",
+          "de": "Europapolitik",
+          "it": "Politica europea"
+        },
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
+        }
       }
     },
     {
@@ -3771,6 +5132,18 @@
           "page": 72,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "8": {
+          "fr": "Politique internationale",
+          "de": "Internationale Politik",
+          "it": "Politica internazionale"
+        },
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
+        }
       }
     },
     {
@@ -3803,6 +5176,18 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/606/it/pdf-a/fedlex-data-admin-ch-eli-fga-2015-606-it-pdf-a.pdf",
           "page": 52,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        },
+        "36": {
+          "fr": "Science et recherche",
+          "de": "Wissenschaft und Forschung",
+          "it": "Scienza e ricerca"
         }
       }
     },
@@ -3839,6 +5224,13 @@
           "page": 9,
           "status": "Liquidato"
         }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
+        }
       }
     },
     {
@@ -3871,6 +5263,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/540/it/pdf-a/fedlex-data-admin-ch-eli-fga-2015-540-it-pdf-a.pdf",
           "page": 39,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "2446": {
+          "fr": "Fiscalité",
+          "de": "Steuer",
+          "it": "Imposte"
         }
       }
     },
@@ -3908,6 +5307,13 @@
           "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/484/it/pdf-a/fedlex-data-admin-ch-eli-fga-2015-484-it-pdf-a.pdf",
           "page": 10,
           "status": "Liquidato"
+        }
+      },
+      "topics": {
+        "15": {
+          "fr": "Économie",
+          "de": "Wirtschaft",
+          "it": "Economia"
         }
       }
     }

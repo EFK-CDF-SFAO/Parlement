@@ -1,7 +1,8 @@
 #council { padding-block: 1.75rem; }
-#council a { color: var(--secondary); text-underline-offset: .2em; }
+:where(#council) a { color: var(--secondary); text-underline-offset: .2em; }
 #council :is(a, button, select):focus-visible { outline: 2px solid var(--secondary); outline-offset: 2px; }
-#council h2 { margin-bottom: .35rem; font-size: 1.4rem; line-height: 1.35; }
+#council h2 { margin-bottom: .35rem; line-height: 1.35; }
+body[data-view="council_stats"] #council h2 { font-size: 1.4rem; }
 #council .intro, #council .hint { color: #595959; font-size: .91rem; }
 #council .intro { margin-bottom: 1.1rem; }
 #council .filters select { max-width: 100%; min-height: 40px; color: var(--text); }
@@ -13,7 +14,7 @@
 #council .quiet:hover { border-color: var(--primary); color: #b43830; }
 #council .list-controls {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1.9fr) auto;
 }
 #council .list-controls select { width: 100%; min-width: 0; }
 #council .list-controls :is(select, button) {
@@ -21,7 +22,7 @@
     height: 42px;
     padding-block: 0;
     font-family: inherit;
-    font-size: .94rem;
+    font-size: .9rem;
     line-height: 1.25;
     border-radius: 6px;
 }
@@ -30,20 +31,19 @@
 #council .btn-sort { width: auto; order: 1; }
 #council .card { min-width: 0; overflow-wrap: anywhere; }
 #council .card-header { flex-wrap: wrap; }
-#council .card-title { color: var(--text); font-weight: 600; font-size: 1.05rem; }
-#council .gazette { font: 500 .9rem/1.3 system-ui, sans-serif; color: #545d6a; }
+#council .gazette { font: 500 .85rem/1.3 system-ui, sans-serif; color: #545d6a; }
 #council .card-badges { align-items: center; }
 #council .dossier-status {
     background: #fff2d8; color: #774100; text-transform: none;
-    font-size: .82rem; line-height: 1.5; text-align: left;
+    line-height: 1.5; text-align: left;
 }
 #council .dossier-status.closed { background: #e7f5ed; color: #226742; }
 #council .status-date { color: #595959; font-size: .82rem; margin-right: .5rem; }
-#council .card-id { color: #bc4036; font-size: 1rem; }
+#council .card-id { color: #bc4036; }
 #council .card-meta { gap: .3rem 1rem; color: #595959; }
 #council blockquote {
     background: #f7f8fa; border-left: 3px solid #c7d2e6; color: #343b47;
-    margin: .85rem 0; padding: .75rem 1rem; font-size: .93rem;
+    margin: .85rem 0; padding: .75rem 1rem; font-size: .9rem; line-height: 1.6;
 }
 #council mark { color: inherit; background: #ffecae; }
 #council .links {
@@ -92,6 +92,9 @@
 #council details { margin-top: 1rem; }
 #council summary { color: var(--secondary); cursor: pointer; }
 #council .empty-state { padding: 2rem 0; }
+@media (max-width: 980px) {
+    #council .list-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 768px) {
     #council { padding: 1rem; }
     #council .status-date { order: 2; flex-basis: 100%; }
@@ -111,7 +114,6 @@
     #council .bar i { grid-area: 1 / 2; height: 17px; width: var(--size); max-width: none; border-radius: 0 4px 4px 0; }
     #council .bar strong { grid-area: 1 / 3; }
     #council .pagination button { padding: .5rem; }
-    #council .card-meta { font-size: .84rem; }
     #council .card { padding: .85rem; }
     #council blockquote { padding: .6rem; }
 }

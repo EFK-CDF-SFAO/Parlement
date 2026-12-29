@@ -15,6 +15,7 @@
     const allYears = t('Toutes les années', 'Alle Jahre', 'Tutti gli anni');
     const motion = t('Motion', 'Motion', 'Mozione');
     const statusLabel = t('État du dossier', 'Stand der Beratungen', 'Stato delle deliberazioni');
+    const topicLabel = t('Domaine', 'Thema', 'Tematica');
     // Use the same Curia Vista status key in all three language editions.
     const statusOf = row => row.versions.fr.status;
     const shortStatuses = new Map([
@@ -76,6 +77,7 @@
 
     function card(row) {
         const v = row.versions[lang];
+        const domains = Object.values(row.topics || {}).map(topic => topic[lang]).join(' · ');
         const excerpt = esc(v.excerpt).replace(/Contrôle fédéral de[s]? finances|Eidgenössische[snrm]? Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)(?![a-z])/gi, '<mark>$&</mark>');
         const audits = row.audits.map(a => {
             const label = t('Audit','Prüfung','Verifica') + ' ' + a.number;
@@ -93,14 +95,15 @@
                 <span class="card-id">${esc(row.id)} <span class="gazette">(${esc(v.reference)})</span></span>
                 <div class="card-badges">
                     <span class="badge badge-type">${message}</span>
-                    <span class="badge dossier-status${statusOf(row) === 'Liquidé' ? ' closed' : ''}" title="${statusLabel}">
+                    <span class="badge badge-status dossier-status${statusOf(row) === 'Liquidé' ? ' closed' : ''}" title="${statusLabel}">
                         ${esc(v.status || t('État non renseigné','Stand unbekannt','Stato non disponibile'))}
                     </span>
                 </div>
             </div>
-            <h3 class="card-title">${esc(v.title)}</h3>
+            <h3 class="card-title">${external(parliament(row.id), v.title)}</h3>
             <div class="card-meta">
                 <span>🏛️ ${council}</span><time datetime="${esc(row.date)}">${date(row.date)}</time>
+                ${domains ? `<span class="card-topics">${esc(domains)}</span>` : ''}
                 ${motions.join('')}
             </div>
             <blockquote>${excerpt}</blockquote>
@@ -117,6 +120,11 @@
             'Titel, Auszug, Geschäftsnummer, Prüfung oder Motion…',
             'Titolo, estratto, numero del messaggio, verifica o mozione…');
         const reset = t('Réinitialiser','Zurücksetzen','Ripristina');
+        // Curia Vista topic IDs stay the same when the user switches language.
+        const topics = new Map(data.messages.flatMap(row => Object.entries(row.topics || {})));
+        const topicOptions = option('', t('Tous les domaines', 'Alle Themen', 'Tutte le tematiche'))
+            + [...topics].sort(([,a],[,b]) => a[lang].localeCompare(b[lang], lang + '-CH'))
+                .map(([id, labels]) => option(id, labels[lang])).join('');
         const statuses = new Map(data.messages.map(row => [statusOf(row), row.versions[lang].status]));
         const statusOptions = option('', t('Tous les états', 'Alle Beratungsstände', 'Tutti gli stati'))
             + [...new Set([...shortStatuses.keys(), ...statuses.keys()])]
@@ -134,6 +142,7 @@
             <div class="filters list-controls">
                 <select id="year" aria-label="${t('Année','Jahr','Anno')}">${yearOptions}</select>
                 <select id="status" aria-label="${statusLabel}">${statusOptions}</select>
+                <select id="topic" aria-label="${topicLabel}">${topicOptions}</select>
                 <button id="reset" class="quiet">↻ ${reset}</button>
             </div>
         </section>
@@ -147,15 +156,17 @@
             <div id="pager"></div>
         </section>
         <p class="hint period">${t('Relevé du','Stand','Rilevamento del')} ${date(data.asOf)} · Fedlex</p>`;
-        const input = byId('query'), year = byId('year'), status = byId('status');
+        const input = byId('query'), year = byId('year'), status = byId('status'), topic = byId('topic');
         input.value = params.get('q') || '';
         year.value = initialYear;
         if (statuses.has(params.get('status'))) status.value = params.get('status');
+        if (topics.has(params.get('topic'))) topic.value = params.get('topic');
         let asc = params.get('sort') === 'asc';
         let page = Math.max(1, parseInt(params.get('page'), 10) || 1);
         // Keep searches valid across language switches.
         const index = data.messages.map(row => ({
             row, text: fold([row.id, date(row.date), ...row.audits.map(a => a.number),
+                ...Object.values(row.topics || {}).flatMap(labels => Object.values(labels)),
                 ...row.motions.map(m => m.number), ...Object.values(row.versions)
                     .flatMap(v => [v.title, v.reference, v.excerpt, v.status])].join(' '))
         }));
@@ -164,6 +175,7 @@
             const rows = index.filter(({row, text}) =>
                 (!year.value || yearOf(row) === year.value)
                 && (!status.value || statusOf(row) === status.value)
+                && (!topic.value || row.topics?.[topic.value])
                 && words.every(w => text.includes(w))).map(x => x.row);
             if (asc) rows.reverse();
             const pages = Math.ceil(rows.length / pageSize);
@@ -180,7 +192,8 @@
                 <span>${page} / ${pages}</span>
                 <button id="next" ${page === pages ? 'disabled' : ''}>${t('Suivant','Weiter','Avanti')} →</button>
             </div>`;
-            saveState({q: input.value, year: year.value, status: status.value, sort: asc ? 'asc' : '', page: page > 1 ? page : ''});
+            saveState({q: input.value, year: year.value, status: status.value, topic: topic.value,
+                sort: asc ? 'asc' : '', page: page > 1 ? page : ''});
         }
         function refresh() { page = 1; draw(); }
         byId('pager').onclick = event => {
@@ -190,9 +203,9 @@
             byId('resultsCount').focus();
             byId('resultsCount').scrollIntoView({block: 'start'});
         };
-        input.oninput = year.onchange = status.onchange = refresh;
+        input.oninput = year.onchange = status.onchange = topic.onchange = refresh;
         byId('clear').onclick = () => { input.value = ''; input.focus(); refresh(); };
-        byId('reset').onclick = () => { input.value = year.value = status.value = ''; asc = false; refresh(); };
+        byId('reset').onclick = () => { input.value = year.value = status.value = topic.value = ''; asc = false; refresh(); };
         byId('sort').onclick = () => { asc = !asc; refresh(); };
         draw();
     }
