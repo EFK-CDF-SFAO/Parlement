@@ -39,7 +39,7 @@
     const pct = (n, total) => (n / total).toLocaleString(lang + '-CH',
         {style: 'percent', maximumFractionDigits: 1});
     const external = (url, label) => {
-        if (!/^https:\/\/(fedlex\.data\.admin|www\.efk\.admin|www\.parlament)\.ch\//.test(url)) return esc(label);
+        if (!/^https:\/\/(fedlex\.data\.admin|www\.efk\.admin|www\.parlament|www\.(?:bsv|bag|bk|newsd|efd|efv|bakom)\.admin)\.ch\//.test(url)) return esc(label);
         return `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
     };
     function parliament(id) {
@@ -116,19 +116,73 @@
         </article>`;
     }
 
+    const report = t('Rapport', 'Bericht', 'Rapporto');
+    const reports = t('Rapports', 'Berichte', 'Rapporti');
+    const reportView = document.body.dataset.view === 'reports';
+
+    function reportURL(year) {
+        return 'reports' + suffix + '.html' + (year ? '?year=' + year : '');
+    }
+
+    // Keep the document, its excerpt and the page number in the same language.
+    function reportCard(row, audits) {
+        const v = row.versions[lang];
+        const edition = [lang, 'fr', 'de', 'it'].find(l => row.versions[l]?.passages?.length);
+        const [first, ...more] = row.versions[edition].passages;
+        const language = {
+            fr: t('en français','auf Französisch','in francese'),
+            de: t('en allemand','auf Deutsch','in tedesco'),
+            it: t('en italien','auf Italienisch','in italiano')
+        }[edition];
+        const label = report + (edition === lang ? '' : ' ' + language);
+        function passage(x) {
+            const page = new URL(x.url).hash.match(/^#page=([1-9]\d*)$/)[1];
+            const volume = x.vol ? ' · ' + t('vol.', 'Bd.', 'vol.') + ' ' + x.vol : '';
+            const links = [external(x.url, label + volume + ' · ' + pageLabel + ' ' + page)];
+            for (const id of x.businesses) links.push(external(parliament(id), 'Curia Vista ' + id));
+            for (const id of x.audits) {
+                if (audits[id]) links.push(external(audits[id], t('Audit ', 'Prüfung ', 'Verifica ') + id));
+            }
+            const quote = esc(x.quote).replace(/Contrôle fédéral des finances|Eidg(?:enössische[nsrm]?|\.) Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)\b/gi, '<mark>$&</mark>');
+            const context = edition === lang ? x.note : label;
+            return `${context ? `<p class="report-note">${esc(context)}</p>` : ''}
+                <blockquote lang="${edition}">${quote}</blockquote>
+                <div class="links">${links.join(' ')}</div>`;
+        }
+        return `<article class="card">
+            <div class="card-header">
+                <span class="card-id">${esc(v.reference)}</span>
+                <span class="badge badge-type report-badge">${report}</span>
+            </div>
+            <h3 class="card-title">${external(first.url, v.title)}</h3>
+            <div class="card-meta"><span>🏛️ ${council}</span>
+                <time datetime="${esc(row.date)}">${date(row.date)}</time><span>${esc(v.source)}</span>
+            </div>
+            ${passage(first)}
+            ${more.length ? `<details class="more-passages"><summary>${t('Autres passages','Weitere Textstellen','Altri passaggi')} (${more.length})</summary>${more.map(passage).join('')}</details>` : ''}
+        </article>`;
+    }
+
+    function reportSearch(row) {
+        return [date(row.date), ...Object.values(row.versions).flatMap(v =>
+            [v.title, v.reference, v.source, ...(v.passages || []).flatMap(x =>
+                [x.note, x.quote, ...x.businesses, ...x.audits])])].join(' ');
+    }
+
     function showList(data, yearOptions, initialYear, period) {
         // The Fedlex inventory and dossier statuses use independent ISO dates.
         const updated = data.statusAsOf > data.asOf ? data.statusAsOf : data.asOf;
-        const placeholder = t('Titre, extrait, n° de message, audit ou motion…',
+        const placeholder = reportView ? t('Titre, extrait, objet ou audit…',
+            'Titel, Auszug, Geschäft oder Prüfung…', 'Titolo, estratto, oggetto o verifica…') : t('Titre, extrait, n° de message, audit ou motion…',
             'Titel, Auszug, Geschäftsnummer, Prüfung oder Motion…',
             'Titolo, estratto, numero del messaggio, verifica o mozione…');
         const reset = t('Réinitialiser','Zurücksetzen','Ripristina');
         // Curia Vista topic IDs stay the same when the user switches language.
-        const topics = new Map(data.messages.flatMap(row => Object.entries(row.topics || {})));
+        const topics = new Map((data.messages || []).flatMap(row => Object.entries(row.topics || {})));
         const topicOptions = option('', t('Tous les domaines', 'Alle Themen', 'Tutte le tematiche'))
             + [...topics].sort(([,a],[,b]) => a[lang].localeCompare(b[lang], lang + '-CH'))
                 .map(([id, labels]) => option(id, labels[lang])).join('');
-        const statuses = new Map(data.messages.map(row => [statusOf(row), row.versions[lang].status]));
+        const statuses = new Map((data.messages || []).map(row => [statusOf(row), row.versions[lang].status]));
         const statusOptions = option('', t('Tous les états', 'Alle Beratungsstände', 'Tutti gli stati'))
             + [...new Set([...shortStatuses.keys(), ...statuses.keys()])]
                 .filter(key => key && statuses.has(key))
@@ -144,8 +198,8 @@
             </div>
             <div class="filters list-controls">
                 <select id="year" aria-label="${t('Année','Jahr','Anno')}">${yearOptions}</select>
-                <select id="status" aria-label="${statusLabel}">${statusOptions}</select>
-                <select id="topic" aria-label="${topicLabel}">${topicOptions}</select>
+                ${reportView ? '' : `<select id="status" aria-label="${statusLabel}">${statusOptions}</select>
+                <select id="topic" aria-label="${topicLabel}">${topicOptions}</select>`}
                 <button id="reset" class="quiet">↻ ${reset}</button>
             </div>
         </section>
@@ -158,16 +212,18 @@
             <div id="results" class="results-grid"></div>
             <div id="pager"></div>
         </section>
-        <p class="hint period">${t('Relevé du','Stand','Rilevamento del')} ${date(data.asOf)} · Fedlex</p>`;
+        ${reportView ? '' : `<p class="hint period">${t('Relevé du','Stand','Rilevamento del')} ${date(data.asOf)} · Fedlex</p>`}`;
         const input = byId('query'), year = byId('year'), status = byId('status'), topic = byId('topic');
         input.value = params.get('q') || '';
         year.value = initialYear;
-        if (statuses.has(params.get('status'))) status.value = params.get('status');
-        if (topics.has(params.get('topic'))) topic.value = params.get('topic');
+        if (status && statuses.has(params.get('status'))) status.value = params.get('status');
+        if (topic && topics.has(params.get('topic'))) topic.value = params.get('topic');
         let asc = params.get('sort') === 'asc';
         let page = Math.max(1, parseInt(params.get('page'), 10) || 1);
         // Keep searches valid across language switches.
-        const index = data.messages.map(row => ({
+        const index = reportView
+            ? data.reports.map(row => ({row, text: fold(reportSearch(row))}))
+            : data.messages.map(row => ({
             row, text: fold([row.id, date(row.date), ...row.audits.map(a => a.number),
                 ...Object.values(row.topics || {}).flatMap(labels => Object.values(labels)),
                 ...row.motions.map(m => m.number), ...Object.values(row.versions)
@@ -177,25 +233,26 @@
             const words = fold(input.value.trim()).split(/\s+/);
             const rows = index.filter(({row, text}) =>
                 (!year.value || yearOf(row) === year.value)
-                && (!status.value || statusOf(row) === status.value)
-                && (!topic.value || row.topics?.[topic.value])
+                && (!status?.value || statusOf(row) === status.value)
+                && (!topic?.value || row.topics?.[topic.value])
                 && words.every(w => text.includes(w))).map(x => x.row);
             if (asc) rows.reverse();
             const pages = Math.ceil(rows.length / pageSize);
             page = Math.min(page, pages || 1);
             byId('sort').textContent = asc ? '↑ ' + t('Plus anciens','Älteste','Meno recenti')
                 : '↓ ' + t('Plus récents','Neueste','Più recenti');
-            const label = rows.length === 1 ? message : messages;
+            const label = reportView ? (rows.length === 1 ? report : reports)
+                : (rows.length === 1 ? message : messages);
             byId('resultsCount').textContent = rows.length + ' ' + (lang === 'de' ? label : label.toLowerCase());
             byId('results').innerHTML = rows.length
-                ? rows.slice((page - 1) * pageSize, page * pageSize).map(card).join('')
-                : `<p class="empty-state">${t('Aucun message trouvé.','Keine Botschaft gefunden.','Nessun messaggio trovato.')}</p>`;
+                ? rows.slice((page - 1) * pageSize, page * pageSize).map(reportView ? row => reportCard(row, data.audits) : card).join('')
+                : `<p class="empty-state">${reportView ? t('Aucun rapport trouvé.', 'Kein Bericht gefunden.', 'Nessun rapporto trovato.') : t('Aucun message trouvé.','Keine Botschaft gefunden.','Nessun messaggio trovato.')}</p>`;
             byId('pager').innerHTML = pages <= 1 ? '' : `<div class="pagination">
                 <button id="prev" ${page === 1 ? 'disabled' : ''}>← ${t('Précédent','Zurück','Indietro')}</button>
                 <span>${page} / ${pages}</span>
                 <button id="next" ${page === pages ? 'disabled' : ''}>${t('Suivant','Weiter','Avanti')} →</button>
             </div>`;
-            saveState({q: input.value, year: year.value, status: status.value, topic: topic.value,
+            saveState({q: input.value, year: year.value, status: status?.value, topic: topic?.value,
                 sort: asc ? 'asc' : '', page: page > 1 ? page : ''});
         }
         function refresh() { page = 1; draw(); }
@@ -206,9 +263,15 @@
             byId('resultsCount').focus();
             byId('resultsCount').scrollIntoView({block: 'start'});
         };
-        input.oninput = year.onchange = status.onchange = topic.onchange = refresh;
+        input.oninput = year.onchange = refresh;
+        if (!reportView) status.onchange = topic.onchange = refresh;
         byId('clear').onclick = () => { input.value = ''; input.focus(); refresh(); };
-        byId('reset').onclick = () => { input.value = year.value = status.value = topic.value = ''; asc = false; refresh(); };
+        byId('reset').onclick = () => {
+            input.value = year.value = '';
+            if (!reportView) status.value = topic.value = '';
+            asc = false;
+            refresh();
+        };
         byId('sort').onclick = () => { asc = !asc; refresh(); };
         draw();
     }
@@ -275,25 +338,39 @@
         };
     }
 
-    function showStats(data, yearOptions, initialYear, period) {
+    function showStats(data, yearOptions, initialYear, period, inventory) {
         const share = t('Part des messages','Anteil der Botschaften','Quota dei messaggi');
         const count = t('Nombre de messages','Anzahl Botschaften','Numero di messaggi');
         const withMention = t('Messages mentionnant le CDF','Botschaften mit Erwähnung der EFK','Messaggi che menzionano il CDF');
         const read = t('Messages analysés','Untersuchte Botschaften','Messaggi analizzati');
         const annual = Object.entries(data.reviewedByYear).map(([year, total]) => ({
+            reports: inventory?.reports.filter(r => yearOf(r) === year).length,
             year, total, n: data.messages.filter(r => yearOf(r) === year).length
         }));
         main.innerHTML = `<section class="global-summary">
             <h2>${heading}</h2>
-            <p class="intro">${withMention} · ${period}</p>
+            <p class="intro">${t('Mentions du CDF','Erwähnungen der EFK','Menzioni del CDF')} · ${period}</p>
             <div class="filters period">
                 <label>${t('Période','Zeitraum','Periodo')} <select id="year">${yearOptions}</select></label>
             </div>
+            ${inventory ? `<div id="combined" class="summary-cards" aria-live="polite"></div>`
+                : `<p role="alert">${t('Rapports indisponibles.', 'Berichte nicht verfügbar.', 'Rapporti non disponibili.')}</p>`}
+        </section>
+        ${inventory ? `<section class="stat-card">
+            <h3>${t('Messages et rapports par année','Botschaften und Berichte nach Jahr','Messaggi e rapporti per anno')}</h3>
+            <div class="legend">${messages}<span>${reports}</span></div>
+            <div id="comparison"></div>
+            <p class="hint">${t('Sélectionnez une année pour filtrer les deux séries. Chaque document compte une fois.',
+                'Wählen Sie ein Jahr für beide Reihen. Jedes Dokument zählt einmal.',
+                'Seleziona un anno per entrambe le serie. Ogni documento viene contato una sola volta.')}</p>
+        </section>` : ''}
+        <section class="stat-card">
+            <h3>${messages}</h3>
             <div id="summary" class="summary-cards" aria-live="polite"></div>
         </section>
         <section class="stat-card">
             <div class="chart-title">
-                <h3>${t('Évolution annuelle','Jährliche Entwicklung','Evoluzione annuale')}</h3>
+                <h3>${t('Évolution annuelle des messages','Botschaften nach Jahr','Messaggi per anno')}</h3>
                 <div class="filters"><select id="metric" aria-label="${t('Indicateur','Kennzahl','Indicatore')}">
                     ${option('count',count)}${option('share',share)}
                 </select></div>
@@ -310,7 +387,7 @@
         </section>
         <section class="stat-card" aria-labelledby="topicTitle">
             <div class="chart-title">
-                <h3 id="topicTitle">${t('Répartition par domaine','Verteilung nach Themen','Ripartizione per tematica')}</h3>
+                <h3 id="topicTitle">${t('Messages par domaine','Botschaften nach Themen','Messaggi per tematica')}</h3>
                 <div class="filters">
                     <label>${t('Année','Jahr','Anno')} <select id="topicYear">${yearOptions}</select></label>
                 </div>
@@ -326,22 +403,49 @@
         <details class="stat-card">
             <summary>${t('Sources et méthode','Quellen und Methode','Fonti e metodo')}</summary>
             <p class="hint">${t(
-                'Les messages de la Feuille fédérale sont regroupés par date du message. Recherche dans les textes français et contrôle des résultats en allemand et en italien. Chaque message compte une fois. Les rapports annuels et les simples renvois sont exclus.',
-                'Die Botschaften im Bundesblatt sind nach ihrem Datum gruppiert. Die Treffer der französischen Volltextsuche wurden auf Deutsch und Italienisch überprüft. Jede Botschaft zählt einmal. Jahresberichte und reine Verweise sind ausgeschlossen.',
-                'I messaggi del Foglio federale sono raggruppati per data del messaggio. I risultati della ricerca nei testi francesi sono stati verificati in tedesco e italiano. Ogni messaggio conta una volta. Sono esclusi i rapporti annuali e i semplici rimandi.')}</p>
+                'Les messages de la Feuille fédérale sont regroupés par date du message. Recherche dans les textes français et contrôle des résultats en allemand et en italien. Chaque message compte une fois. Les simples renvois et les rapports annuels sont exclus du décompte des messages.',
+                'Die Botschaften im Bundesblatt sind nach ihrem Datum gruppiert. Die Treffer der französischen Volltextsuche wurden auf Deutsch und Italienisch überprüft. Jede Botschaft zählt einmal. Jahresberichte und reine Verweise zählen nicht als Botschaften.',
+                'I messaggi del Foglio federale sono raggruppati per data del messaggio. I risultati della ricerca nei testi francesi sono stati verificati in tedesco e italiano. Ogni messaggio conta una volta. I rapporti annuali e i semplici rimandi non rientrano nel conteggio dei messaggi.')}</p>
             <p class="hint">${t(
                 'La part correspond aux messages mentionnant le CDF divisés par les messages analysés. Les numéros d’audit sont comptés une seule fois par période. Les travaux sans numéro et les motions constituent une sélection vérifiée.',
                 'Der Anteil bezieht sich auf alle untersuchten Botschaften. Jede Prüfungsnummer zählt pro Zeitraum nur einmal. Arbeiten ohne Nummer und Motionen bilden eine geprüfte Auswahl.',
                 'La quota è calcolata sul totale dei messaggi analizzati. Ogni numero di verifica conta una sola volta per periodo. I lavori senza numero e le mozioni costituiscono una selezione verificata.')}</p>
+            <p class="hint">${t(
+                'Les rapports sont classés par année de publication. Chaque recueil ou rapport compte une fois, même avec plusieurs traductions ou citations. La couverture hors Fedlex reste partielle. Le pourcentage ci-dessus concerne uniquement les messages.',
+                'Berichte werden nach Erscheinungsjahr gezählt. Sammelbände, Übersetzungen und mehrere Fundstellen zählen je Bericht nur einmal. Ausserhalb von Fedlex ist die Erhebung unvollständig. Die Prozentangabe betrifft nur Botschaften.',
+                'I rapporti sono raggruppati per anno di pubblicazione. Ogni raccolta annuale o rapporto conta una sola volta, anche con più traduzioni o citazioni. La copertura al di fuori di Fedlex è parziale. La percentuale riguarda solo i messaggi.')}</p>
             <p class="hint">Fedlex · ${date(data.asOf)} · ${data.excludedNotices} ${t('renvois exclus','Verweise ausgeschlossen','rimandi esclusi')}</p>
         </details>`;
         const year = byId('year'), topicYear = byId('topicYear'), metric = byId('metric');
         year.value = initialYear;
         if (params.get('metric') === 'share') metric.value = 'share';
+        if (inventory) {
+            const peak = Math.max(1, ...annual.flatMap(a => [a.n, a.reports]));
+            const bar = n => `<i style="height:${n / peak * 130}px"><b>${n}</b></i>`;
+            byId('comparison').innerHTML = annual.map(a => `<button type="button" data-year="${a.year}"
+                aria-label="${a.year}, ${messages} ${a.n}, ${reports} ${a.reports}">
+                <span>${bar(a.n)}${bar(a.reports)}</span>${a.year}</button>`).join('');
+            byId('comparison').onclick = event => {
+                const selected = event.target.closest('button')?.dataset.year;
+                if (!selected) return;
+                year.value = year.value === selected ? '' : selected;
+                render();
+            };
+        }
         let renderedYear;
         function render() {
             const y = year.value;
             const rows = data.messages.filter(r => !y || yearOf(r) === y);
+            if (inventory) {
+                const n = inventory.reports.filter(r => !y || yearOf(r) === y).length;
+                const counter = (count, label, url) => `<a class="summary-card" href="${url}">
+                    <span class="summary-number">${count}</span><span class="summary-label">${label} ›</span></a>`;
+                byId('combined').innerHTML = counter(rows.length, messages, listURL(y)) + counter(n, reports, reportURL(y))
+                    + `<div class="summary-card"><span class="summary-number">${rows.length+n}</span>
+                        <span class="summary-label">${t('Documents','Dokumente','Documenti')}</span></div>`;
+                byId('comparison').querySelectorAll('button').forEach(b =>
+                    b.setAttribute('aria-pressed', String(b.dataset.year === y)));
+            }
             if (renderedYear !== y) {
                 renderedYear = y;
                 topicYear.value = y;
@@ -387,17 +491,26 @@
         render();
     }
 
+    async function load(path) {
+        const response = await fetch(path);
+        if (!response.ok) throw new Error(path + ' HTTP ' + response.status);
+        return response.json();
+    }
+
     async function start() {
         try {
-            const response = await fetch('council_data.json');
-            if (!response.ok) throw new Error('HTTP ' + response.status);
-            const data = await response.json();
-            const years = Object.keys(data.reviewedByYear).sort().reverse();
+            const data = await load(reportView ? 'council_reports.json' : 'council_data.json');
+            const inventory = stats ? await load('council_reports.json').catch(error => {
+                console.error(error);
+                return null;
+            }) : null;
+            const years = reportView ? [...new Set(data.reports.map(yearOf))].sort().reverse()
+                : Object.keys(data.reviewedByYear).sort().reverse();
             const period = years.at(-1) + '–' + years[0];
             const year = years.includes(params.get('year')) ? params.get('year') : '';
             const yearOptions = option('',allYears) + years.map(y => option(y,y)).join('');
-            data.messages.sort((a,b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
-            (stats ? showStats : showList)(data, yearOptions, year, period);
+            (data.messages || data.reports).sort((a,b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
+            (stats ? showStats : showList)(data, yearOptions, year, period, inventory);
         } catch (error) {
             console.error('Council data', error);
             main.innerHTML = `<section class="search-section" role="alert">

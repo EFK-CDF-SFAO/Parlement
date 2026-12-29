@@ -1,18 +1,19 @@
 # Monitoring CDF · EFK Monitoring
 
-Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamentary business, plenary debates and Federal Council messages. The site uses **Monitoring CDF** in French and Italian and **EFK Monitoring** in German.
+Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamentary business, plenary debates, Federal Council messages and reports. The site uses **Monitoring CDF** in French and Italian and **EFK Monitoring** in German.
 
 **Open the monitor** · [Français](https://efk-cdf-sfao.github.io/Parlement/home.html) · [Deutsch](https://efk-cdf-sfao.github.io/Parlement/home_de.html) · [Italiano](https://efk-cdf-sfao.github.io/Parlement/home_it.html)
 
-[Parliamentary objects](https://efk-cdf-sfao.github.io/Parlement/objects.html) · [Debates](https://efk-cdf-sfao.github.io/Parlement/debates.html) · [Statistics](https://efk-cdf-sfao.github.io/Parlement/stats.html) · [Federal Council](https://efk-cdf-sfao.github.io/Parlement/council.html) · [Federal Council statistics](https://efk-cdf-sfao.github.io/Parlement/council_stats.html) · [Download the data](#published-data)
+[Parliamentary objects](https://efk-cdf-sfao.github.io/Parlement/objects.html) · [Debates](https://efk-cdf-sfao.github.io/Parlement/debates.html) · [Statistics](https://efk-cdf-sfao.github.io/Parlement/stats.html) · [Messages](https://efk-cdf-sfao.github.io/Parlement/council.html) · [Reports](https://efk-cdf-sfao.github.io/Parlement/reports.html) · [Federal Council statistics](https://efk-cdf-sfao.github.io/Parlement/council_stats.html) · [Download the data](#published-data)
 
 ## What you can explore
 
 - **Parliamentary objects.** Search motions, postulates, interpellations and questions. Filter by council, party, department, topic, legislature or session. See whether the author, the Federal Council or both mentioned the SFAO.
 - **Debates.** Read individual contributions from the Official Bulletin and filter them by speaker, party or session. The monitor counts speeches individually, so several entries can relate to the same object.
 - **Statistics.** Compare activity by year, party and council. Select a word in the title word cloud to open the corresponding objects. The word cloud follows the selected language and filters.
-- **Federal Council.** Filter messages by year, dossier status and topic. Search by title, excerpt, message number, audit or motion. Select a title to open the Curia Vista dossier, or follow the PDF link to the page that mentions the SFAO in your selected language. Cards also show the Federal Gazette reference and link to available audits.
-- **Federal Council statistics.** Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to update the summary and topic breakdown. The chart shows the six most frequent topics first. Expand it to see all topics, or select a topic to read the matching messages for that year.
+- **Federal Council messages.** Filter messages by year, dossier status and topic. Search by title, excerpt, message number, audit or motion. Select a title to open the Curia Vista dossier, or follow the PDF link to the page that mentions the SFAO in your selected language. Cards also show the Federal Gazette reference and link to available audits.
+- **Federal Council reports.** Search the verified passages, titles, audit numbers and parliamentary references. Filter by year. The report link opens the cited page and identifies the language when a local passage is unavailable.
+- **Federal Council statistics.** Select a year to compare messages and reports. Select either count to open its list. Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to update the summary and topic breakdown. The chart shows the six most frequent topics first. Expand it to see all topics, or select a topic to read the matching messages for that year.
 - **Political finance.** The TPF label highlights potential references to transparency in political financing from 2020 onward.
 
 The [session calendar](sessions.json) starts with the 50th legislature in November 2015. The home page follows the calendar in all three languages.
@@ -21,7 +22,7 @@ The [session calendar](sessions.json) starts with the 50th legislature in Novemb
 - **After a session.** The session recap stays on the home page for up to 14 days after the session closes. A new session takes priority.
 - **Between sessions.** The page shows up to six objects submitted or updated in the last 14 days and up to six speeches delivered during the same period.
 
-All three views end with up to three Federal Council messages dated less than one calendar month ago. Each card opens the Fedlex PDF in the selected language at the page mentioning the SFAO. A pixel-text notice indicates an empty period. The archive links remain available.
+All three views end with up to three Federal Council messages or reports in total dated less than one calendar month ago. Each card opens the cited page of the official document. A language code on report cards flags a fallback edition. A pixel-text notice indicates an empty period. The archive links remain available.
 
 <details>
 <summary>View a screenshot of the public site</summary>
@@ -97,8 +98,15 @@ The two federal update workflows have no GitHub cron schedule. Their R scripts, 
 | Parliamentary objects | [cdf_efk_data.json](cdf_efk_data.json) | [Objects workbook](Objets_parlementaires_CDF_EFK.xlsx) | `shortId` |
 | Debate contributions | [debates_data.json](debates_data.json) | [Debates workbook](Debats_CDF_EFK.xlsx) | `id` |
 | Federal Council messages | [council_data.json](council_data.json) | JSON only | `id` (business number) |
+| Federal Council reports | [council_reports.json](council_reports.json) | JSON only | `id` (report reference) |
 
 The objects and debates JSON files contain a `meta` object and an `items` array. Use the **debates JSON** for historical analysis. The debates workbook covers the sessions examined in the latest run, so its row count can be smaller than the archive. [new_ids_debates_tracking.json](new_ids_debates_tracking.json) tracks recently added contributions.
+
+### Federal Council reports
+
+The initial [report inventory](council_reports.json) contains 74 reports identified for 2015–2026. It combines Federal Gazette references with full texts from Parliament, the Federal Chancellery and federal offices. Coverage outside Fedlex is partial. It is a reviewed snapshot. The existing Raspberry Pi message collector does not update it.
+
+Reports are counted once across translations, multiple passages and joint responses to several parliamentary requests. Some entries only have a publication year or month. They appear in annual totals and are excluded from the rolling one-month home feed. The title is localized for navigation. The excerpt, page and source document always use the same edition. The Italian list identifies French passages where Italian evidence was unavailable.
 
 ### Federal Council messages
 

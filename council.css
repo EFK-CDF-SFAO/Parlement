@@ -160,3 +160,40 @@ body[data-view="council_stats"] #council h2 { font-size: 1.4rem; }
 @media (max-width: 680px) {
     #council .list-controls { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Federal Council reports and comparison by year */
+[data-view="reports"] #council .list-controls { grid-template-columns: minmax(0, 1fr) auto; }
+#council .report-badge { background: #eeeafa; color: #624092; }
+#council .report-note { margin-top: .8rem; font-size: .93rem; }
+#council .more-passages { margin-top: .9rem; border-top: 1px solid var(--border); padding-top: .6rem; }
+#council .card-id { white-space: normal; }
+#council #combined { grid-template-columns: repeat(3,minmax(0,1fr)); gap: .6rem; }
+#council .legend { margin: .6rem 0; font-size: .9rem; }
+#council .legend span { margin-left: 1rem; }
+#council .legend::before, #council .legend span::before {
+    content: ''; display: inline-block; width: .75rem; height: .75rem;
+    margin-right: .35rem; border-radius: 3px; background: #0d7377;
+}
+#comparison { display: grid; grid-template-columns: repeat(auto-fit,minmax(52px,1fr)); margin: .75rem 0; }
+#comparison button {
+    cursor: pointer; background: none; border: 0; border-radius: 5px; padding: .3rem;
+    font: inherit; font-size: .83rem; color: #343b47;
+}
+#comparison button:is(:hover,[aria-pressed=true]) { background: #f1f2f6; }
+#comparison button span {
+    display: flex; align-items: end; justify-content: center; gap: 4px;
+    height: 155px; border-bottom: 1px solid var(--border); margin-bottom: .35rem;
+}
+#comparison i { width: 38%; max-width: 26px; background: #0d7377; position: relative; border-radius: 3px 3px 0 0; }
+#comparison i+i, #council .legend span::before { background: #7654a9; }
+#comparison b { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-size: .75rem; font-style: normal; }
+@media (max-width: 840px) {
+    #comparison { grid-template-columns: repeat(6,1fr); }
+    #council #combined .summary-card { min-width: 0; padding: .65rem .1rem; }
+    #council #combined .summary-label { font-size: .76rem; overflow-wrap: anywhere; }
+    #council #combined .summary-number { font-size: 1.6rem; }
+}
+@media (max-width: 380px) {
+    #comparison { grid-template-columns: repeat(4,1fr); }
+    [data-view="reports"] #council .list-controls { grid-template-columns: 1fr; }
+}

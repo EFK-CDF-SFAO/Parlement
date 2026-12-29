@@ -88,39 +88,57 @@
         </div>`;
     }
 
-    function messageCard(row) {
+    function councilCard({row, report}) {
         const v = row.versions[lang];
-        const pdf = new URL(v.pdf);
-        if (pdf.origin !== 'https://fedlex.data.admin.ch' || !Number.isInteger(v.page) || v.page < 1) {
-            throw new Error('Invalid Fedlex reference');
+        const edition = report && [lang, 'fr', 'de', 'it'].find(l => row.versions[l]?.passages?.length);
+        const pdf = new URL(report ? row.versions[edition].passages[0].url : v.pdf);
+        if (!report) pdf.hash = 'page=' + v.page;
+        const page = pdf.hash.match(/^#page=([1-9]\d*)$/)?.[1];
+        if (!page || !/^https:\/\/(fedlex\.data\.admin|www\.parlament|www\.(?:bsv|bag|newsd|efd|efv|bakom|bk)\.admin)\.ch\//.test(pdf.href)) {
+            throw new Error('Invalid Federal Council reference');
         }
-        pdf.hash = 'page=' + v.page;
+        const type = report ? t('Rapport','Bericht','Rapporto') : t('Message','Botschaft','Messaggio');
         const card = document.createElement('a');
         card.className = 'intervention-card msg';
         card.classList.toggle('card-new', inPeriod(row.date, newLimit));
         card.href = pdf.href;
         card.target = '_blank';
         card.rel = 'noopener noreferrer';
-        card.title = t('Ouvrir le PDF à la page', 'PDF öffnen auf Seite', 'Apri il PDF a pagina') + ' ' + v.page;
+        card.title = t('Ouvrir le PDF à la page', 'PDF öffnen auf Seite', 'Apri il PDF a pagina') + ' ' + page;
         card.innerHTML = `<div class="card-header"><span class="card-id"></span></div>
             <div class="card-title"></div>
             <div class="card-footer"><span class="card-author"></span><time></time></div>
             <span class="sr-only"></span>`;
-        card.querySelector('.card-id').textContent = row.id + ' (' + v.reference + ')';
+        card.querySelector('.card-id').textContent = report ? v.reference : row.id + ' (' + v.reference + ')';
         card.querySelector('.card-title').textContent = v.title;
-        card.querySelector('.card-author').textContent = v.status;
+        card.querySelector('.card-author').textContent = report
+            ? type + (edition === lang ? '' : ' (' + edition.toUpperCase() + ')')
+            : type + (v.status ? ' · ' + v.status : '');
         card.querySelector('time').dateTime = row.date;
         card.querySelector('time').textContent = dateLabel(row.date);
         card.querySelector('.sr-only').textContent = card.title;
         return card;
     }
 
-    function renderMessages(data) {
-        const rows = data.messages.filter(row => inPeriod(row.date, monthLimit))
-            .sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id)).slice(0, 3);
-        if (!rows.length) return empty(messages);
-        messages.replaceChildren(...rows.map(messageCard));
-        addPeriod(messages, t('Moins d’un mois', 'Letzter Monat', 'Ultimo mese'));
+    function renderCouncil([letters, inventory]) {
+        const entries = [
+            ...(letters.value?.messages || []).map(row => ({row, report: false})),
+            ...(inventory.value?.reports || []).map(row => ({row, report: true}))
+        ];
+        const rows = entries.filter(({row}) => /^\d{4}-\d{2}-\d{2}$/.test(row.date) && inPeriod(row.date, monthLimit))
+            .sort((a, b) => b.row.date.localeCompare(a.row.date) || b.row.id.localeCompare(a.row.id)).slice(0, 3);
+        if (rows.length) {
+            messages.replaceChildren(...rows.map(councilCard));
+            addPeriod(messages, t('Moins d’un mois', 'Letzter Monat', 'Ultimo mese'));
+        } else {
+            messages.replaceChildren();
+        }
+        const failed = [letters, inventory].find(feed => feed.status === 'rejected');
+        if (failed) {
+            const note = document.createElement('p');
+            unavailable(note, failed.reason);
+            messages.append(note);
+        } else if (!rows.length) empty(messages);
     }
 
     function recentDate(day, prefix = '') {
@@ -189,7 +207,8 @@
         if (container === objects && document.body.dataset.phase === 'post') displayLatestUpdatedTitle();
     }
 
-    load('council_data.json').then(renderMessages).catch(error => unavailable(messages, error));
+    Promise.allSettled([load('council_data.json'), load('council_reports.json')])
+        .then(renderCouncil).catch(error => unavailable(messages, error));
     const period = load(SESSIONS_URL).then(data => {
         const selected = selectPeriod(data.sessions);
         renderBanner(selected);

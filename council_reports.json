@@ -1,0 +1,3802 @@
+{
+  "asOf": "2026-12-29",
+  "reports": [
+    {
+      "id": "Postulat 23.4315",
+      "date": "2026-10-02",
+      "versions": {
+        "fr": {
+          "title": "Bilan global du traçage des contacts durant la pandémie de COVID-19",
+          "reference": "Postulat 23.4315",
+          "source": "OFSP",
+          "passages": [
+            {
+              "url": "https://www.bag.admin.ch/dam/fr/sd-web/xUiYBkeH3cYS/Rapport%20du%20Conseil%20f%C3%A9d%C3%A9ral%20%C3%A9tabli%20en%20ex%C3%A9cution%20du%20postulat%2023.4315%20de%20la%20Commission%20de%20gestion%20du%20Conseil%20des%20%C3%89tats%20(CdG-E)%20du%2012%20octobre%202023.pdf#page=14",
+              "quote": "En 2022, le Contrôle fédéral des finances (CDF) a examiné l’engagement de personnes astreintes au service militaire, à la protection civile et au service civil pendant la pandémie de COVID-19 (CDF-20542).",
+              "note": "Le rapport reprend une recommandation du CDF sur la mobilisation du personnel pendant la pandémie.",
+              "vol": "",
+              "businesses": [
+                "23.4315"
+              ],
+              "audits": [
+                "20542"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Allgemeine Bilanz des Contact-Tracings während der COVID-19-Pandemie",
+          "reference": "Postulat 23.4315",
+          "source": "BAG",
+          "passages": [
+            {
+              "url": "https://www.bag.admin.ch/dam/de/sd-web/xUiYBkeH3cYS/Bericht%20des%20Bundesrates%20in%20Erf%C3%BCllung%20des%20Postulates%2023.4315%20der%20Gesch%C3%A4ftspr%C3%BCfungskommission%20des%20St%C3%A4nderates%20(GPK-S)%20vom%2012.%20Oktober%202023.pdf#page=14",
+              "quote": "… Einsatzvoraussetzungen, Dauer und Koordination. Auf Empfehlung der Eidgenössische Finanzkontrolle (EFK), welche 2022 den Einsatz von Dienstpflichtigen der Armee, des Zivilschutzes und des Zivildienstes …",
+              "businesses": [
+                "23.4315"
+              ],
+              "audits": [
+                "20542"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Bilancio complessivo del tracciamento dei contatti durante la pandemia di COVID-19",
+          "reference": "Postulato 23.4315",
+          "source": "UFSP"
+        }
+      }
+    },
+    {
+      "id": "2026-1163",
+      "date": "2026-05-12",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2025",
+          "reference": "FF 2026 1163",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/jWL8UlJKhjsO/Rapport%20du%20Conseil%20f%C3%A9d%C3%A9ral%20-%20Motions%20et%20postulats%20des%20Chambres%20f%C3%A9d%C3%A9rales%202025.pdf#page=5",
+              "quote": "… Enfin, le Conseil fédéral a demandé au Contrôle fédéral des finances le 26 septembre 2024 d’examiner la question de l’assurance-qualité dans …",
+              "note": "Le Conseil fédéral évoque le mandat donné au CDF sur la qualité des bases de décision et les suites de ses recommandations pour justifier la proposition de classement.",
+              "vol": "",
+              "businesses": [
+                "19.3435"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der eidgenössischen Räte im Jahr 2025. Auszug: Kapitel I",
+          "reference": "BBl 2026 1163",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf#page=5",
+              "quote": "… verabschiedet. Schliesslich hat der Bundesrat die EFK am 26. September 2024 ersucht, die Qualitätssicherung bei der Ausarbeitung von Entscheidgrundlagen …",
+              "vol": "",
+              "businesses": [
+                "19.3435"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati delle Camere federali 2025. Estratto: Capitolo I",
+          "reference": "FF 2026 1163",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/jWL8UlJKhjsO/Rapporto%20del%20Consiglio%20federale%20sulla%20gestione%20-%20Mozioni%20e%20postulati%20delle%20Camere%20federali%20del%202025.pdf#page=5",
+              "quote": "… settembre 2024, il Consiglio federale ha chiesto al Controllo federale delle finanze (CDF) di verificare la garanzia della qualità nell’elaborazione delle basi decisionali all’attenzione …",
+              "vol": "",
+              "businesses": [
+                "19.3435"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Motion 22.4255",
+      "date": "2026-05-06",
+      "versions": {
+        "fr": {
+          "title": "Financement des projets de numérisation décentralisés",
+          "reference": "Motion 22.4255",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.efd.admin.ch/dam/fr/sd-web/gYB3LR3kY-Ld/bericht-br-finanzierung-dezentrale-digitalisierungsprojekte-fr.pdf#page=20",
+              "quote": "Cette initiative découle d’une recommandation du Contrôle fédéral des finances, qui avait suggéré dans le cadre de son audit du projet Infostar de développer et de mettre en place une solution appropriée",
+              "note": "La recommandation porte sur un catalogue de logiciels libres pour la Confédération.",
+              "vol": "",
+              "businesses": [
+                "22.4255"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Finanzierung dezentraler Digitalisierungsvorhaben",
+          "reference": "Motion 22.4255",
+          "source": "EFD",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2022/20224255/Bericht%20BR%20D.pdf#page=19",
+              "quote": "… schafft. Diese Initiative geht auf eine Empfehlung der Eidgenössischen Finanzkontrolle EFK zurück, die im Rahmen ihrer Prüfung des Projekts Infostar angeregt hat, eine geeignete Lösung …",
+              "businesses": [
+                "22.4255"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Finanziamento dei progetti di digitalizzazione decentralizzati",
+          "reference": "Mozione 22.4255",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2022/20224255/Bericht%20BR%20I.pdf#page=19",
+              "quote": "… Questa iniziativa fa seguito a una raccomandazione del Controllo federale delle finanze, che nell’ambito della verifica del progetto Infostar ha suggerito di sviluppare e introdurre una …",
+              "businesses": [
+                "22.4255"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Postulats 21.3877 · 21.3968",
+      "date": "2026-04-01",
+      "versions": {
+        "fr": {
+          "title": "Évaluation de la réforme structurelle de la prévoyance professionnelle",
+          "reference": "Postulats 21.3877 · 21.3968",
+          "source": "OFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/fr/sd-web/VI-Kj4bD9Q39/Beilage%2B01%2BBericht%2BFR%2Bzu%2BBRA%2BEDI.pdf#page=30",
+              "quote": "Contrôle fédéral des finances, Évaluation des coûts administratifs dans le 2e pilier, p. 23 ss",
+              "note": "Les notes 67 et 69 citent l’évaluation du CDF sur les coûts administratifs dans le deuxième pilier.",
+              "vol": "",
+              "businesses": [
+                "21.3877",
+                "21.3968"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Evaluation der Strukturreform in der beruflichen Vorsorge",
+          "reference": "Postulate 21.3877 · 21.3968",
+          "source": "BSV",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/de/sd-web/VI-Kj4bD9Q39/Beilage%2B01%2BBericht%2BDE%2Bzu%2BBRA%2BEDI.pdf#page=28",
+              "quote": "… Vorsorge | Geschäft | Das Schweizer Parlament. 67 EFK, Évaluation des coûts administratifs dans le 2e pilier, S. 23ff Évaluation des coûts administratifs …",
+              "businesses": [
+                "21.3877",
+                "21.3968"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Valutazione della riforma strutturale della previdenza professionale",
+          "reference": "Postulati 21.3877 · 21.3968",
+          "source": "UFAS"
+        }
+      }
+    },
+    {
+      "id": "2026-463",
+      "date": "2026-03-04",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2025 du Conseil fédéral",
+          "reference": "FF 2026 463",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2026/40/fr/pdf-a/fedlex-data-admin-ch-eli-fgae-2026-40-fr-pdf-a-2.pdf#page=130",
+              "quote": "… n’ont été que partiellement atteints. Le Contrôle fédéral des finances (CDF) a constaté d’importantes lacunes en matière de gestion de la conformité …",
+              "note": "Le CDF a constaté des lacunes importantes dans la gestion de la conformité et la gouvernance de RUAG MRO. Le Conseil fédéral attend des mesures correctives.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht 2025 des Bundesrates",
+          "reference": "BBl 2026 463",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2026/40/de/pdf-a/fedlex-data-admin-ch-eli-fgae-2026-40-de-pdf-a-2.pdf#page=130",
+              "quote": "… strategischen Ziele wurden nur teilweise erreicht. Die Eidgenössische Finanzkontrolle (EFK) hat erhebliche Mängel in der Compliance und Governance der RUAG MRO festgestellt, deren Behebung …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione 2025 del Consiglio federale",
+          "reference": "FF 2026 463",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2026/40/it/pdf-a/fedlex-data-admin-ch-eli-fgae-2026-40-it-pdf-a-2.pdf#page=130",
+              "quote": "… obiettivi strategici sono stati parzialmente raggiunti. Il Controllo federale delle finanze CDF ha riscontrato notevoli lacune nella compliance e nella governance della RUAG MRO, da colmare …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-200",
+      "date": "2026-02-03",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur la politique économique extérieure 2025 comprenant le rapport sur les mesures tarifaires prises en 2025",
+          "reference": "FF 2026 200",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2026/1/fr/pdf-a/fedlex-data-admin-ch-eli-fgae-2026-1-fr-pdf-a.pdf#page=46",
+              "quote": "… de ses activités. En 2024 déjà, le Contrôle fédéral des finances (CDF) a jugé bonne la gestion des risques dans les activités opérationnelles …",
+              "note": "Le CDF relève la bonne gestion des risques opérationnels de SIFEM et recommande de formaliser davantage son système de gestion des risques.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            },
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2026/1/fr/pdf-a/fedlex-data-admin-ch-eli-fgae-2026-1-fr-pdf-a.pdf#page=51",
+              "quote": "… qui a également été proposée par le Contrôle fédéral des finances (CDF) dans le cadre d’un examen précédent, permet de réaliser des gains …",
+              "note": "Le rapport relie la prolongation de la validité des autorisations d’exportation, d’importation et de transit de matériel de guerre à une proposition du CDF.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht zur Aussenwirtschaftspolitik 2025 einschliesslich Bericht über zolltarifarische Massnahmen im Jahr 2025",
+          "reference": "BBl 2026 200",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2026/1/de/pdf-a/fedlex-data-admin-ch-eli-fgae-2026-1-de-pdf-a.pdf#page=44",
+              "quote": "… berücksichtigen sollte. Bereits im Jahr 2024 bewertete die Eidgenössische Finanzkontrolle (EFK) das Risikomanagement im operativen Geschäft der Entwicklungsfinanzierungsgesellschaft des …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sulla politica economica esterna 2025 comprendente il rapporto concernente le misure tariffali adottate nel 2025",
+          "reference": "FF 2026 200",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2026/1/it/pdf-a/fedlex-data-admin-ch-eli-fgae-2026-1-it-pdf-a.pdf#page=45",
+              "quote": "… povertà in tutte le sue attività. Già nel 2024 il Controllo federale delle finanze (CDF) aveva espresso un giudizio positivo sulla gestione dei rischi nelle attività operative della …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Postulats 15.3464 · 17.4160 · 19.3423 · 23.4275 · 24.3029",
+      "date": "2026-01-28",
+      "versions": {
+        "fr": {
+          "title": "Investissements des hôpitaux suisses et planification hospitalière cantonale",
+          "reference": "Postulats 15.3464 · 17.4160 · 19.3423 · 23.4275 · 24.3029",
+          "source": "OFSP",
+          "passages": [
+            {
+              "url": "https://www.bag.admin.ch/dam/fr/sd-web/qsUvJJv1r6Nh/Investissements%20des%20h%C3%B4pitaux%20suisses%20et%20planification%20hospitali%C3%A8re%20cantonale.pdf#page=21",
+              "quote": "Le rapport du 31 janvier 2025 du Contrôle fédéral des finances (CDF), intitulé « Évaluation des mécanismes visant un usage approprié de l’imagerie médicale »",
+              "note": "La note 4 renvoie à l’évaluation de l’imagerie médicale du 31 janvier 2025.",
+              "vol": "",
+              "businesses": [
+                "15.3464",
+                "17.4160",
+                "19.3423",
+                "23.4275",
+                "24.3029"
+              ],
+              "audits": [
+                "22613"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Investitionen der Schweizer Spitäler und kantonale Spitalplanung",
+          "reference": "Postulate 15.3464 · 17.4160 · 19.3423 · 23.4275 · 24.3029",
+          "source": "BAG",
+          "passages": [
+            {
+              "url": "https://www.bag.admin.ch/dam/de/sd-web/qsUvJJv1r6Nh/Investitionen%20der%20Schweizer%20Spit%C3%A4ler%20und%20kantonale%20Spitalplanung.pdf#page=21",
+              "quote": "… Verwendung bildgebender Verfahren in der Medizin\" der Eidgenössische Finanzkontrolle (EFK) vom 31. Januar 2025 kommt zum Schluss, dass in der Schweiz die höchste Dichte an MRI- und …",
+              "businesses": [
+                "15.3464",
+                "17.4160",
+                "19.3423",
+                "23.4275",
+                "24.3029"
+              ],
+              "audits": [
+                "22613"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Investimenti degli ospedali svizzeri e pianificazione ospedaliera cantonale",
+          "reference": "Postulati 15.3464 · 17.4160 · 19.3423 · 23.4275 · 24.3029",
+          "source": "UFSP",
+          "passages": [
+            {
+              "url": "https://www.bag.admin.ch/dam/fr/sd-web/RtPJ2cLjud0a/Investimenti%20degli%20ospedali%20svizzeri%20e%20pianificazione.pdf#page=19",
+              "quote": "… meccanismi volti a un impiego appropriato dell’imaging» del Controllo federale delle finanze (CDF) del 31 gennaio 2025 giunge alla conclusione che la Svizzera ha la più alta densità di apparecchiature …",
+              "businesses": [
+                "15.3464",
+                "17.4160",
+                "19.3423",
+                "23.4275",
+                "24.3029"
+              ],
+              "audits": [
+                "22613"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Postulats 22.4394 · 23.4341",
+      "date": "2026-01-14",
+      "versions": {
+        "fr": {
+          "title": "Extension du catalogue des prestations de l’assurance obligatoire des soins et bilan du programme d’évaluation des technologies de la santé de la Confédération",
+          "reference": "Postulats 22.4394 · 23.4341",
+          "source": "OFSP",
+          "passages": [
+            {
+              "url": "https://www.bag.admin.ch/dam/fr/sd-web/8Qv2DUrRxl3c/Rapport%20du%20Conseil%20f%C3%A9d%C3%A9ral%20donnant%20suite%20aux%20postulats%2022.4394%20Herzog%20Verena%20et%2023.4341%20CdG-E.pdf#page=17",
+              "quote": "le Contrôle fédéral des finances (CDF) a publié en 2020 le rapport « Efficience de la procédure portant sur les technologies de la santé »",
+              "note": "Les notes 14 et 15 citent l’évaluation de 2020 et le suivi des recommandations en 2024.",
+              "vol": "",
+              "businesses": [
+                "22.4394",
+                "23.4341"
+              ],
+              "audits": [
+                "19084",
+                "24618"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Entwicklung des Leistungskatalogs der obligatorischen Krankenpflegeversicherung und Bilanz des Programms zur Bewertung von Gesundheitstechnologien des Bundes",
+          "reference": "Postulate 22.4394 · 23.4341",
+          "source": "BAG",
+          "passages": [
+            {
+              "url": "https://www.bag.admin.ch/dam/de/sd-web/8Qv2DUrRxl3c/Bericht%20des%20Bundesrates%20in%20Erf%C3%BCllung%20der%20Postulate%2022.4394%20Herzog%20Verena%20und%2023.4341%20GPK-S.pdf#page=17",
+              "quote": "… von der Zwischenbilanz des Programms Kenntnis.13 Die Eidgenössische Finanzkontrolle (EFK) verfasste 2020 zudem den Bericht «Prüfung der Verfahrenseffizienz von Health Technology Assessments»14 …",
+              "businesses": [
+                "22.4394",
+                "23.4341"
+              ],
+              "audits": [
+                "19084",
+                "24618"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Estensione del catalogo delle prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie e bilancio del programma federale di valutazione delle tecnologie sanitarie",
+          "reference": "Postulati 22.4394 · 23.4341",
+          "source": "UFSP"
+        }
+      }
+    },
+    {
+      "id": "Exercice 2025",
+      "date": "2026",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2025 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2025",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/dhA64WwcC3pN/Aggregierter-Bericht-2025-f.pdf#page=15",
+              "quote": "Organe de révision externe : Contrôle fédéral des finances, Berne",
+              "note": "Exercice 2025. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2025",
+          "reference": "Geschäftsjahr 2025",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/dhA64WwcC3pN/Aggregierter-Bericht-2025-d.pdf#page=5",
+              "quote": "… Geschäftsführer: M. Kaeppeli Ext. Revisionsstelle: Eidg. Finanzkontrolle Bern Würdigung der Ergebnisse 2025 in Kürze* Der ETH-Bereich hat die strategischen Ziele mehrheitlich …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2025",
+          "reference": "Esercizio 2025",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "P21.3604",
+      "date": "2025-06-20",
+      "versions": {
+        "fr": {
+          "title": "Fonctions de la Centrale de compensation en matière d’exécution et de surveillance au sein de l’administration fédérale",
+          "reference": "Postulat 21.3604",
+          "source": "Parlement",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2021/20213604/Bericht%20BR%20F.pdf#page=2",
+              "quote": "… déposées au Parlement. Deux rapports du Contrôle fédéral des finances (CDF) de 2015 et 2021 qui portaient sur la surveillance matérielle et …",
+              "note": "Le résumé s’appuie sur deux rapports du CDF concernant la surveillance de l’AVS. Les risques relevés sont développés au chapitre 5.1.",
+              "vol": "",
+              "businesses": [
+                "21.3604",
+                "21.4340"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Aufgaben der Zentralen Ausgleichsstelle beim Vollzug und bei der Aufsicht innerhalb der Bundesverwaltung",
+          "reference": "Postulat 21.3604",
+          "source": "Parlament",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2021/20213604/Bericht%20BR%20D.pdf#page=2",
+              "quote": "… Vorstösse des Parlaments. Auslöser waren zwei Berichte der Eidgenössischen Finanzkontrolle (EFK) von 2015 und 2021, welche die fachliche und finanzielle Aufsicht über die Alters- und Hinterlassenenversicherung …",
+              "vol": "",
+              "businesses": [
+                "21.3604",
+                "21.4340"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Compiti dell’Ufficio centrale di compensazione in materia di esecuzione e vigilanza nell’Amministrazione federale",
+          "reference": "Postulato 21.3604",
+          "source": "Parlamento"
+        }
+      }
+    },
+    {
+      "id": "Postulat 21.3454",
+      "date": "2025-06-20",
+      "versions": {
+        "fr": {
+          "title": "Conséquences du « Covid long »",
+          "reference": "Postulat 21.3454",
+          "source": "OFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/fr/sd-web/5JzHjQYvslPr/br-bericht-long-covid.pdf#page=12",
+              "quote": "Contrôle fédéral des finances (2022) : Évaluation de l’allocation pour perte de gain COVID-19 pour les indépendants",
+              "note": "La note 20 renvoie à l’évaluation des allocations pour perte de gain COVID-19 versées aux indépendants.",
+              "vol": "",
+              "businesses": [
+                "21.3454"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Folgen von Long Covid",
+          "reference": "Postulat 21.3454",
+          "source": "BSV",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/de/sd-web/5JzHjQYvslPr/br-bericht-long-covid.pdf#page=12",
+              "quote": "… (abgerufen am 07.08.2024), S. 24. 19 BBl 2022 858 24. 20 Eidgenössische Finanzkontrolle (EFK) (2022): Evaluation des Corona-Erwerbsersatzes für Selbständigerwerbende Bundesamt für Sozialversicherungen. …",
+              "businesses": [
+                "21.3454"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Conseguenze del COVID lungo",
+          "reference": "Postulato 21.3454",
+          "source": "UFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/it/sd-web/5JzHjQYvslPr/br-bericht-long-covid.pdf#page=12",
+              "quote": "… sindrome post COVID-19. 19 FF 2022 858 pag. 23 20 Controllo federale delle finanze 2022. 21 Po. Gysi Barbara 20.3721 Istituti quali le case per anziani, le case di cura e le case …",
+              "businesses": [
+                "21.3454"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2025-1459",
+      "date": "2025-05-07",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2024",
+          "reference": "FF 2025 1459",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/cNX9cSS0OkHV/mopo24.pdf#page=26",
+              "quote": "… être soumises à la surveillance du Contrôle fédéral des finances (Olivier Feller) Texte déposé: Le Conseil fédéral est chargé d'examiner les …",
+              "note": "Le Conseil fédéral cite son rapport du 13 décembre 2024 sur le périmètre de surveillance du CDF et propose le classement du postulat.",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der eidgenössischen Räte im Jahr 2024. Auszug: Kapitel I",
+          "reference": "BBl 2025 1459",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf#page=26",
+              "quote": "… Generalsekretariat 2016 P 15.4112 Aufsicht durch die Eidgenössische Finanzkontrolle. Prüfung der Kriterien für die Unterstellung von Organisationen ausserhalb der Bundesverwaltung …",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati delle Camere federali 2024. Estratto: Capitolo I",
+          "reference": "FF 2025 1459",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/cNX9cSS0OkHV/mopo24.pdf#page=25",
+              "quote": "… federale devono essere sottoposte alla vigilanza del Controllo federale delle finanze (Olivier Feller) Testo depositato: Il Consiglio federale è incaricato di esaminare i criteri secondo …",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2025-673",
+      "date": "2025-03-05",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2024 du Conseil fédéral",
+          "reference": "FF 2025 673",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2025/2/fr/pdf-a/fedlex-data-admin-ch-eli-fgae-2025-2-fr-pdf-a.pdf#page=75",
+              "quote": "… La stratégie actuelle est évaluée par le Contrôle fédéral des finances. Le rapport final de ce dernier n’est pas encore disponible, mais ses …",
+              "note": "Les conclusions de l’évaluation du CDF devaient, si possible, être prises en compte dans la nouvelle stratégie de lutte contre la corruption.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht 2024 des Bundesrates",
+          "reference": "BBl 2025 673",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2025/2/de/pdf-a/fedlex-data-admin-ch-eli-fgae-2025-2-de-pdf-a.pdf#page=75",
+              "quote": "… verabschieden. Die bisherige Strategie wird durch die Eidgenössische Finanzkontrolle evaluiert. Dieser finale Bericht liegt noch nicht vor, dessen Ergebnisse sollen nach Möglichkeit …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione 2024 del Consiglio federale",
+          "reference": "FF 2025 673",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2025/2/it/pdf-a/fedlex-data-admin-ch-eli-fgae-2025-2-it-pdf-a.pdf#page=73",
+              "quote": "… adottare la nuova strategia contro la corruzione. Il Controllo federale delle finanze sta attualmente valutando la strategia precedente. Il rapporto finale non è ancora disponibile, …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2025-365",
+      "date": "2025-02-06",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur la politique économique extérieure 2024 comprenant le rapport sur les mesures tarifaires prises en 2024",
+          "reference": "FF 2025 365",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2025/1/fr/pdf-a/fedlex-data-admin-ch-eli-fgae-2025-1-fr-pdf-a-1.pdf#page=13",
+              "quote": "… des chaînes d’approvisionnement28, le Contrôle fédéral des finances recommande d’examiner, lors de la révision prévue de la stratégie du réseau …",
+              "note": "Le Conseil fédéral relève une recommandation du CDF sur les ruptures de chaînes d’approvisionnement pendant les crises sanitaire et ukrainienne.",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "23493"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht zur Aussenwirtschaftspolitik 2024 einschliesslich Bericht über zolltarifarische Massnahmen im Jahr 2024",
+          "reference": "BBl 2025 365",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2025/1/de/pdf-a/fedlex-data-admin-ch-eli-fgae-2025-1-de-pdf-a-1.pdf#page=13",
+              "quote": "… Lieferkettenresilienz, falls diese sich konkretisieren sollten. Die Eidgenössische Finanzkontrolle empfiehlt in ihrem Prüfbericht zu den Lehren aus der COVID-19 und Ukrainekrise über unterbrochene …",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "23493"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sulla politica economica esterna 2024 comprendente il rapporto concernente le misure tariffali adottate nel 2024",
+          "reference": "FF 2025 365",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2025/1/it/pdf-a/fedlex-data-admin-ch-eli-fgae-2025-1-it-pdf-a-1.pdf#page=13",
+              "quote": "… sulle interruzioni nelle catene di fornitura28, il Controllo federale delle finanze raccomanda di valutare, nell’ambito della prevista revisione della strategia della rete esterna, …",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "23493"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2024",
+      "date": "2025",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2024 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2024",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/L1jcvGwiLWMe/Aggregierter%20Bericht%202024%20FR.pdf#page=15",
+              "quote": "les audits du CDF et les rapports d’audit CDF-23166, CDF-24134 et CDF24192",
+              "note": "Exercice 2024. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2024",
+          "reference": "Geschäftsjahr 2024",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/L1jcvGwiLWMe/Aggregierter%20Bericht%202024%20DE.pdf#page=5",
+              "quote": "… Geschäftsführer: M. Kaeppeli Ext. Revisionsstelle: Eidg. Finanzkontrolle Bern Würdigung der Ergebnisse 2024 in Kürze* Der ETH-Bereich hat die strategischen Ziele fast alle …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2024",
+          "reference": "Esercizio 2024",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Postulats 19.4407 · 22.3237",
+      "date": "2024-12-20",
+      "versions": {
+        "fr": {
+          "title": "La réadaptation professionnelle dans l’assurance-invalidité",
+          "reference": "Postulats 19.4407 · 22.3237",
+          "source": "OFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/fr/sd-web/Jtv9FPbtHhH3/brb-iv-wiedereingliederung-foerdern.pdf#page=54",
+              "quote": "Il convient ici de mentionner les recommandations sur les mesures de reclassement formulées par le Contrôle fédéral des finances (CDF) et acceptées par l’OFAS",
+              "note": "Le Conseil fédéral mentionne les recommandations du CDF sur les mesures de reclassement acceptées par l’OFAS.",
+              "vol": "",
+              "businesses": [
+                "19.4407",
+                "22.3237"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Berufliche Eingliederung in der Invalidenversicherung",
+          "reference": "Postulate 19.4407 · 22.3237",
+          "source": "BSV",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/de/sd-web/Jtv9FPbtHhH3/brb-iv-wiedereingliederung-foerdern.pdf#page=53",
+              "quote": "… werden können. In diesem Kontext sind auch die von der Eidgenössischen Finanzkontrolle (EFK) formulierten und vom BSV akzeptierten Empfehlungen zu den Umschulungsmassnahmen zu erwähnen, …",
+              "businesses": [
+                "19.4407",
+                "22.3237"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Integrazione professionale nell’assicurazione invalidità",
+          "reference": "Postulati 19.4407 · 22.3237",
+          "source": "UFAS"
+        }
+      }
+    },
+    {
+      "id": "P15.4112",
+      "date": "2024-12-13",
+      "versions": {
+        "fr": {
+          "title": "Surveillance par le Contrôle fédéral des finances des organisations externes à l’administration",
+          "reference": "Postulat 15.4112",
+          "source": "Parlement",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2015/20154112/Bericht%20BR%20F.pdf#page=1",
+              "quote": "Surveillance par le Contrôle fédéral des finances",
+              "note": "Le rapport examine les critères qui déterminent quelles organisations externes à l’administration fédérale sont soumises à la surveillance du CDF.",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Aufsicht der Eidgenössischen Finanzkontrolle über verwaltungsexterne Organisationen",
+          "reference": "Postulat 15.4112",
+          "source": "Parlament",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2015/20154112/Bericht%20BR%20D.pdf#page=1",
+              "quote": "… Bundesrat 1/20 Bern, 13. Dezember 2024 Aufsicht durch die Eidgenössische Finanzkontrolle. Prüfung der Kriterien für die Unterstellung von Organisationen ausserhalb der Bundesverwaltung …",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Vigilanza del Controllo federale delle finanze sulle organizzazioni esterne all’amministrazione",
+          "reference": "Postulato 15.4112",
+          "source": "Parlamento"
+        }
+      }
+    },
+    {
+      "id": "Postulat 22.3658",
+      "date": "2024-12-06",
+      "versions": {
+        "fr": {
+          "title": "Certificats antimafia délivrés par l’État italien pour les marchés publics en Suisse",
+          "reference": "Postulat 22.3658",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.efd.admin.ch/dam/fr/sd-web/GF8oJaPmfjxm/postulatsbericht-romano-223658-fr.pdf#page=14",
+              "quote": "À la suite de l’audit du Contrôle fédéral des finances (CDF)38 et des recommandations de la Délégation des finances",
+              "note": "Le rapport cite l’audit 23737 sur l’application de la loi fédérale sur les marchés publics.",
+              "vol": "",
+              "businesses": [
+                "22.3658"
+              ],
+              "audits": [
+                "23737"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Italienische Antimafia-Bescheinigungen für öffentliche Aufträge in der Schweiz",
+          "reference": "Postulat 22.3658",
+          "source": "EFD",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2022/20223658/Bericht%20BR%20D.pdf#page=14",
+              "quote": "… dazu noch nicht etabliert.37 Infolge der Prüfung der Eidgenössischen Finanzkontrolle (EFK)38 sowie der Empfehlungen der Finanzdelegation der Eidgenössischen Räte zum ämterübergreifenden …",
+              "businesses": [
+                "22.3658"
+              ],
+              "audits": [
+                "23737"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Certificati antimafia rilasciati dallo Stato italiano per gli appalti pubblici in Svizzera",
+          "reference": "Postulato 22.3658",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2022/20223658/Bericht%20BR%20I.pdf#page=14",
+              "quote": "… amministrativa in tal senso.38 A seguito della verifica del Controllo federale delle finanze (CDF)39 e delle raccomandazioni della Delegazione delle finanze delle Camere federali sulla gestione …",
+              "businesses": [
+                "22.3658"
+              ],
+              "audits": [
+                "23737"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2024-1784",
+      "date": "2024-07-25",
+      "versions": {
+        "fr": {
+          "title": "Recours au droit de nécessité. Rapport du Conseil fédéral donnant suite aux postulats 23.3438 de la Commission des affaires juridiques du Conseil national du 24 mars 2023 et 20.3440 Schwander du 6 mai 2020",
+          "reference": "FF 2024 1784",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/1784/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2024-1784-fr-pdf-a-1.pdf#page=25",
+              "quote": "… Le SECO, conjointement avec l’AFF et le Contrôle fédéral des finances (CDF), a mis en place rapidement des contrôles extensifs afin de parer aux …",
+              "note": "Le SECO, l’AFF et le CDF ont mis en place des contrôles des cautionnements solidaires pendant la pandémie. Le CDF a ensuite mené des vérifications régulières.",
+              "vol": "",
+              "businesses": [
+                "23.3438",
+                "20.3440"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Anwendung von Notrecht. Bericht des Bundesrates in Erfüllung der Postulate 23.3438 Kommission für Rechtsfragen des Nationalrates vom 24. März 2023 und 20.3440 Schwander vom 6. Mai 2020",
+          "reference": "BBl 2024 1784",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/1784/de/pdf-a/fedlex-data-admin-ch-eli-fga-2024-1784-de-pdf-a-1.pdf#page=25",
+              "quote": "… entwickelte in Zusammenarbeit mit der EFV und der Eidgenössische Finanzkontrolle (EFK) zeitnah ein umfangreiches Prüfkonzept für die Missbrauchsbekämpfung bei Covid-19-Krediten. …",
+              "vol": "",
+              "businesses": [
+                "23.3438",
+                "20.3440"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Ricorso al diritto di necessità. Rapporto del Consiglio federale in adempimento dei postulati 23.3438 della Commissione degli affari giuridici del Consiglio nazionale del 24 marzo 2023 e 20.3440 Schwander del 6 maggio 2020",
+          "reference": "FF 2024 1784",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/1784/it/pdf-a/fedlex-data-admin-ch-eli-fga-2024-1784-it-pdf-a-1.pdf#page=25",
+              "quote": "… ricerca [DEFR] ecc.). In collaborazione con l’AFF e il Controllo federale delle finanze (CFF), la SECO ha sviluppato un esteso piano di verifica per combattere gli abusi dei crediti COVID-19. …",
+              "vol": "",
+              "businesses": [
+                "23.3438",
+                "20.3440"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2024-1764",
+      "date": "2024-07-23",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur le renouvellement intégral par le Conseil fédéral des commissions extraparlementaires, des organes de direction et des représentants de la Confédération pour la période 2024 à 2027",
+          "reference": "FF 2024 1764",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/1764/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2024-1764-fr-pdf-a-2.pdf#page=10",
+              "quote": "… a examiné avec l’OFPER, en consultant le Contrôle fédéral des finances, si elle était suffisante par rapport aux prescriptions légales. Les …",
+              "note": "La Chancellerie a consulté le CDF sur la transparence des indemnités versées aux membres des commissions extraparlementaires.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht über die Gesamterneuerung der ausserparlamentarischen Kommissionen, Leitungsorgane und Vertretungen des Bundes durch den Bundesrat für die Amtsperiode 2024–2027",
+          "reference": "BBl 2024 1764",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/1764/de/pdf-a/fedlex-data-admin-ch-eli-fga-2024-1764-de-pdf-a-1.pdf#page=10",
+              "quote": "… rechtlichen Vorgaben genügt, und sie hat auch die Eidgenössische Finanzkontrolle (EFK) dazu konsultiert. Die den Kommissionsmitgliedern ausbezahlten Entschädigungen und Spesenvergütungen …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sul rinnovo integrale degli organi extraparlamentari, degli organi di direzione e delle rappresentanze della Confederazione da parte del Consiglio federale per il periodo 2024–2027",
+          "reference": "FF 2024 1764",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/1764/it/pdf-a/fedlex-data-admin-ch-eli-fga-2024-1764-it-pdf-a-1.pdf#page=10",
+              "quote": "… federale ha esaminato con l’UFPER, consultando il Controllo federale delle finanze (CDF), se essa soddisfa i requisiti legali. Le indennità versate ai membri delle commissioni e il …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "P19.3414",
+      "date": "2024-06-26",
+      "versions": {
+        "fr": {
+          "title": "Restitution d’avoirs illicites de personnes politiquement exposées à l’étranger",
+          "reference": "Postulat 19.3414",
+          "source": "Parlement",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2019/20193414/Bericht%20BR%20F.pdf#page=6",
+              "quote": "… illicite ». Entre 2019 et 2021, le Contrôle fédéral des finances (CDF) a évalué la stratégie de restitution des avoirs illicites. Dans son …",
+              "note": "Le Conseil fédéral reproduit les recommandations de l’évaluation du CDF sur la restitution d’avoirs illicites.",
+              "vol": "",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": [
+                "18369"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen",
+          "reference": "Postulat 19.3414",
+          "source": "Parlament",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2019/20193414/Bericht%20BR%20D.pdf#page=7",
+              "quote": "… Drittland unrechtmässig erzielten Gewinnen anordnen.» Die Eidgenössische Finanzkontrolle (EFK) unterzog die Praxis im Bereich der Rückerstattung unrechtmässig erworbener Vermögenswerte …",
+              "vol": "",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": [
+                "18369"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Restituzione dei valori patrimoniali di provenienza illecita di persone politicamente esposte all’estero",
+          "reference": "Postulato 19.3414",
+          "source": "Parlamento"
+        }
+      }
+    },
+    {
+      "id": "Postulat 19.4380",
+      "date": "2024-06-26",
+      "versions": {
+        "fr": {
+          "title": "Personnes atteintes d’un handicap. Garantir l’accès aux moyens auxiliaires modernes",
+          "reference": "Postulat 19.4380",
+          "source": "OFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/fr/sd-web/bgRlIWZM0hpu/br-menschen-mit-behinderung-moderne-hilfsmittel.pdf#page=21",
+              "quote": "Le Contrôle fédéral des finances s’est penché sur le marché des appareils auditifs en 2007 et a identifié des prix trop élevés",
+              "note": "Le rapport traite des prix des appareils auditifs.",
+              "vol": "",
+              "businesses": [
+                "19.4380"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Menschen mit Behinderungen. Zugang zu modernen Hilfsmitteln gewährleisten",
+          "reference": "Postulat 19.4380",
+          "source": "BSV",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/de/sd-web/bgRlIWZM0hpu/br-menschen-mit-behinderung-moderne-hilfsmittel.pdf#page=21",
+              "quote": "… Vergangenheit mehrmals hingewiesen hat.35 Auch die Eidgenössische Finanzkontrolle hat sich im Jahr 2007 mit dem Hörgerätemarkt befasst und zu hohe Preise festgestellt.36 2013 hat …",
+              "businesses": [
+                "19.4380"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Persone con disabilità. Garantire l’accesso ad ausili moderni",
+          "reference": "Postulato 19.4380",
+          "source": "UFAS"
+        }
+      }
+    },
+    {
+      "id": "2024-831",
+      "date": "2024-04-15",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2023",
+          "reference": "FF 2024 831",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/MHbjMHTSjzt2/mopo23.pdf#page=59",
+              "quote": "… suisse, conformément au rapport du Contrôle fédéral des finances d’avril 2022. La gestion des données au niveau national deviendra une tâche …",
+              "note": "Gestion nationale des données et travaux du CDF sur le programme NaDB.",
+              "vol": "",
+              "businesses": [
+                "16.4011"
+              ],
+              "audits": []
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/MHbjMHTSjzt2/mopo23.pdf#page=71",
+              "quote": "… être soumises à la surveillance du Contrôle fédéral des finances (Olivier Feller) Le postulat charge le Conseil fédéral d’examiner la …",
+              "note": "Suivi du postulat Feller sur le périmètre de surveillance du CDF.",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der eidgenössischen Räte im Jahr 2023. Auszug: Kapitel I",
+          "reference": "BBl 2024 831",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/MHbjMHTSjzt2/mopo23.pdf#page=52",
+              "quote": "… zusätzliche Mittel stellen. Dies im Sinne des Berichts der Eidgenössische Finanzkontrolle von April 2022. Mit Abschluss des Programms NaDB soll das nationale Datenmanagement eine Daueraufgabe …",
+              "vol": "",
+              "businesses": [
+                "16.4011",
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati delle Camere federali 2023. Estratto: Capitolo I",
+          "reference": "FF 2024 831",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/MHbjMHTSjzt2/mopo23.pdf#page=55",
+              "quote": "… digitale Svizzera, come previsto dal rapporto del Controllo federale delle finanze dell’aprile del 2022. Al termine del programma NaDB, la gestione dei dati nazionali dovrebbe entrare …",
+              "vol": "",
+              "businesses": [
+                "16.4011",
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2024-516",
+      "date": "2024-03-07",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2023 du Conseil fédéral",
+          "reference": "FF 2024 516",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2024/12/fr/pdf-a/fedlex-data-admin-ch-eli-fgae-2024-12-fr-pdf-a-2.pdf#page=105",
+              "quote": "… le financement de ces allocations. Le Contrôle fédéral des finances avait recommandé sa dissolution car le fonds ne produisait plus d’intérêts …",
+              "note": "Le CDF avait recommandé de dissoudre le fonds des allocations familiales dans l’agriculture, qui ne produisait plus d’intérêts.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht 2023 des Bundesrates",
+          "reference": "BBl 2024 516",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2024/12/de/pdf-a/fedlex-data-admin-ch-eli-fgae-2024-12-de-pdf-a-2.pdf#page=104",
+              "quote": "… jedoch keine Zinsen mehr erwirtschaftete, empfahl die Eidgenössische Finanzkontrolle die Auflösung des Fonds. Das Fondskapital von 32,4 Millionen Franken wird an die Kantone übertragen. …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione 2023 del Consiglio federale",
+          "reference": "FF 2024 516",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2024/12/it/pdf-a/fedlex-data-admin-ch-eli-fgae-2024-12-it-pdf-a-2.pdf#page=106",
+              "quote": "… il Fondo non produceva più interessi dal 2018, il Controllo federale delle finanze ne aveva raccomandato lo scioglimento. Il capitale del Fondo, pari a 32,4 milioni di franchi, sarà …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2020–2025",
+      "date": "2024-03",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur l’évaluation de l’efficacité 2020–2025 de la péréquation financière entre la Confédération et les cantons",
+          "reference": "2020–2025",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/sfkRLjwMXv1o/Wirksamkeitsbericht-2020-2025-f.pdf#page=31",
+              "quote": "ce groupe est épaulé par le Contrôle fédéral des finances (CDF). En sa qualité d’observateur, le CDF lui prodigue des conseils et peut formuler des recommandations ou des propositions.",
+              "note": "Le CDF conseille le groupe technique chargé de l’assurance qualité.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Wirksamkeitsbericht 2020–2025 des Finanzausgleichs zwischen Bund und Kantonen",
+          "reference": "2020–2025",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/6LGuCOQzRaYm/Wirksamkeitsbericht-2020-2025-d.pdf#page=31",
+              "quote": "… Lastenausgleich» eingesetzt worden. Die Fachgruppe wird durch die Eidg. Finanzkontrolle (EFK) unterstützt. Die EFK berät im Rahmen ihres Beobachterstatus die Fachgruppe und kann entsprechende …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sull’efficacia 2020–2025 della perequazione finanziaria tra Confederazione e Cantoni",
+          "reference": "2020–2025",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/it/sd-web/6LGuCOQzRaYm/Wirksamkeitsbericht-2020-2025-i.pdf#page=31",
+              "quote": "… Confederazione e dei Cantoni. Esso è coadiuvato dal Controllo federale delle finanze (CDF). Nell’ambito del suo statuto di osservatore, il CDF mette a disposizione del gruppo di studio …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2024-191",
+      "date": "2024-01-31",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur la politique économique extérieure 2023 comprenant le rapport sur les mesures tarifaires prises en 2023",
+          "reference": "FF 2024 191",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2024/1/fr/pdf-a/fedlex-data-admin-ch-eli-fgae-2024-1-fr-pdf-a.pdf#page=38",
+              "quote": "… politique économique extérieure 2023 Le Contrôle fédéral des finances (CDF) a examiné trois projets d’infrastructure du SECO 153. Dans l’ensemble, …",
+              "note": "Le CDF a examiné trois projets d’infrastructure du SECO à l’étranger.",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "22407"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht zur Aussenwirtschaftspolitik 2023 einschliesslich Bericht über zolltarifarische Massnahmen im Jahr 2023",
+          "reference": "BBl 2024 191",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2024/1/de/pdf-a/fedlex-data-admin-ch-eli-fgae-2024-1-de-pdf-a.pdf#page=39",
+              "quote": "Bericht zur Aussenwirtschaftspolitik 2023 39/51 Die Eidgenössische Finanzkontrolle (EFK) prüfte drei Infrastrukturprojekte des SECO. 153 Die Prüfung zeigte ein positives Ergebnis, …",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "22407"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sulla politica economica esterna 2023 comprendente il rapporto concernente le misure tariffali adottate nel 2023",
+          "reference": "FF 2024 191",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2024/1/it/pdf-a/fedlex-data-admin-ch-eli-fgae-2024-1-it-pdf-a.pdf#page=36",
+              "quote": "… rendere conto al Parlamento e all’opinione pubblica. Il Controllo federale delle finanze (CDF) ha esaminato tre progetti infrastrutturali della SECO 153. L’esame ha fornito un risultato …",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "22407"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2023",
+      "date": "2024",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2023 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2023",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/vDUCLX4JtOej/Konsolidierte-Kurzberichterstattung-2023-f.pdf#page=15",
+              "quote": "Organe de révision externe : Contrôle fédéral des finances, Berne",
+              "note": "Exercice 2023. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2023",
+          "reference": "Geschäftsjahr 2023",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/vDUCLX4JtOej/Konsolidierte-Kurzberichterstattung-2023-d.pdf#page=5",
+              "quote": "… Geschäftsführer: M. Kaeppeli Ext. Revisionsstelle: Eidg. Finanzkontrolle Bern Würdigung der Ergebnisse 2023 in Kürze* Die Institutionen des ETH-Bereichs haben die strategischen …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2023",
+          "reference": "Esercizio 2023",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "2023-1453",
+      "date": "2023-06-15",
+      "versions": {
+        "fr": {
+          "title": "Mise en œuvre du développement de l’armée. Rapport du Conseil fédéral établi conformément à l’art. 149b de la loi sur l’armée",
+          "reference": "FF 2023 1453",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2023/1453/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2023-1453-fr-pdf-a.pdf#page=32",
+              "quote": "… les coûts de location de l’armée. Le CDF a mené un audit auprès du DDPS portant sur la mise en œuvre du concept de …",
+              "note": "Le rapport examine les suites de l’audit du concept de stationnement de l’armée.",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "20418"
+              ]
+            },
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2023/1453/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2023-1453-fr-pdf-a.pdf#page=38",
+              "quote": "… long Dans son rapport établi en 2021, le CDF a émis des recommandations pour le modèle de militaire en service long38. …",
+              "note": "Une seconde évaluation porte sur le modèle de service long.",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "18541"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Umsetzung der Weiterentwicklung der Armee. Bericht des Bundesrates gemäss Artikel 149b des Militärgesetzes",
+          "reference": "BBl 2023 1453",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2023/1453/de/pdf-a/fedlex-data-admin-ch-eli-fga-2023-1453-de-pdf-a.pdf#page=8",
+              "quote": "… Stationierungskonzept erarbeitet wurde. Auf Empfehlung der Eidgenössischen Finanzkontrolle (EFK) wurde in den Jahresberichten zu den Standbildern 2020 und 2021 auf die Umsetzung des Stationierungskonzeptes …",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "20418",
+                "18541"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Attuazione dell’ulteriore sviluppo dell’esercito. Rapporto del Consiglio federale secondo l’articolo 149b della legge militare",
+          "reference": "FF 2023 1453",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2023/1453/it/pdf-a/fedlex-data-admin-ch-eli-fga-2023-1453-it-pdf-a.pdf#page=8",
+              "quote": "… relativo agli stazionamenti. Dietro raccomandazione del Controllo federale delle finanze (CDF), nei rapporti annuali relativi ai fotogrammi 2020 e 2021 si è trattato il tema dell’attuazione …",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "20418",
+                "18541"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2023-870",
+      "date": "2023-04-06",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2022",
+          "reference": "FF 2023 870",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/bA8v-i2Hs7rx/mopo2022.pdf#page=68",
+              "quote": "Le CDF fait état de ces aspects dans son audit n° 21535",
+              "note": "Le Conseil fédéral cite la recommandation du CDF sur les achats dans le programme SUPERB. Deux motions sont traitées ensemble.",
+              "vol": "",
+              "businesses": [
+                "14.3018",
+                "14.3289"
+              ],
+              "audits": [
+                "21535"
+              ]
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/bA8v-i2Hs7rx/mopo2022.pdf#page=54",
+              "quote": "… de la Confédération. En avril 2022, le Contrôle fédéral des finances (CDF) a publié un rapport assorti de recommandations sur le programme NaDB, …",
+              "note": "Gestion nationale des données et travaux du CDF sur le programme NaDB.",
+              "vol": "",
+              "businesses": [
+                "16.4011"
+              ],
+              "audits": []
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/bA8v-i2Hs7rx/mopo2022.pdf#page=48",
+              "quote": "… CE) Parallèlement au postulat, le Contrôle fédéral des finances (CDF) a évalué la stratégie de restitution des avoirs illicites et formulé …",
+              "note": "Évaluation par le CDF de la stratégie de restitution des avoirs illicites.",
+              "vol": "",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": [
+                "18369"
+              ]
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/bA8v-i2Hs7rx/mopo2022.pdf#page=64",
+              "quote": "… (de 65 à 55) et aux recommandations du Contrôle fédéral des finances. Depuis le 1er janvier 2019, le Groupement Défense se fonde déjà sur un …",
+              "note": "Le Conseil fédéral mentionne les recommandations du CDF relatives au Centre équestre national de Berne.",
+              "vol": "",
+              "businesses": [
+                "17.3510"
+              ],
+              "audits": []
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/bA8v-i2Hs7rx/mopo2022.pdf#page=65",
+              "quote": "… être soumises à la surveillance du Contrôle fédéral des finances (Feller) Le postulat charge le Conseil fédéral d’examiner la surveillance …",
+              "note": "Suivi du postulat Feller sur le périmètre de surveillance du CDF.",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der eidgenössischen Räte im Jahr 2022. Auszug: Kapitel I",
+          "reference": "BBl 2023 870",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/bA8v-i2Hs7rx/mopo2022.pdf#page=44",
+              "quote": "… Kommission SR) Parallel zum Postulat evaluierte die Eidgenössische Finanzkontrolle (EFK) die Strategie zur Restitution unrechtmässig erworbener Vermögenswerte und formulierte am 16. …",
+              "vol": "",
+              "businesses": [
+                "14.3018",
+                "14.3289",
+                "16.4011",
+                "19.3414",
+                "17.3510",
+                "15.4112"
+              ],
+              "audits": [
+                "21535",
+                "18369"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati delle Camere federali 2022. Estratto: Capitolo I",
+          "reference": "FF 2023 870",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/bA8v-i2Hs7rx/mopo2022.pdf#page=44",
+              "quote": "… politica estera CS) Parallelamente al postulato, il Controllo federale delle finanze (CDF) ha valutato la strategia di restituzione di valori patrimoniali di provenienza illecita e …",
+              "vol": "",
+              "businesses": [
+                "14.3018",
+                "14.3289",
+                "16.4011",
+                "19.3414",
+                "17.3510",
+                "15.4112"
+              ],
+              "audits": [
+                "21535",
+                "18369"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2022",
+      "date": "2023",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2022 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2022",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/GTVVNciSl3a6/Konsolidierte-Kurzberichterstattung-2022-f.pdf#page=15",
+              "quote": "Révision externe: Contrôle fédéral des finances, Berne",
+              "note": "Exercice 2022. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2022",
+          "reference": "Geschäftsjahr 2022",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/GTVVNciSl3a6/Konsolidierte-Kurzberichterstattung-2022-d.pdf#page=5",
+              "quote": "… Geschäftsführer: M. Kaeppeli Ext. Revisionsstelle: Eidg. Finanzkontrolle Bern Würdigung der Ergebnisse 2022 in Kürze* Die Institutionen des ETH-Bereichs haben die strategischen …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2022",
+          "reference": "Esercizio 2022",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Art. 76 LPGA",
+      "date": "2022-08-17",
+      "versions": {
+        "fr": {
+          "title": "Rapport annuel 2021 sur les assurances sociales selon l’art. 76 LPGA",
+          "reference": "Art. 76 LPGA",
+          "source": "OFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/fr/sd-web/DCjXNY7YUkGt/atsg-2021.pdf#page=72",
+              "quote": "avec le Contrôle fédéral des finances, la surveillance de cette assurance",
+              "note": "Le CDF participe à la surveillance de l’assurance militaire avec l’Office fédéral de la santé publique.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Jahresbericht 2021 über die Sozialversicherungen gemäss Artikel 76 ATSG",
+          "reference": "Art. 76 ATSG",
+          "source": "BSV",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/de/sd-web/DCjXNY7YUkGt/atsg-2021.pdf#page=72",
+              "quote": "Eidgenössischen Finanzkontrolle die Aufsicht über die Versicherung aus. Die Zahlen der Gesamtrechnung weichen leicht von der Statistik …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto annuale 2021 sulle assicurazioni sociali secondo l’articolo 76 LPGA",
+          "reference": "Art. 76 LPGA",
+          "source": "UFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/it/sd-web/DCjXNY7YUkGt/atsg-2021.pdf#page=71",
+              "quote": "… dell’AM figurano in quelli dell’UFSP che, insieme al Controllo federale delle finanze, esercita la vigilanza su di essa. Questi conti divergono lievemente dalle cifre che figurano nella …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2022-858",
+      "date": "2022-04-12",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2021",
+          "reference": "FF 2022 858",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/AcCiy6sFc6US/bericht_des_bundesrates_ueber_motionen_und_postulate_2022.pdf#page=43",
+              "quote": "… d'entraide. Parallèlement au postulat, le Contrôle fédéral des finances (CDF) a évalué la stratégie de restitution des avoirs illicites et formulé …",
+              "note": "Évaluation par le CDF de la stratégie de restitution des avoirs illicites.",
+              "vol": "",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": [
+                "18369"
+              ]
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/AcCiy6sFc6US/bericht_des_bundesrates_ueber_motionen_und_postulate_2022.pdf#page=50",
+              "quote": "… salariales et fiscales se poursuivent. Le Contrôle fédéral des finances a vérifié le programme NaDB et ses différents projets. Il remettra son …",
+              "note": "Gestion nationale des données et travaux du CDF sur le programme NaDB.",
+              "vol": "",
+              "businesses": [
+                "16.4011"
+              ],
+              "audits": []
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/AcCiy6sFc6US/bericht_des_bundesrates_ueber_motionen_und_postulate_2022.pdf#page=61",
+              "quote": "… (de 65 à 55) et aux recommandations du Contrôle fédéral des finances. Depuis le 1er janvier 2019, le Groupement Défense se fonde déjà sur un …",
+              "note": "Le Conseil fédéral mentionne les recommandations du CDF relatives au Centre équestre national de Berne.",
+              "vol": "",
+              "businesses": [
+                "17.3510"
+              ],
+              "audits": []
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/AcCiy6sFc6US/bericht_des_bundesrates_ueber_motionen_und_postulate_2022.pdf#page=63",
+              "quote": "… être soumises à la surveillance du Contrôle fédéral des finances (N 18.3.16, Feller) Le postulat charge le Conseil fédéral d’examiner la …",
+              "note": "Suivi du postulat Feller sur le périmètre de surveillance du CDF.",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der eidgenössischen Räte im Jahr 2021. Auszug: Kapitel I",
+          "reference": "BBl 2022 858",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/AcCiy6sFc6US/bericht_des_bundesrates_ueber_motionen_und_postulate_2022.pdf#page=42",
+              "quote": "… Rechtshilfeverfahren anordnen. Parallel zum Postulat evaluierte die Eidgenössische Finanzkontrolle (EFK) die Strategie zur Restitution unrechtmässig erworbener Vermögenswerte und formulierte am 16. …",
+              "vol": "",
+              "businesses": [
+                "19.3414",
+                "16.4011",
+                "17.3510",
+                "15.4112"
+              ],
+              "audits": [
+                "18369"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati dei Consigli legislativi 2021. Estratto: Capitolo I",
+          "reference": "FF 2022 858",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/AcCiy6sFc6US/bericht_des_bundesrates_ueber_motionen_und_postulate_2022.pdf#page=43",
+              "quote": "… assistenza giudiziaria. Parallelamente al postulato, il Controllo federale delle finanze (CDF) ha valutato la strategia di restituzione di valori patrimoniali di provenienza illecita e …",
+              "vol": "",
+              "businesses": [
+                "19.3414",
+                "16.4011",
+                "17.3510",
+                "15.4112"
+              ],
+              "audits": [
+                "18369"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2022-556",
+      "date": "2022-03-10",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2021 du Conseil fédéral",
+          "reference": "FF 2022 556",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/og2J7SLiUbNR/geschaeftsbericht_des_bundesrates_band_2.pdf#page=13",
+              "quote": "les recommandations formulées par le Contrôle fédéral des finances (CDF)",
+              "note": "La prise de position sur les recommandations du CDF conditionne le calendrier du rapport sur la restitution des avoirs illicites.",
+              "vol": "II",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": [
+                "18369"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht 2021 des Bundesrates",
+          "reference": "BBl 2022 556",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/og2J7SLiUbNR/geschaeftsbericht_des_bundesrates_band_2.pdf#page=13",
+              "quote": "… Stellungnahme auf die Empfehlungen abgewartet wurde, die die Eidgenössische Finanzkontrolle (EFK) im Rahmen einer Evaluation der Strategie der Schweiz zur Restitution unrechtmässig erworbener …",
+              "vol": "II",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": [
+                "18369"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione 2021 del Consiglio federale",
+          "reference": "FF 2022 556",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/og2J7SLiUbNR/geschaeftsbericht_des_bundesrates_band_2.pdf#page=13",
+              "quote": "… atteso il suo parere sulle raccomandazioni che il Controllo federale delle finanze (CDF) aveva formulato nel quadro di una valutazione della strategia della Svizzera sulla restituzione …",
+              "vol": "II",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": [
+                "18369"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2021",
+      "date": "2022",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2021 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2021",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/n1h3DZjTLggS/Konsolidierte-Kurzberichterstattung-2021-f.pdf#page=12",
+              "quote": "Révision externe: Contrôle fédéral des finances, Berne",
+              "note": "Exercice 2021. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2021",
+          "reference": "Geschäftsjahr 2021",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/n1h3DZjTLggS/Konsolidierte-Kurzberichterstattung-2021-d.pdf#page=5",
+              "quote": "… Geschäftsführer: M. Kaeppeli Ext. Revisionsstelle: Eidg. Finanzkontrolle Bern Würdigung der Ergebnisse 2021 in Kürze* Die Institutionen des ETH-Bereichs haben die strategischen …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2021",
+          "reference": "Esercizio 2021",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Postulat 18.4328",
+      "date": "2021-08-11",
+      "versions": {
+        "fr": {
+          "title": "Dossier électronique du patient. Que faire encore pour qu’il soit pleinement utilisé ?",
+          "reference": "Postulat 18.4328",
+          "source": "OFSP",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2018/20184328/Bericht%20BR%20F.pdf#page=8",
+              "quote": "en réponse au rapport du Contrôle fédéral des finances (CDF) du 24 février 2020 sur l’audit de l’introduction du DEP.",
+              "note": "Le Conseil fédéral décrit les suites données à l’audit du dossier électronique du patient.",
+              "vol": "",
+              "businesses": [
+                "18.4328"
+              ],
+              "audits": [
+                "19265"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Elektronisches Patientendossier. Was ist noch zu tun, damit es vollumfänglich genutzt wird?",
+          "reference": "Postulat 18.4328",
+          "source": "BAG",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2018/20184328/Bericht%20BR%20D.pdf#page=8",
+              "quote": "… thematisiert. Ausserdem werden in Bezug auf den Bericht der Eidgenössischen Finanzkontrolle (EFK) zur Prüfung der Einführung des EPD vom 24. Februar 2020 insbesondere auch mittel- und langfristige …",
+              "businesses": [
+                "18.4328"
+              ],
+              "audits": [
+                "19265"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Cartella informatizzata del paziente. Cosa occorre ancora fare affinché venga utilizzata appieno?",
+          "reference": "Postulato 18.4328",
+          "source": "UFSP"
+        }
+      }
+    },
+    {
+      "id": "2021-747",
+      "date": "2021-04-08",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2020",
+          "reference": "FF 2021 747",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/WeXqq5GWz7em/bericht_motionen_und_postulate_2020.pdf#page=57",
+              "quote": "… être soumises à la surveillance du Contrôle fédéral des finances (N 18.3.16, Feller) Le postulat charge le Conseil fédéral d’examiner la …",
+              "note": "Suivi du postulat Feller sur les critères de surveillance des organisations externes à l’administration.",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            },
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/WeXqq5GWz7em/bericht_motionen_und_postulate_2020.pdf#page=56",
+              "quote": "… (de 65 à 55) et aux recommandations du Contrôle fédéral des finances. Depuis le 1er janvier 2019, le Groupement Défense se fonde déjà sur un …",
+              "note": "Recommandations du CDF sur le nombre de chevaux du Centre équestre national de Berne.",
+              "vol": "",
+              "businesses": [
+                "17.3510"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der eidgenössischen Räte im Jahre 2020. Auszug: Kapitel I",
+          "reference": "BBl 2021 747",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/WeXqq5GWz7em/bericht_motionen_und_postulate_2020.pdf#page=54",
+              "quote": "… 55 und steht im Einklang mit den Empfehlungen der Eidgenössischen Finanzkontrolle (EFK). Seit dem 01. Januar 2019 arbeitet die Gruppe Verteidigung bereits mit den Eckdaten einer …",
+              "vol": "",
+              "businesses": [
+                "15.4112",
+                "17.3510"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati dei Consigli legislativi 2020. Estratto: Capitolo I",
+          "reference": "FF 2021 747",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/WeXqq5GWz7em/bericht_motionen_und_postulate_2020.pdf#page=56",
+              "quote": "… Parlamento, ed è conforme alle raccomandazioni del Controllo federale delle finanze (CDF). L’operato dell’Aggruppamento Difesa è già orientato dal 1° gennaio 2019 ai nuovi parametri …",
+              "vol": "",
+              "businesses": [
+                "15.4112",
+                "17.3510"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2021-490",
+      "date": "2021-03-11",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2020 du Conseil fédéral",
+          "reference": "FF 2021 490",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/AgNOCxvacrlp/geschaeftsbericht_des_bundesrates_2020-band_2.pdf#page=15",
+              "quote": "… 19.3414 ne sera achevé que lorsque le Contrôle fédéral des finances (CDF) aura évalué la stratégie de la Suisse de restitution des avoirs …",
+              "note": "L’avancement du rapport sur les avoirs illicites dépend de l’évaluation du CDF.",
+              "vol": "II",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht 2020 des Bundesrates",
+          "reference": "BBl 2021 490",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/AgNOCxvacrlp/geschaeftsbericht_des_bundesrates_2020-band_2.pdf#page=15",
+              "quote": "… Postulat APK-S 19.3414 wird erst fertiggestellt, wenn die Eidgenössische Finanzkontrolle (EFK) die Strategie der Schweiz zur Restitution von unrechtmässig erworbenen Vermögenswerten evaluiert …",
+              "vol": "II",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione 2020 del Consiglio federale",
+          "reference": "FF 2021 490",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/AgNOCxvacrlp/geschaeftsbericht_des_bundesrates_2020-band_2.pdf#page=15",
+              "quote": "… CPE-S 19.3414 sarà finalizzato solo una volta che il Controllo federale delle finanze (CDF) avrà valutato la strategia della Svizzera sulla restituzione di averi illeciti. Obiettivo …",
+              "vol": "II",
+              "businesses": [
+                "19.3414"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2020",
+      "date": "2021",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2020 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2020",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/z5eCEAYdH4C5/Konsolidierte-Kurzberichterstattung-2020-f.pdf#page=8",
+              "quote": "le Conseil des EPF a répondu à la critique formulée à l'occasion d'un contrôle par le Contrôle fédéral des finances (CDF) à propos de la gestion des projets",
+              "note": "Exercice 2020. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2020",
+          "reference": "Geschäftsjahr 2020",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/z5eCEAYdH4C5/Konsolidierte-Kurzberichterstattung-2020-d.pdf#page=5",
+              "quote": "… Geschäftsführer: M. Kaeppeli Ext. Revisionsstelle: Eidg. Finanzkontrolle Bern Würdigung der Ergebnisse 2020 in Kürze* Die Institutionen des ETH-Bereichs haben die strategischen …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2020",
+          "reference": "Esercizio 2020",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "2020-741",
+      "date": "2020-04-21",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2019",
+          "reference": "FF 2020 3263",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/Bp0eKssPxlSr/bericht_motionen_und_postulate_2019.pdf#page=56",
+              "quote": "… être soumises à la surveillance du Contrôle fédéral des finances (N 18.3.16, Feller) Le postulat charge le Conseil fédéral d’examiner la …",
+              "note": "Suivi du postulat Feller sur les critères de surveillance des organisations externes à l’administration.",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der eidgenössischen Räte im Jahre 2019. Auszug: Kapitel I",
+          "reference": "BBl 2020 3359",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/Bp0eKssPxlSr/bericht_motionen_und_postulate_2019.pdf#page=54",
+              "quote": "… eröffnet werden. 2016 P 15.4112 Aufsicht durch die Eidgenössische Finanzkontrolle. Prüfung der Kriterien für die Unterstellung von Organisationen ausserhalb der Bundesverwaltung …",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati dei Consigli legislativi 2019. Estratto: Capitolo I",
+          "reference": "FF 2020 3035",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/Bp0eKssPxlSr/bericht_motionen_und_postulate_2019.pdf#page=54",
+              "quote": "… federale devono essere sotto-poste alla vigilanza del Controllo federale delle finanze (N 18.3.16, Feller) Il postulato invita il Consiglio federale a verificare la vigilanza sulle organizzazioni …",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2020-522",
+      "date": "2020-03-17",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2019 du Conseil fédéral",
+          "reference": "FF 2020 2129",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/ofv2TQ4M3ZXy/geschaeftsbericht-des-bundesrates-2019.pdf#page=159",
+              "quote": "Le Contrôle fédéral des finances (CDF) et les commissions de gestion (CdG) ont procédé en 2018 à des examens indépendants de la gestion des risques de la Confédération.",
+              "note": "La Confédération poursuit la mise en œuvre des recommandations du CDF et des commissions de gestion sur la gestion des risques.",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht 2019 des Bundesrates",
+          "reference": "BBl 2020 2213",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/ofv2TQ4M3ZXy/geschaeftsbericht-des-bundesrates-2019.pdf#page=76",
+              "quote": "… des Bundesrates. Zudem nehmen sie Empfehlungen der Eidgenössischen Finanzkontrolle (EFK) auf. Sie schaffen auch notwendige rechtliche Grundlagen für verschiedene Tätigkeitsfelder …",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione 2019 del Consiglio federale",
+          "reference": "FF 2020 1971",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/ofv2TQ4M3ZXy/geschaeftsbericht-des-bundesrates-2019.pdf#page=76",
+              "quote": "… Consiglio federale e attuano le raccomandazioni del Controllo federale delle finanze. Inoltre, istituiscono le basi legali necessarie per diversi ambiti d’attività del settore dei PF: …",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2020-395",
+      "date": "2020-03-03",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur la politique extérieure 2019",
+          "reference": "FF 2020 1499",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/395/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2020-395-fr-pdf-a.pdf#page=58",
+              "quote": "… réseau de représentations. En mars, le Contrôle fédéral des finances (CDF)40 a publié une évaluation de l’efficacité des représentations de très …",
+              "note": "Le rapport renvoie à l’évaluation du CDF sur l’efficacité des représentations de très petite taille.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Aussenpolitischer Bericht 2019",
+          "reference": "BBl 2020 1565",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/395/de/pdf-a/fedlex-data-admin-ch-eli-fga-2020-395-de-pdf-a.pdf#page=56",
+              "quote": "… zu sein. Eine Evaluation dieses Modells durch die Eidgenössische Finanzkontrolle (EFK)42 empfahl eine Überarbeitung der Strategie der Kleinstvertretungen. Die Umsetzung der Massnahmen …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sulla politica estera 2019",
+          "reference": "FF 2020 1377",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2020/395/it/pdf-a/fedlex-data-admin-ch-eli-fga-2020-395-it-pdf-a.pdf#page=55",
+              "quote": "… rappresentanze nel mondo, contenendo nel contempo i costi. Il Controllo federale delle finanze (CDF) ha esaminato tale modello42, raccomandando di rivedere la strategia. Le misure previste saranno …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2019",
+      "date": "2020",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2019 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2019",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/m9KO9UHGhsDL/Konsolidierte-Kurzberichterstattung-2019-f.pdf#page=8",
+              "quote": "a été vérifié par le Contrôle fédéral des finances (CDF) conformément à la loi sur le contrôle des finances.",
+              "note": "Exercice 2019. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2019",
+          "reference": "Geschäftsjahr 2019",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/m9KO9UHGhsDL/Konsolidierte-Kurzberichterstattung-2019-d.pdf#page=5",
+              "quote": "… Geschäftsführer: M. Kaeppeli Ext. Revisionsstelle: Eidg. Finanzkontrolle Bern Würdigung der Ergebnisse 2019 in Kürze* Der ETH-Bereich ist bei der Umsetzung der strategischen …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2019",
+          "reference": "Esercizio 2019",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Postulat 17.3634",
+      "date": "2019-12-06",
+      "versions": {
+        "fr": {
+          "title": "Mieux protéger les avoirs de libre passage",
+          "reference": "Postulat 17.3634",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.efd.admin.ch/dam/fr/sd-web/QUu7L5DXAix5/proteger-libre-passage-bericht-06122019-fr.pdf#page=4",
+              "quote": "Le 20 mai 2016, le Contrôle fédéral des finances (CDF) a publié le rapport «Institutions de libre passage de la prévoyance professionnelle",
+              "note": "Le chapitre 1.3 porte sur l’évaluation des institutions de libre passage.",
+              "vol": "",
+              "businesses": [
+                "17.3634"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Freizügigkeitsguthaben besser schützen",
+          "reference": "Postulat 17.3634",
+          "source": "EFD",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2017/20173634/Bericht%20BR%20D.pdf#page=4",
+              "quote": "… Bericht der EFK 2016 Am 20. Mai 2016 veröffentlichte die Eidgenössische Finanzkontrolle (EFK) den Bericht «Freizügigkeitseinrichtungen in der beruflichen Vorsorge – Evaluation der Vorteile …",
+              "businesses": [
+                "17.3634"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Proteggere meglio gli averi di libero passaggio",
+          "reference": "Postulato 17.3634",
+          "source": "DFF"
+        }
+      }
+    },
+    {
+      "id": "Postulat 16.4074",
+      "date": "2019-05-01",
+      "versions": {
+        "fr": {
+          "title": "Pour des services d’achat centraux efficaces",
+          "reference": "Postulat 16.4074",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.efd.admin.ch/dam/fr/sd-web/c1fEKHzM7Qgz/effizienten-beschaffungsstellen-bericht-01052019-fr.pdf#page=8",
+              "quote": "À la suite du rapport du Contrôle fédéral des finances (CDF) du 23 octobre 2015 sur la «Mise en œuvre des directives des offices transversaux»",
+              "note": "Le Conseil fédéral revient sur les suites du rapport du CDF à l’OFCL.",
+              "vol": "",
+              "businesses": [
+                "16.4074"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Für effiziente zentrale Beschaffungsstellen",
+          "reference": "Postulat 16.4074",
+          "source": "EFD",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2016/20164074/Bericht%20BR%20D.pdf#page=8",
+              "quote": "… „Problemlösers“ auszurichten. Initiiert durch den Bericht der Eidgenössischen Finanzkontrolle (EFK) vom 23. Oktober 2015 zur „Umsetzung der Weisungen der Querschnittsämter“ beim Bundesamt für …",
+              "businesses": [
+                "16.4074"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Per servizi centrali d’acquisto efficienti",
+          "reference": "Postulato 16.4074",
+          "source": "DFF"
+        }
+      }
+    },
+    {
+      "id": "2019-871",
+      "date": "2019-04-16",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2018",
+          "reference": "FF 2019 2935",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/dEKxKZ5rHrAi/Bericht_Motionen_und_Postulate_2018_FR.pdf#page=48",
+              "quote": "… être soumises à la surveillance du Contrôle fédéral des finances (N 18.3.16, Feller) Le postulat charge le Conseil fédéral d’examiner la …",
+              "note": "Suivi du postulat Feller sur les critères de surveillance des organisations externes à l’administration.",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der eidgenössischen Räte im Jahre 2018. Auszug: Kapitel I",
+          "reference": "BBl 2019 2955",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/dEKxKZ5rHrAi/Bericht_Motionen_und_Postulate_2018_DE.pdf#page=48",
+              "quote": "… vorgelegt werden. 2016 P 15.4112 Aufsicht durch die Eidgenössische Finanzkontrolle. Prüfung der Kriterien für die Unterstellung von Organisationen ausserhalb der Bundesverwaltung …",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale Mozioni e postulati delle Camere federali 2018. Estratto: Capitolo I",
+          "reference": "FF 2019 2559",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/dEKxKZ5rHrAi/Bericht_Motionen_und_Postulate_2018_IT.pdf#page=46",
+              "quote": "… federale devono essere sottoposte alla vigilanza del Controllo federale delle finanze (N 18.3.16, Feller) Il postulato invita il Consiglio federale a verificare la vigilanza sulle organizzazioni …",
+              "vol": "",
+              "businesses": [
+                "15.4112"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2019-631",
+      "date": "2019-03-19",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2018 du Conseil fédéral",
+          "reference": "FF 2019 2239",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/rGMA9yeDE1oV/Gesch%C3%A4ftsbericht%202018%20des%20Bundesrates.pdf#page=161",
+              "quote": "Le 3 mai 2018, le Contrôle fédéral des finances (CDF) a par ailleurs publié son rapport «Audit de la gestion des risques de la Confédération en tant qu’instrument de pilotage»",
+              "note": "Le rapport commente l’audit de la gestion des risques de la Confédération publié par le CDF en mai 2018.",
+              "vol": "I",
+              "businesses": [],
+              "audits": [
+                "17476"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht 2018 des Bundesrates",
+          "reference": "BBl 2019 2263",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/rGMA9yeDE1oV/Gesch%C3%A4ftsbericht%202018%20des%20Bundesrates.pdf#page=78",
+              "quote": "… und Energieverkauf und setzen damit Empfehlungen der Eidgenössischen Finanzkontrolle (EFK) um. Die Teilrevision soll mit der BFI-Botschaft 2021–2024 vorgelegt werden. Die Vernehmlassung …",
+              "vol": "I",
+              "businesses": [],
+              "audits": [
+                "17476"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione 2018 del Consiglio federale",
+          "reference": "FF 2019 1955",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/rGMA9yeDE1oV/Gesch%C3%A4ftsbericht%202018%20des%20Bundesrates.pdf#page=80",
+              "quote": "… di energia e l'attuazione delle raccomandazioni del Controllo federale delle finanze (CDF). La revisione parziale sarà presentata con il messaggio ERI 2021–2024. La consultazione si …",
+              "vol": "I",
+              "businesses": [],
+              "audits": [
+                "17476"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2019-421",
+      "date": "2019-02-26",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur la politique extérieure 2018",
+          "reference": "FF 2019 1483",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/421/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2019-421-fr-pdf-a.pdf#page=59",
+              "quote": "… de l’efficacité réalisée en 2018 par le Contrôle fédéral des finances a mis en évidence les limites de cette solution. Ces trois dernières années, …",
+              "note": "Le rapport signale les limites du dispositif de représentation à l’étranger mises en évidence par une évaluation du CDF.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Aussenpolitischer Bericht 2018",
+          "reference": "BBl 2019 1505",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/421/de/pdf-a/fedlex-data-admin-ch-eli-fga-2019-421-de-pdf-a.pdf#page=57",
+              "quote": "… Berichtsjahr durchgeführte Wirksamkeitsprüfung der Eidgenössischen Finanzkontrolle hat die Grenzen des Modells der Kleinstvertretungen aufgezeigt. Über die letzten drei Jahre ist …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sulla politica estera 2018",
+          "reference": "FF 2019 1293",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/421/it/pdf-a/fedlex-data-admin-ch-eli-fga-2019-421-it-pdf-a.pdf#page=57",
+              "quote": "… compiti. Uno studio dell’efficacia condotto nel 2018 dal Controllo federale delle finanze ha mostrato i limiti del modello di questo tipo di rappresentanze. Negli ultimi tre anni nonostante …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2019-125",
+      "date": "2019-01-15",
+      "versions": {
+        "fr": {
+          "title": "Stratégie en matière de libre accès aux données publiques en Suisse pour les années 2019 à 2023 (Stratégie Open government data, OGD)",
+          "reference": "FF 2019 855",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/125/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2019-125-fr-pdf-a.pdf#page=3",
+              "quote": "les recommandations du CDF sur la Mise en œuvre de la stratégie Open Government Data Suisse à la Confédération",
+              "note": "La stratégie de libre accès aux données publiques tient compte des recommandations issues de l’audit transversal du CDF.",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "17491"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Strategie für offene Verwaltungsdaten in der Schweiz 20192023 (Open-Government-Data-Strategie, OGD-Strategie)",
+          "reference": "BBl 2019 879",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/125/de/pdf-a/fedlex-data-admin-ch-eli-fga-2019-125-de-pdf-a.pdf#page=3",
+              "quote": "… Government-Data-Strategie ab 2019»; die Empfehlungen der EFK, Strategieumsetzung von Open Government Data Schweiz beim Bund (Querschnittsprüfung), 24.7.2018. …",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "17491"
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Strategia sul libero accesso ai dati pubblici in Svizzera 20192023 (Strategia open government data, strategia OGD)",
+          "reference": "FF 2019 813",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/125/it/pdf-a/fedlex-data-admin-ch-eli-fga-2019-125-it-pdf-a.pdf#page=3",
+              "quote": "… dati pubblici dopo il 2019»; le raccomandazioni del Controllo federale delle finanze del 24.7.2018 «Attuazione della Strategia di Open Government Data Svizzera presso la Confederazione» …",
+              "vol": "",
+              "businesses": [],
+              "audits": [
+                "17491"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2018",
+      "date": "2019",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2018 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2018",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/x04Aqt2aqeer/Konsolidierte-Kurzberichterstattung-2018-II-f.pdf#page=8",
+              "quote": "L’organe de révision (Contrôle fédéral des finances, CDF) a contrôlé les comptes annuels",
+              "note": "Exercice 2018. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2018",
+          "reference": "Geschäftsjahr 2018",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/x04Aqt2aqeer/Konsolidierte-Kurzberichterstattung-2018-II-d.pdf#page=5",
+              "quote": "… Geschäftsführer: Michael Kaeppeli Externe Revisionsstelle: Eidg. Finanzkontrolle, Bern A. Zielerreichung 2018* 1. Strategische Schwerpunkte 1. Lehre: Der ETH-Bereich bietet eine …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2018",
+          "reference": "Esercizio 2018",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Postulat 16.3733",
+      "date": "2018-11-30",
+      "versions": {
+        "fr": {
+          "title": "Compétence de la Commission de haute surveillance de la prévoyance professionnelle d’émettre des directives relatives aux exigences posées aux organes de révision pour l’audit des institutions de prévoyance",
+          "reference": "Postulat 16.3733",
+          "source": "OFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/fr/sd-web/iZvRuRQEqKfs/br-bericht-weisungsbefugnis-oberaufsichtskommission-bv.pdf#page=4",
+              "quote": "Le Contrôle fédéral des finances est son organe de révision externe.",
+              "note": "Le rapport décrit le rôle du CDF auprès de l’Autorité fédérale de surveillance en matière de révision.",
+              "vol": "",
+              "businesses": [
+                "16.3733"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Weisungsbefugnis der Oberaufsichtskommission Berufliche Vorsorge zu den Anforderungen an Revisionsstellen für die Prüfung von Vorsorgeeinrichtungen",
+          "reference": "Postulat 16.3733",
+          "source": "BSV",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/de/sd-web/iZvRuRQEqKfs/br-bericht-weisungsbefugnis-oberaufsichtskommission-bv.pdf#page=4",
+              "quote": "… bestehende Verwaltungsrat und die Direktion, sowie die EFK als externe Revisionsstelle. Ihr gesetzlicher Auftrag ist die Sicherstellung der ordnungsgemässen …",
+              "businesses": [
+                "16.3733"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Facoltà della Commissione di alta vigilanza della previdenza professionale di emanare direttive sui requisiti per gli uffici di revisione degli istituti di previdenza",
+          "reference": "Postulato 16.3733",
+          "source": "UFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/it/sd-web/iZvRuRQEqKfs/br-bericht-weisungsbefugnis-oberaufsichtskommission-bv.pdf#page=4",
+              "quote": "… amministrazione, composto di cinque membri, la direzione e il Controllo federale delle finanze (CDF) in quanto ufficio di revisione esterno. Il suo mandato legale è quello di garantire la regolare …",
+              "businesses": [
+                "16.3733"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2018-734",
+      "date": "2018-04-10",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur le classement de la motion 15.3494 de la Commission des finances du Conseil des États «Geler les effectifs de la Confédération au niveau de 2015»",
+          "reference": "FF 2018 1933",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/734/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2018-734-fr-pdf-a-1.pdf#page=2",
+              "quote": "… Ministère public de la Confédération et Contrôle fédéral des finances. Le Conseil fédéral estime que ces domaines administratifs ne doivent pas …",
+              "note": "Le rapport distingue les effectifs du CDF dans le calcul du plafond des emplois de la Confédération.",
+              "vol": "",
+              "businesses": [
+                "15.3494"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht zur Abschreibung der Motion 15.3494 der Finanzkommission des Ständerates «Bestand des Bundespersonals auf dem Stand von 2015 einfrieren»",
+          "reference": "BBl 2018 1935",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/734/de/pdf-a/fedlex-data-admin-ch-eli-fga-2018-734-de-pdf-a-1.pdf#page=2",
+              "quote": "… Gerichte, Parlamentsdienste, Bundesanwaltschaft und Eidgenössische Finanzkontrolle. Diese Verwaltungsbereiche fallen nach Auffassung des Bundesrates bei der Bemessung der Obergrenze …",
+              "vol": "",
+              "businesses": [
+                "15.3494"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto concernente lo stralcio della mozione 15.3494 della Commissione delle finanze del Consiglio degli Stati «Bloccare l'effettivo del personale della Confederazione al livello del 2015»",
+          "reference": "FF 2018 1609",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/734/it/pdf-a/fedlex-data-admin-ch-eli-fga-2018-734-it-pdf-a-1.pdf#page=2",
+              "quote": "… Parlamento, il Ministero pubblico della Confederazione e il Controllo federale delle finanze. Secondo il Consiglio federale, questi settori dell’Amministrazione devono essere esclusi dal calcolo …",
+              "vol": "",
+              "businesses": [
+                "15.3494"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2018-466",
+      "date": "2018-03-13",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion du Conseil fédéral 2017",
+          "reference": "FF 2018 1173",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/YLorSszQde8j/Gesch%C3%A4ftsbericht%20des%20Bundesrates%202017%20-%20Band%20II.pdf#page=20",
+              "quote": "… en application des recommandations du Contrôle fédéral des finances (CDF). Par conséquent, l’OFSP a dû attendre les décisions de la CFST pour …",
+              "note": "Le rapport décrit les suites données par la Commission fédérale de coordination pour la sécurité au travail aux recommandations du CDF.",
+              "vol": "II",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht des Bundesrates 2017",
+          "reference": "BBl 2018 1219",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/YLorSszQde8j/Gesch%C3%A4ftsbericht%20des%20Bundesrates%202017%20-%20Band%20II.pdf#page=23",
+              "quote": "… des Jahres 2017 in Befolgung der Empfehlungen der Eidg. Finanzkontrolle (EFK) verschiedenste Massnahmen de lege lata selbst umgesetzt hat. Um den Umfang des verbleibenden …",
+              "vol": "II",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione del Consiglio federale 2017",
+          "reference": "FF 2018 989",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/YLorSszQde8j/Gesch%C3%A4ftsbericht%20des%20Bundesrates%202017%20-%20Band%20II.pdf#page=20",
+              "quote": "… il diritto vigente, seguendo le raccomandazioni del Controllo federale delle finanze. Per poter stabilire l’entità della necessità residua di revisione della legge in vista dell’avvio …",
+              "vol": "II",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2016–2019",
+      "date": "2018-03",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur l’évaluation de l’efficacité 2016–2019 de la péréquation financière entre la Confédération et les cantons",
+          "reference": "2016–2019",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/UPhM4dzOcBCY/Wibe-2016-f-2.pdf#page=49",
+              "quote": "ce groupe est épaulé par le Contrôle fédéral des finances (CDF). En sa qualité d’observateur, le CDF lui prodigue des conseils et peut formuler des recommandations ou des propositions.",
+              "note": "Le CDF conseille le groupe technique chargé de l’assurance qualité.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Wirksamkeitsbericht 2016–2019 des Finanzausgleichs zwischen Bund und Kantonen",
+          "reference": "2016–2019",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/UPhM4dzOcBCY/Wibe-2016-d-2.pdf#page=48",
+              "quote": "… (ESTV) –– Eidgenössische Finanzverwaltung (EFV) –– Eidgenössische Finanzkontrolle (EFK) Die Daten- und Plausibilitätskontrolle beginnt am Anfang des Prozesses, nämlich bei den Kantonen. …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sull’efficacia 2016–2019 della perequazione finanziaria tra Confederazione e Cantoni",
+          "reference": "2016–2019",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/it/sd-web/UPhM4dzOcBCY/Wibe_2016-19-i.pdf#page=51",
+              "quote": "… Confederazione e dei Cantoni. Esso è coadiuvato dal Controllo federale delle finanze (CDF). Nell’ambito del suo statuto di osservatore, il CDF mette a disposizione del gruppo di studio …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2018-3",
+      "date": "2018-01-09",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur le classement de la motion 15.3498 de la Commission de la politique de sécurité du Conseil des Etats «Surveillance exercée sur le Service de renseignement de la Confédération»",
+          "reference": "FF 2018 21",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/3/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2018-3-fr-pdf-a-1.pdf#page=4",
+              "quote": "… ligne de la réglementation actuelle du CDF et du PFPDT; elle a cependant été rejetée par l’OFJ, dans sa proposition du …",
+              "note": "Le CDF sert de point de comparaison pour l’indépendance de l’autorité de surveillance des activités de renseignement.",
+              "vol": "",
+              "businesses": [
+                "15.3498"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht zur Abschreibung der Motion der Sicherheitspolitischen Kommission des Ständerates 15.3498 «Aufsicht über den Nachrichtendienst des Bundes»",
+          "reference": "BBl 2018 21",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/3/de/pdf-a/fedlex-data-admin-ch-eli-fga-2018-3-de-pdf-a-1.pdf#page=2",
+              "quote": "… Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB), Eidgenössische Finanzkontrolle (EFK), Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) oder auch der Kommission zur Verhütung …",
+              "vol": "",
+              "businesses": [
+                "15.3498"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto concernente lo stralcio della mozione della Commissione della politica di sicurezza del Consiglio degli Stati 15.3498 «Vigilanza sul Servizio delle attività informative della Confederazione»",
+          "reference": "FF 2018 23",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2018/3/it/pdf-a/fedlex-data-admin-ch-eli-fga-2018-3-it-pdf-a-1.pdf#page=2",
+              "quote": "… protezione dei dati e della trasparenza (IFPDT), il Controllo federale delle finanze (CDF), il Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni …",
+              "vol": "",
+              "businesses": [
+                "15.3498"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2017",
+      "date": "2018",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2017 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2017",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/FzlXH2zpOCQz/Konsolidierte-Kurzberichterstattung-2017-f.pdf#page=8",
+              "quote": "L’organe de révision (Contrôle fédéral des finances, CDF) a contrôlé les comptes annuels",
+              "note": "Exercice 2017. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2017",
+          "reference": "Geschäftsjahr 2017",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/FzlXH2zpOCQz/Konsolidierte-Kurzberichterstattung-2017-d.pdf#page=5",
+              "quote": "… Geschäftsführer: Michael Kaeppeli Externe Revisionsstelle: Eidg. Finanzkontrolle, Bern A. Zielerreichung 2017* 1. Strategische Schwerpunkte 1. Lehre: Der ETH-Bereich bietet eine …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2017",
+          "reference": "Esercizio 2017",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Postulat 14.4012",
+      "date": "2017-10-25",
+      "versions": {
+        "fr": {
+          "title": "Évaluation de (grands) projets",
+          "reference": "Postulat 14.4012",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.efd.admin.ch/dam/fr/sd-web/eKHsT09O8MDC/evaluation-grand-projets-bericht-fr.pdf#page=4",
+              "quote": "projets informatiques clés font l’objet d’un processus de contrôle renforcé de la part du Contrôle fédéral des finances (CDF).",
+              "note": "Le rapport décrit la surveillance des projets informatiques.",
+              "vol": "",
+              "businesses": [
+                "14.4012"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Evaluation von (Gross-)Projekten",
+          "reference": "Postulat 14.4012",
+          "source": "EFD",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2014/20144012/Bericht%20BR%20D.pdf#page=4",
+              "quote": "… IKT-Grossprojekte ein verstärkter Prüfprozess, welchen die Eidg. Finanzkontrolle umsetzt. Sie verfasst über jede Prüfung einen Bericht. Diese werden in der Regel nach der Behandlung …",
+              "businesses": [
+                "14.4012"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Valutazione dei grandi progetti",
+          "reference": "Postulato 14.4012",
+          "source": "DFF"
+        }
+      }
+    },
+    {
+      "id": "Postulat 14.4011",
+      "date": "2017-10-25",
+      "versions": {
+        "fr": {
+          "title": "Évaluation d’Hermes 5",
+          "reference": "Postulat 14.4011",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.efd.admin.ch/dam/fr/sd-web/FHSg5-c1XbSy/evaluation-hermes-bericht-25102017-fr.pdf#page=3",
+              "quote": "le Contrôle fédéral des finances examine chaque année les programmes et projets informatiques clés.",
+              "note": "Le Conseil fédéral présente les contrôles réalisés chaque année.",
+              "vol": "",
+              "businesses": [
+                "14.4011"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Evaluation von HERMES 5",
+          "reference": "Postulat 14.4011",
+          "source": "EFD",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2014/20144011/Bericht%20BR%20D.pdf#page=3",
+              "quote": "… IKT-Grossprojekte vor der Freigabe einem Assessment, und die EFK prüft die IKT-Schlüsselprogramme- und -projekte jährlich. In diesem Rahmen werden auch die Anwendung …",
+              "businesses": [
+                "14.4011"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Valutazione di HERMES 5",
+          "reference": "Postulato 14.4011",
+          "source": "DFF"
+        }
+      }
+    },
+    {
+      "id": "2017-603",
+      "date": "2017-04-11",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2016",
+          "reference": "FF 2017 2691",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/SmE8FQrV-KJd/Rapport%20du%20Conseil%20f%C3%A9d%C3%A9ral%20Motions%20et%20postulats%20des%20conseils%20l%C3%A9gislatifs%202016.pdf#page=61",
+              "quote": "… prévue pour le premier trimestre 2017. Contrôle fédéral des finances 2014 P 12.4240 Loi sur le Contrôle fédéral des finances. Faut-il légiférer? …",
+              "note": "Le Conseil fédéral évoque le projet de révision de la loi sur le Contrôle des finances.",
+              "vol": "",
+              "businesses": [
+                "12.4240"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der gesetzgebenden Räte im Jahre 2016. Auszug: Kapitel I",
+          "reference": "BBl 2017 2865",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/GLG0qU7T1m2g/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20gesetzgebenden%20R%C3%A4te%20im%20Jahr%202016.pdf#page=61",
+              "quote": "… soll im ersten Quartal 2017 verabschiedet werden. Eidgenössische Finanzkontrolle 2014 P 12.4240 Gesetz über die Finanzkontrolle. Prüfung des Handlungsbedarfs (N 18.3.14, Amherd; …",
+              "vol": "",
+              "businesses": [
+                "12.4240"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale Mozioni e postulati dei Consigli legislativi 2016. Estratto: Capitolo I",
+          "reference": "FF 2017 2505",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/pITCv4o7VkMl/Rapporto%20del%20Consiglio%20federale%20Mozioni%20e%20postulati%20dei%20Consigli%20legislativi%202016.pdf#page=62",
+              "quote": "… messaggio sarà adottato nel primo trimestre del 2017. Controllo federale delle finanze 2014 P 12.4240 Legge sul Controllo federale delle finanze. Verifica della necessità d’intervento …",
+              "vol": "",
+              "businesses": [
+                "12.4240"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2017-383",
+      "date": "2017-03-14",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion du Conseil fédéral 2016",
+          "reference": "FF 2017 1671",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/T1vg4RBalZGS/Gesch%C3%A4ftsbericht%20des%20Bundesartes%202016%20-%20Band%20I.pdf#page=59",
+              "quote": "les résultats des audits menés par le Contrôle fédéral des finances (CDF)",
+              "note": "Le rapport relie la révision de la loi sur le Contrôle des finances à la communication des résultats d’audit et à l’indépendance du CDF.",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht des Bundesrates 2016",
+          "reference": "BBl 2017 1821",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/T1vg4RBalZGS/Gesch%C3%A4ftsbericht%20des%20Bundesartes%202016%20-%20Band%20I.pdf#page=61",
+              "quote": "… Informationsfluss hinsichtlich der Prüfergebnisse der Eidgenössischen Finanzkontrolle (EFK) in der Bundesverwaltung verbessert werden. Zudem werden Selbstständigkeit und Unabhängigkeit …",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione del Consiglio federale 2016",
+          "reference": "FF 2017 1575",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/NMM9PTftjMU5/Gesch%C3%A4ftsbericht_des_Bundesrates_2016_-_Band_I_IT%20-%20korrigiert.pdf#page=59",
+              "quote": "… informazioni riguardanti i risultati delle verifiche del Controllo federale delle finanze (CDF) nell'Amministrazione federale. Nel contempo si mira a rafforzare l'autonomia e l'indipendenza …",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2016",
+      "date": "2017",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2016 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2016",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/B4sGSGgM2t85/Konsolidierte-Kurzberichterstattung-2016-f.pdf#page=8",
+              "quote": "Le Contrôle fédéral des finances (CDF) a publié en 2016 deux rapports d’expertise sur le domaine immobilier EPF.",
+              "note": "Exercice 2016. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2016",
+          "reference": "Geschäftsjahr 2016",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/B4sGSGgM2t85/Konsolidierte-Kurzberichterstattung-2016-d.pdf#page=5",
+              "quote": "… Geschäftsführer: Michael Kaeppeli Externe Revisionsstelle: Eidg. Finanzkontrolle, Bern A. Zielerreichung 2016* 1. Strategische Schwerpunkte 1. Lehre: Der ETH-Bereich bietet eine …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2016",
+          "reference": "Esercizio 2016",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Postulats 15.3091 · 15.3367 · 15.4053 · 15.3208",
+      "date": "2016-12-21",
+      "versions": {
+        "fr": {
+          "title": "Rapport du Conseil fédéral sur la politique monétaire",
+          "reference": "Postulats 15.3091 · 15.3367 · 15.4053 · 15.3208",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.newsd.admin.ch/newsd/message/attachments/46728.pdf#page=87",
+              "quote": "le Préposé fédéral à la protection des données et à la transparence (PFPDT) ou le directeur du Contrôle fédéral des finances (CDF).",
+              "note": "Le rapport cite la confirmation de l’élection du directeur du CDF par l’Assemblée fédérale.",
+              "vol": "",
+              "businesses": [
+                "15.3091",
+                "15.3367",
+                "15.4053",
+                "15.3208"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates zur Geldpolitik",
+          "reference": "Postulate 15.3091 · 15.3367 · 15.4053 · 15.3208",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2015/20153091/Bericht%20BR%20D.pdf#page=87",
+              "quote": "… Öffentlichkeitsbeauftragten (EDÖB) oder den Direktor der Eidgenössischen Finanzkontrolle (EFK) nach Artikel 140 ParlG. Eine Verfassungsänderung ist hierfür nicht nötig, da Artikel 168 Absatz …",
+              "businesses": [
+                "15.3091",
+                "15.3367",
+                "15.4053",
+                "15.3208"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale sulla politica monetaria",
+          "reference": "Postulati 15.3091 · 15.3367 · 15.4053 · 15.3208",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Postulat 13.3079",
+      "date": "2016-10-19",
+      "versions": {
+        "fr": {
+          "title": "Rôle des entreprises sociales",
+          "reference": "Postulat 13.3079",
+          "source": "OFAS",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/fr/sd-web/QXVzfqDwQ1nw/br-bericht-rolle-sozialfirmen.pdf#page=16",
+              "quote": "Voir Contrôle fédéral des finances (2015), p. 37.",
+              "note": "La note 37 du chapitre sur les bases légales renvoie à une publication du CDF de 2015.",
+              "vol": "",
+              "businesses": [
+                "13.3079"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Rolle der Sozialfirmen",
+          "reference": "Postulat 13.3079",
+          "source": "BSV",
+          "passages": [
+            {
+              "url": "https://www.bsv.admin.ch/dam/de/sd-web/QXVzfqDwQ1nw/br-bericht-rolle-sozialfirmen.pdf#page=16",
+              "quote": "… privaten Arbeitslosenkassen (Art. 76 AVIG). 38 Vgl. Eidgenössische Finanzkontrolle (2015): S. 37.",
+              "businesses": [
+                "13.3079"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Ruolo delle imprese sociali",
+          "reference": "Postulato 13.3079",
+          "source": "UFAS"
+        }
+      }
+    },
+    {
+      "id": "Postulat 14.3298",
+      "date": "2016-06-17",
+      "versions": {
+        "fr": {
+          "title": "Rapport d’analyse de la définition et des prestations du service public de la SSR compte tenu de la position et de la fonction des médias électroniques privés",
+          "reference": "Postulat 14.3298",
+          "source": "OFCOM",
+          "passages": [
+            {
+              "url": "https://www.bakom.admin.ch/dam/fr/sd-web/1YacO32wkJPg/service-public-bericht.pdf#page=40",
+              "quote": "Examen de la gestion économique par le Contrôle fédéral des finances (CDF)",
+              "note": "Le Conseil fédéral revient sur le contrôle de la gestion de la SSR.",
+              "vol": "",
+              "businesses": [
+                "14.3298"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Analysebericht zur Definition und den Leistungen des Service public der SRG unter Berücksichtigung der privaten elektronischen Medien",
+          "reference": "Postulat 14.3298",
+          "source": "BAKOM",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2014/20143298/Bericht%20BR%20D.pdf#page=40",
+              "quote": "… der SRG 5.5.4.1 Wirtschaftlichkeitsprüfung durch die Eidgenössische Finanzkontrolle (EFK) Die Wirtschaftlichkeit der SRG wurde letztmals im Jahr 2005 durch die EFK im Auftrag des UVEK …",
+              "businesses": [
+                "14.3298"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di analisi sulla definizione e le prestazioni del servizio pubblico della SSR in considerazione dei media elettronici privati",
+          "reference": "Postulato 14.3298",
+          "source": "UFCOM",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2014/20143298/Bericht%20BR%20I.pdf#page=40",
+              "quote": "… 5.5.4.1 Esame della gestione economica da parte del Controllo federale delle finanze (CDF) L'ultimo esame della gestione economica della SSR83 è stato effettuato dal Controllo federale …",
+              "businesses": [
+                "14.3298"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2016-526",
+      "date": "2016-04-12",
+      "versions": {
+        "fr": {
+          "title": "Clarification des raisons des différences dans la mise en œuvre de l'Accord sur la libre circulation des personnes par les cantons. Rapport du Conseil fédéral en réponse au postulat 14.4005 de la Commission de gestion du Conseil national du 6 novembre 2014",
+          "reference": "FF 2016 2705",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/526/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2016-526-fr-pdf-a-1.pdf#page=13",
+              "quote": "… fait l’objet d’un audit réalisé par le Contrôle fédéral des finances. Ce dernier a dressé un bilan positif, tout en émettant des recommandations …",
+              "note": "Le CDF a audité le rôle du SECO dans la surveillance des mesures d’accompagnement à la libre circulation. Le rapport évoque les recommandations à mettre en œuvre.",
+              "vol": "",
+              "businesses": [
+                "14.4005"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Klärung der Ursachen für die Unterschiede beim kantonalen Vollzug des Abkommens über die Personenfreizügigkeit. Bericht des Bundesrats in Erfüllung des Postulats der Geschäftsprüfungskommission des Nationalrats 14.4005 vom 6. November 2014",
+          "reference": "BBl 2016 2859",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/526/de/pdf-a/fedlex-data-admin-ch-eli-fga-2016-526-de-pdf-a-1.pdf#page=13",
+              "quote": "… Vollzugs der flankierenden Massnahmen, seitens der Eidgenössischen Finanzkontrolle ebenfalls einem Audit unterzogen wurde. Die Ergebnisse des Audits fielen positiv aus. Das SECO wird …",
+              "vol": "",
+              "businesses": [
+                "14.4005"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Chiarimento delle cause delle differenze tra i Cantoni nell'esecuzione dell'Accordo sulla libera circolazione delle persone. Rapporto del Consiglio federale in adempimento del postulato della Commissione della gestione del Consiglio nazionale 14.4005 del 6 novembre 2014",
+          "reference": "FF 2016 2509",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/526/it/pdf-a/fedlex-data-admin-ch-eli-fga-2016-526-it-pdf-a-1.pdf#page=14",
+              "quote": "… parimenti stata sottoposta a un audit da parte del Controllo federale delle finanze. I risultati sono stati positivi. La SECO attuerà le raccomandazioni. Infine il rapporto menziona …",
+              "vol": "",
+              "businesses": [
+                "14.4005"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2016-527",
+      "date": "2016-04-12",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2015",
+          "reference": "FF 2016 2739",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/8skfikbPOQHH/bericht_des_bundesratesuebermotionenundpostulatedergesetzgebende3.pdf#page=31",
+              "quote": "… de mettre en œuvre les recommandations du Contrôle fédéral des finances (concentration de l’élevage sur les tâches essentielles). Etant donné que les …",
+              "note": "Les recommandations du CDF ont contribué à recentrer la promotion de l’élevage sur les tâches essentielles.",
+              "vol": "",
+              "businesses": [
+                "13.3657"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der gesetzgebenden Räte im Jahre 2015. Auszug: Kapitel I",
+          "reference": "BBl 2016 2893",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/nJCUDkC13PZ1/bericht_des_bundesratesuebermotionenundpostulatedergesetzgebende4.pdf#page=31",
+              "quote": "… eigenständige Zucht gewährleisten) und die Empfehlungen der Eidgenössischen Finanzkontrolle umsetzen (Fokussierung der Tierzucht auf Kernaufgaben). Weil die an kantonalen Viehschauen erhobenen …",
+              "vol": "",
+              "businesses": [
+                "13.3657"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati dei Consigli legislativi 2015. Estratto: Capitolo I",
+          "reference": "FF 2016 2545",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/8skfikbPOQHH/bericht_des_bundesratesuebermotionenundpostulatedergesetzgebende3.pdf#page=32",
+              "quote": "… indipendente) e ad attuare le raccomandazioni del Controllo federale delle finanze (concentrazione dell’allevamento su compiti chiave). Poiché i dati riguardanti l’apprezzamento della …",
+              "vol": "",
+              "businesses": [
+                "13.3657"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2016-300",
+      "date": "2016-03-08",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2015 du Conseil fédéral",
+          "reference": "FF 2016 1319",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/pYQSTODe7xMu/Gesch%C3%A4ftsbericht%20des%20Bundesrates%202015.pdf#page=109",
+              "quote": "La collaboration entre le service de coordination de gestion des risques, les offices concernés et le Contrôle fédéral des finances a été renforcée",
+              "note": "La collaboration avec le CDF a été renforcée pour mieux gérer les risques liés aux projets informatiques clés. La phrase se poursuit sur la page suivante.",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht des Bundesrates 2015",
+          "reference": "BBl 2016 1463",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/pYQSTODe7xMu/Gesch%C3%A4ftsbericht%20des%20Bundesrates%202015.pdf#page=102",
+              "quote": "… Risikomanagement, den betroffenen Fachämtern und der Eidgenössischen Finanzkontrolle (EFK) im Zusammenhang mit Risiken bei IKT-Schlüsselprojekten und bei der Berücksichtigung von wichtigen …",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione del Consiglio federale 2015",
+          "reference": "FF 2016 1211",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/358pEm5ZJwwO/geschaeftsberichtdesbundesrates2015-bandi.pdf#page=106",
+              "quote": "… dei rischi, i competenti uffici specializzati e il Controllo federale delle finanze (CFF) in relazione con rischi nei progetti chiave TIC e nel considerare le raccomandazioni pendenti …",
+              "vol": "I",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2016-132",
+      "date": "2016-02-09",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur la politique extérieure 2015",
+          "reference": "FF 2016 503",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/132/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2016-132-fr-pdf-a-1.pdf#page=165",
+              "quote": "… des échanges réguliers ont lieu avec le Contrôle fédéral des finances. 667",
+              "note": "Le département indique entretenir des échanges réguliers avec le CDF au sujet de la surveillance de la rentabilité.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Aussenpolitischer Bericht 2015",
+          "reference": "BBl 2016 593",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/132/de/pdf-a/fedlex-data-admin-ch-eli-fga-2016-132-de-pdf-a-1.pdf#page=165",
+              "quote": "… die Führung des Departements weitergeleitet. Mit der Eidgenössischen Finanzkontrolle findet ein regelmässiger Austausch statt.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sulla politica estera 2015",
+          "reference": "FF 2016 469",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2016/132/it/pdf-a/fedlex-data-admin-ch-eli-fga-2016-132-it-pdf-a-1.pdf#page=160",
+              "quote": "… Dipartimento. Uno scambio regolare avviene in tal senso con il Controllo federale delle finanze.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2015",
+      "date": "2016",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2015 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2015",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/2PlwFKtmhlOY/Konsolidierte-Kurzberichterstattung-2015-f.pdf#page=5",
+              "quote": "Révision externe: Contrôle fédéral des finances, Berne",
+              "note": "Exercice 2015. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2015",
+          "reference": "Geschäftsjahr 2015",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/2PlwFKtmhlOY/Konsolidierte-Kurzberichterstattung-2015-d.pdf#page=5",
+              "quote": "… Geschäftsführer: Michael Kaeppeli Externe Revisionsstelle: Eidg. Finanzkontrolle, Bern A. Zielerreichung 2015* 1. Strategische Schwerpunkte 1. Lehre: Der ETH-Bereich bietet eine …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2015",
+          "reference": "Esercizio 2015",
+          "source": "AFF"
+        }
+      }
+    },
+    {
+      "id": "Postulat 13.4214",
+      "date": "2015-09-11",
+      "versions": {
+        "fr": {
+          "title": "Accroître la transparence des fonds spéciaux et des financements spéciaux",
+          "reference": "Postulat 13.4214",
+          "source": "DFF",
+          "passages": [
+            {
+              "url": "https://www.efd.admin.ch/dam/fr/sd-web/eaF5mGtQiCdf/transparence-fonds-speciaux-bericht-11092015-fr.pdf#page=20",
+              "quote": "Le Contrôle fédéral des finances (CDF) signale cette incohérence depuis des années dans son attestation de vérification du compte d’Etat",
+              "note": "Le rapport relève une observation récurrente du CDF sur les prêts.",
+              "vol": "",
+              "businesses": [
+                "13.4214"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Mehr Transparenz bei Spezialfonds und Spezialfinanzierungen",
+          "reference": "Postulat 13.4214",
+          "source": "EFD",
+          "passages": [
+            {
+              "url": "https://www.parlament.ch/centers/eparl/curia/2013/20134214/Bericht%20BR%20D.pdf#page=20",
+              "quote": "… besteht kein Unterschied im Zweck der Darlehen. Die EFK weist jeweils seit Jahren in ihrem Testat zur Staatsrechnung auf diesen Sachverhalt hin.10 Zudem …",
+              "businesses": [
+                "13.4214"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Maggiore trasparenza dei fondi speciali e dei finanziamenti speciali",
+          "reference": "Postulato 13.4214",
+          "source": "DFF"
+        }
+      }
+    },
+    {
+      "id": "2015-667",
+      "date": "2015-04-14",
+      "versions": {
+        "fr": {
+          "title": "Motions et postulats des Chambres fédérales 2014",
+          "reference": "FF 2015 2863",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/b1VBJ4zt49uH/Rapport%20du%20Conseil%20f%C3%A9d%C3%A9ral%20Motions%20et%20postulats%20des%20conseils%20l%C3%A9gislatifs%202014.pdf#page=28",
+              "quote": "… allant également dans ce sens. Le Contrôle fédéral des finances a évalué en 2014 les aides aux investissements agricoles pour notamment …",
+              "note": "Évaluation des aides aux investissements agricoles et des possibilités de réduire les coûts de production.",
+              "vol": "",
+              "businesses": [
+                "12.3684"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates über Motionen und Postulate der gesetzgebenden Räte im Jahre 2014. Auszug: Kapitel I",
+          "reference": "BBl 2015 3111",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/8skfikbPOQHH/bericht_des_bundesratesuebermotionenundpostulatedergesetzgebende3.pdf#page=28",
+              "quote": "… Zusammenarbeitsformen zur Senkung der Produktionskosten. Die Eidgenössische Finanzkontrolle hat 2014 eine Evaluation der landwirtschaftlichen Investitionshilfen durchgeführt. Damit soll unter …",
+              "vol": "",
+              "businesses": [
+                "12.3684"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale. Mozioni e postulati dei Consigli legislativi 2014. Estratto: Capitolo I",
+          "reference": "FF 2015 2571",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/uSu0wdKoTHMO/Rapporto%20del%20Consiglio%20federale%20Mozioni%20e%20postulati%20dei%20Consigli%20legislativi%202014.pdf#page=28",
+              "quote": "… tese a ridurre i costi di produzione. Nel 2014, il Controllo federale delle finanze ha condotto una valutazione degli aiuti agli investimenti agricoli, allo scopo di individuare, tra …",
+              "vol": "",
+              "businesses": [
+                "12.3684"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2015-355",
+      "date": "2015-03-10",
+      "versions": {
+        "fr": {
+          "title": "Rapport de gestion 2014 du Conseil fédéral",
+          "reference": "FF 2015 1811",
+          "source": "Chancellerie",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/fr/sd-web/DkdhW5F2ZvnN/geschaeftsberichtdesbundesrates2014-bandii.pdf#page=50",
+              "quote": "… d’évaluation du 28 janvier 2014, le Contrôle fédéral des finances (CDF) a notamment recommandé au Conseil fédéral d’approuver une stratégie sur …",
+              "note": "Les recommandations du CDF sont prises en compte dans les travaux sur une stratégie pour les entrepôts douaniers.",
+              "vol": "II",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Geschäftsbericht des Bundesrates 2014",
+          "reference": "BBl 2015 1945",
+          "source": "Bundeskanzlei",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/de/sd-web/DkdhW5F2ZvnN/geschaeftsberichtdesbundesrates2014-bandii.pdf#page=47",
+              "quote": "… Wirtschaft eine Lösung zu finden. Zudem empfahl die Eidg. Finanzkontrolle dem Bundesrat in ihrem Evaluationsbericht vom 28. Januar 2014 u.a. die Verabschiedung einer Strategie …",
+              "vol": "II",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto di gestione del Consiglio federale 2014",
+          "reference": "FF 2015 1645",
+          "source": "Cancelleria federale",
+          "passages": [
+            {
+              "url": "https://www.bk.admin.ch/dam/it/sd-web/DkdhW5F2ZvnN/geschaeftsberichtdesbundesrates2014-bandii.pdf#page=50",
+              "quote": "… suo rapporto di valutazione del 28 gennaio 2014 il Controllo federale delle finanze (CDF) ha raccomandato, tra l’altro, al Governo di adottare una strategia per i depositi doganali. …",
+              "vol": "II",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2015-131",
+      "date": "2015-02-03",
+      "versions": {
+        "fr": {
+          "title": "Rapport du Conseil fédéral sur les possibilités de légiférer au niveau fédéral dans le domaine des conflits d'intérêts (en réponse au postulat Recordon 12.3114 du 8 mars 2012)",
+          "reference": "FF 2015 1193",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/131/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2015-131-fr-pdf-a.pdf#page=52",
+              "quote": "… LPers155, le Conseil fédéral a désigné le Contrôle fédéral des finances comme autorité de contact pour les lanceurs d’alerte. La compétence du CDF ne …",
+              "note": "Le Conseil fédéral a désigné le CDF comme point de contact pour les lanceurs d’alerte. Le rapport décrit aussi ses pratiques en matière de conflits d’intérêts.",
+              "vol": "",
+              "businesses": [
+                "12.3114"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Bericht des Bundesrates zu den Lösungsansätzen für Interessenkonflikte im Bundesrecht (in Beantwortung des Postulats 12.3114 Recordon vom 8. März 2012)",
+          "reference": "BBl 2015 1265",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/131/de/pdf-a/fedlex-data-admin-ch-eli-fga-2015-131-de-pdf-a.pdf#page=10",
+              "quote": "… Eidgenössischen Finanzdepartement (EFD) angegliederte Eidgenössische Finanzkontrolle (EFK). 9 Solche sind etwa die Eidgenössische Finanzmarktaufsicht (FINMA) oder die Pensionskasse …",
+              "vol": "",
+              "businesses": [
+                "12.3114"
+              ],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto del Consiglio federale sull'approccio risolutivo ai conflitti di interessi nel diritto federale (in risposta al postulato Recordon 12.3114 dell'8 marzo 2012)",
+          "reference": "FF 2015 1141",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/131/it/pdf-a/fedlex-data-admin-ch-eli-fga-2015-131-it-pdf-a.pdf#page=10",
+              "quote": "… amministrativamente annesso alla Cancelleria federale (CaF), o il Controllo federale delle finanze (CDF), annesso al Dipartimento federale delle finanze (DFF). 9 Come ad esempio la FINMA o la Cassa …",
+              "vol": "",
+              "businesses": [
+                "12.3114"
+              ],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2015-129",
+      "date": "2015-02-03",
+      "versions": {
+        "fr": {
+          "title": "Rapport sur la politique extérieure 2014",
+          "reference": "FF 2015 987",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/129/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2015-129-fr-pdf-a.pdf#page=125",
+              "quote": "… interne ad hoc. Les échanges avec le Contrôle fédéral des finances sont réguliers. Finalement, afin de garantir l’égalité des chances et un …",
+              "note": "Le rapport signale des échanges réguliers avec le CDF dans le cadre de la surveillance et de la prévention des irrégularités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Aussenpolitischer Bericht 2014",
+          "reference": "BBl 2015 1055",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/129/de/pdf-a/fedlex-data-admin-ch-eli-fga-2015-129-de-pdf-a.pdf#page=126",
+              "quote": "… Anzeige von Unregelmässigkeiten und Missständen. Mit der Eidgenössischen Finanzkontrolle findet ein regelmässiger Austausch statt. Schliesslich wurde 2014 eine Workplace Policy «Chancengleichheit» …",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporto sulla politica estera 2014",
+          "reference": "FF 2015 939",
+          "source": "Fedlex",
+          "passages": [
+            {
+              "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2015/129/it/pdf-a/fedlex-data-admin-ch-eli-fga-2015-129-it-pdf-a.pdf#page=122",
+              "quote": "… abusi. Uno scambio regolare avviene in tal senso con il Controllo federale delle finanze.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exercice 2014",
+      "date": "2015",
+      "versions": {
+        "fr": {
+          "title": "Rapports succincts 2014 du Conseil fédéral sur l’atteinte des objectifs stratégiques des entités autonomes de la Confédération",
+          "reference": "Exercice 2014",
+          "source": "AFF",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/fr/sd-web/Y6UvpQDFD77G/Konsolidierte-Kurzberichterstattung-2014-f.pdf#page=5",
+              "quote": "Révision externe : Contrôle fédéral des finances, Berne",
+              "note": "Exercice 2014. Ce recueil annuel est compté une seule fois pour toutes les entités.",
+              "vol": "",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "de": {
+          "title": "Kurzberichterstattung des Bundesrates über die Erfüllung der strategischen Ziele der verselbständigten Einheiten des Bundes 2014",
+          "reference": "Geschäftsjahr 2014",
+          "source": "EFV",
+          "passages": [
+            {
+              "url": "https://www.efv.admin.ch/dam/de/sd-web/Y6UvpQDFD77G/Konsolidierte-Kurzberichterstattung-2014-d.pdf#page=5",
+              "quote": "… Geschäftsführer: Michael Kaeppeli Externe Revisionsstelle: Eidg. Finanzkontrolle, Bern A. Zielerreichung 2014* I. Strategische Schwerpunkte 1. Lehre: Der ETH-Bereich bietet eine …",
+              "businesses": [],
+              "audits": []
+            }
+          ]
+        },
+        "it": {
+          "title": "Rapporti sintetici del Consiglio federale sul raggiungimento degli obiettivi strategici delle unità autonome della Confederazione nel 2014",
+          "reference": "Esercizio 2014",
+          "source": "AFF"
+        }
+      }
+    }
+  ],
+  "audits": {
+    "22407": "https://www.efk.admin.ch/fr/audit/projets-dinfrastructure-a-letranger-secretariat-detat-a-leconomie/",
+    "17476": "https://www.efk.admin.ch/fr/audit/la-gestion-des-risques-de-la-confederation-en-tant-quinstrument-de-pilotage-departement-federal-des-finances-administration-federale-des-finances/",
+    "23493": "https://www.efk.admin.ch/fr/audit/enseignements-tires-des-crises-covid-et-ukrainienne-sur-l-interruption-des-chaines-d-approvisionnement/",
+    "20418": "https://www.efk.admin.ch/fr/audit/mise-en-oeuvre-du-concept-de-stationnement-2013-groupement-defense/",
+    "17491": "https://www.efk.admin.ch/fr/audit/mise-en-oeuvre-de-la-strategie-open-government-data-suisse-a-la-confederation-archives-federales-suisses/",
+    "18541": "https://www.efk.admin.ch/fr/audit/modele-du-service-long-de-larmee-suisse-groupement-defense/",
+    "18369": "https://www.efk.admin.ch/fr/audit/strategie-de-restitution-des-avoirs-illicites-departement-federal-des-affaires-etrangeres/",
+    "21535": "https://www.efk.admin.ch/fr/audit/projet-informatique-cle-superb-sous-projet-achats/",
+    "22613": "https://www.efk.admin.ch/fr/audit/mecanismes-visant-un-usage-approprie-de-limagerie-medicale/",
+    "24618": "https://www.efk.admin.ch/fr/audit/mise-en-oeuvre-des-principales-recommandations-evaluation-portant-sur-les-technologies-de-la-sante/",
+    "23737": "https://www.efk.admin.ch/fr/audit/mise-en-oeuvre-des-articles-44-et-45-de-la-loi-federale-sur-les-marches-publics/",
+    "19265": "https://www.efk.admin.ch/fr/audit/introduction-du-dossier-electronique-du-patient-office-federal-de-la-sante-publique/",
+    "19084": "https://www.efk.admin.ch/fr/audit/efficience-de-la-procedure-portant-sur-les-technologies-de-la-sante-office-federal-de-la-sante-publique/",
+    "20542": "https://www.efk.admin.ch/fr/audit/engagement-des-personnes-astreintes-au-service-militaire-a-la-protection-civile-et-au-service-civil-pendant-la-pandemie-de-covid-19-groupement-defense-office-federal-de-la-protection-de-la-populat/"
+  }
+}
