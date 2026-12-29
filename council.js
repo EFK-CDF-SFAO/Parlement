@@ -36,10 +36,10 @@
         .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
     const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     const date = s => s.split('-').reverse().join('.');
-    const pct = (n, total) => (n / total).toLocaleString(lang + '-CH',
+    const pct = (n, total) => !total ? '—' : (n / total).toLocaleString(lang + '-CH',
         {style: 'percent', maximumFractionDigits: 1});
     const external = (url, label) => {
-        if (!/^https:\/\/(fedlex\.data\.admin|www\.efk\.admin|www\.parlament|www\.(?:bsv|bag|bk|newsd|efd|efv|bakom)\.admin)\.ch\//.test(url)) return esc(label);
+        if (!/^https:\/\/(fedlex\.data\.admin|www\.sem\.admin|backend\.bag\.admin|www\.efk\.admin|www\.parlament|www\.(?:bsv|bag|bk|newsd|efd|efv|bakom)\.admin)\.ch\//.test(url)) return esc(label);
         return `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
     };
     function parliament(id) {
@@ -343,7 +343,7 @@
         const count = t('Nombre de messages','Anzahl Botschaften','Numero di messaggi');
         const withMention = t('Messages mentionnant le CDF','Botschaften mit Erwähnung der EFK','Messaggi che menzionano il CDF');
         const read = t('Messages analysés','Untersuchte Botschaften','Messaggi analizzati');
-        const annual = Object.entries(data.reviewedByYear).map(([year, total]) => ({
+        const annual = Object.entries(data.reviewedByYear).sort().map(([year, total]) => ({
             reports: inventory?.reports.filter(r => yearOf(r) === year).length,
             year, total, n: data.messages.filter(r => yearOf(r) === year).length
         }));
@@ -463,7 +463,7 @@
                     'Verschiedene Prüfungsnummern','Numeri di verifica distinti'));
 
             const asShare = metric.value === 'share';
-            const value = a => asShare ? a.n / a.total : a.n;
+            const value = a => asShare && a.total ? a.n / a.total : a.n;
             const max = Math.max(...annual.map(value), .01);
             byId('years').innerHTML = annual.map(a => {
                 const proportion = pct(a.n, a.total);
@@ -479,7 +479,7 @@
             byId('breakdown').innerHTML = ['audit','otherWork','mention'].map(type => {
                 const n = rows.filter(r => matches(r,type)).length;
                 return `<div><span>${categories[type]}</span>
-                    <b>${n} / ${rows.length}</b><meter aria-hidden="true" max="${rows.length}" value="${n}"></meter></div>`;
+                    <b>${n} / ${rows.length}</b><meter aria-hidden="true" max="${rows.length || 1}" value="${n}"></meter></div>`;
             }).join('');
             byId('related').innerHTML = ['work','motion'].map(type =>
                 `<span>${categories[type]} (${rows.filter(r => matches(r,type)).length})</span>`
@@ -504,6 +504,10 @@
                 console.error(error);
                 return null;
             }) : null;
+            // A report may be the first document of a new calendar year.
+            if (stats && inventory) {
+                for (const row of inventory.reports) data.reviewedByYear[yearOf(row)] ??= 0;
+            }
             const years = reportView ? [...new Set(data.reports.map(yearOf))].sort().reverse()
                 : Object.keys(data.reviewedByYear).sort().reverse();
             const period = years.at(-1) + '–' + years[0];
