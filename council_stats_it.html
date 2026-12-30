@@ -1,62 +1,200 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Statistiche · Consiglio federale | Monitoring CDF</title>
-    <meta name="theme-color" content="#EA5A4F">
-    <link rel="manifest" href="manifest.json">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="council.css">
-    <script src="audit-numbers.js" defer></script>
-    <script src="council.js" defer></script>
-</head>
-<body data-view="council_stats">
-    <header>
-        <div class="container header-content">
-            <div class="header-main">
-                <h1><a href="home_it.html" style="color: inherit; text-decoration: none;">🏛️ Monitoring CDF</a></h1>
-                <nav class="site-nav" aria-label="Navigazione principale">
-                    <div class="nav-group" role="group" aria-label="Home">
-                        <a href="home_it.html">Home</a>
-                    </div>
-                    <div class="nav-group" role="group" aria-label="Parlamento">
-                        <a href="objects_it.html">Interventi</a>
-                        <a href="debates_it.html">Dibattiti</a>
-                        <a href="stats_it.html" aria-label="Statistiche · Parlamento" title="Statistiche · Parlamento">Statistiche</a>
-                    </div>
-                    <div class="nav-group" role="group" aria-label="Consiglio federale">
-                        <a href="council_it.html">Messaggi</a>
-                        <a href="reports_it.html">Rapporti</a>
-                        <a href="council_stats_it.html" class="active" aria-current="page" aria-label="Statistiche · Consiglio federale" title="Statistiche · Consiglio federale">Statistiche</a>
-                    </div>
-                </nav>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Statistiche · Consiglio federale | Monitoring CDF</title>
+        <meta name="theme-color" content="#EA5A4F" />
+        <link rel="manifest" href="manifest.json" />
+        <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="stylesheet" href="council-stats.css" />
+        <script src="audit-numbers.js" defer></script>
+        <script src="council-stats.js" defer></script>
+    </head>
+    <body data-view="council_stats">
+        <header>
+            <div class="container header-content">
+                <div class="header-main">
+                    <h1>
+                        <a href="home_it.html" style="color: inherit; text-decoration: none"
+                            >🏛️ Monitoring CDF</a
+                        >
+                    </h1>
+                    <nav class="site-nav" aria-label="Navigazione principale">
+                        <div class="nav-group" role="group" aria-label="Home">
+                            <a href="home_it.html">Home</a>
+                        </div>
+                        <div class="nav-group" role="group" aria-label="Parlamento">
+                            <a href="objects_it.html">Interventi</a>
+                            <a href="debates_it.html">Dibattiti</a>
+                            <a
+                                href="stats_it.html"
+                                aria-label="Statistiche · Parlamento"
+                                title="Statistiche · Parlamento"
+                                >Statistiche</a
+                            >
+                        </div>
+                        <div class="nav-group" role="group" aria-label="Consiglio federale">
+                            <a href="council_it.html">Messaggi</a>
+                            <a href="reports_it.html">Rapporti</a>
+                            <a
+                                href="council_stats_it.html"
+                                class="active"
+                                aria-current="page"
+                                aria-label="Statistiche · Consiglio federale"
+                                title="Statistiche · Consiglio federale"
+                                >Statistiche</a
+                            >
+                        </div>
+                    </nav>
+                </div>
+                <div class="lang-switcher">
+                    <a href="council_stats.html">FR</a>
+                    <span>|</span>
+                    <a href="council_stats_de.html">DE</a>
+                    <span>|</span>
+                    <a href="council_stats_it.html" class="active">IT</a>
+                </div>
             </div>
-            <div class="lang-switcher">
-                <a href="council_stats.html">FR</a>
-                <span>|</span>
-                <a href="council_stats_de.html">DE</a>
-                <span>|</span>
-                <a href="council_stats_it.html" class="active">IT</a>
+        </header>
+
+        <main class="container" id="council">
+            <p id="loading" role="status">Caricamento…</p>
+            <div id="stats" hidden>
+                <div class="lead">
+                    <div>
+                        <h2>Statistiche del Consiglio federale</h2>
+                        <p id="intro"></p>
+                    </div>
+                    <small id="updated"></small>
+                </div>
+                <section class="box selection" aria-label="Selezione dei documenti">
+                    <div class="control flex">
+                        <div class="switch" role="group" aria-label="Tipo di documento">
+                            <button id="messages" aria-pressed="true">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8m-8 4h6" /></svg
+                                >Messaggi
+                            </button>
+                            <button id="reports" aria-pressed="false">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M12 6c-4-3-8-2-10-2v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-3-1-7-1-10 2v14z"
+                                    /></svg
+                                >Rapporti
+                            </button>
+                        </div>
+                        <div class="dates">
+                            <span class="bounds"
+                                ><span>Dal</span>
+                                <select id="from" aria-label="Anno iniziale"></select>
+                                <span>al</span
+                                ><select id="to" aria-label="Anno finale"></select>
+                            </span>
+                            <span id="duration"></span>
+                            <button id="reset" title="Tutti gli anni" aria-label="Tutti gli anni">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M3 11a9 9 0 1 1 2 7M3 4v7h7" />
+                                </svg>
+                                <span>Tutti gli anni</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div
+                        id="ruler"
+                        role="group"
+                        aria-label="Periodo di pubblicazione"
+                        aria-describedby="guide"
+                    >
+                        <div id="active-range"></div>
+                        <div id="ticks" aria-hidden="true"></div>
+                        <div
+                            class="handle"
+                            id="left"
+                            tabindex="0"
+                            role="slider"
+                            aria-label="Inizio del periodo"
+                            aria-orientation="horizontal"
+                        ></div>
+                        <div
+                            class="handle"
+                            id="right"
+                            tabindex="0"
+                            role="slider"
+                            aria-label="Fine del periodo"
+                            aria-orientation="horizontal"
+                        ></div>
+                    </div>
+                    <p id="guide" class="ruler-info">
+                        Seleziona un anno o trascina i cursori per scegliere un periodo.
+                    </p>
+                    <output class="sr-only" id="chosen"></output>
+                </section>
+
+                <div class="kpis" id="kpis" aria-live="polite"></div>
+                <section class="box chart">
+                    <div class="flex">
+                        <h3 id="trend"></h3>
+                        <select id="metric" aria-label="Indicatore annuale">
+                            <option value="count">Numero</option>
+                            <option value="pct">Quota in %</option>
+                        </select>
+                    </div>
+                    <div class="series" id="chart"></div>
+                    <p class="sub" id="caption"></p>
+                </section>
+                <div class="duo" id="duo"></div>
+                <details>
+                    <summary>Fonti e metodo di calcolo</summary>
+                    <p id="source"></p>
+                    <p>
+                        Ogni documento conta una sola volta, anche se cita più volte il CDF. Ogni numero di
+                        verifica e ogni oggetto vengono conteggiati una sola volta nel periodo selezionato.
+                        Una citazione da sola non dimostra che una raccomandazione sia stata attuata.
+                    </p>
+                </details>
             </div>
-        </div>
-    </header>
-
-    <main id="council" class="container">
-        <section class="search-section">
-            <h2>Statistiche · Consiglio federale</h2>
-            <p role="status">Caricamento…</p>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>Fonte · <a href="https://www.fedlex.admin.ch/it/fga" target="_blank" rel="noopener">Fedlex · Foglio federale</a> · <a href="https://ws.parl.ch/" target="_blank" rel="noopener">Servizi del Parlamento</a></p>
-            <p>Fonte: <a href="https://github.com/EFK-CDF-SFAO/Parlement" target="_blank">GitHub</a></p>
-            <p class="feedback-box"><a href="mailto:arnaud.bonvin@efk.admin.ch">Feedback?</a></p>
-        </div>
-    </footer>
-
-</body>
+        </main>
+        <dialog aria-labelledby="detailTitle">
+            <div class="flex">
+                <h2 id="detailTitle"></h2>
+                <button aria-label="Chiudi" id="close">×</button>
+            </div>
+            <div id="list"></div>
+        </dialog>
+        <footer>
+            <div class="container">
+                <p>
+                    Fonte ·
+                    <a href="https://www.fedlex.admin.ch/it/fga" target="_blank" rel="noopener"
+                        >Fedlex · Foglio federale</a
+                    >
+                    · <a href="https://ws.parl.ch/" target="_blank" rel="noopener">Servizi del Parlamento</a>
+                </p>
+                <p>Fonte: <a href="https://github.com/EFK-CDF-SFAO/Parlement" target="_blank">GitHub</a></p>
+                <p class="feedback-box"><a href="mailto:arnaud.bonvin@efk.admin.ch">Feedback?</a></p>
+            </div>
+        </footer>
+    </body>
 </html>

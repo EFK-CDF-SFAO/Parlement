@@ -13,7 +13,7 @@ Track references to the **Swiss Federal Audit Office (SFAO)** in Swiss parliamen
 - **Statistics.** Compare activity by year, party and council. Select a word in the title word cloud to open the corresponding objects. The word cloud follows the selected language and filters.
 - **Federal Council messages.** Filter messages by year, dossier status and topic. Search by title, excerpt, message number, audit or motion. Select a title to open the Curia Vista dossier, or follow the PDF link to the page that mentions the SFAO in your selected language. Cards also show the Federal Gazette reference and link to available audits.
 - **Federal Council reports.** Search the verified passages, titles, audit numbers and parliamentary references. Filter by year. The report link opens the cited page and identifies the language when a local passage is unavailable.
-- **Federal Council statistics.** Select a year to compare messages and reports. Select either count to open its list. Compare the number of messages mentioning the SFAO with the total reviewed each year. Select a year to update the summary and topic breakdown. The chart shows the six most frequent topics first. Expand it to see all topics, or select a topic to read the matching messages for that year.
+- **Federal Council statistics.** Switch between Messages and Reports. Tap a year, drag the handles or use the two year selectors. Both tabs and all three languages keep the selected period. The chart highlights the selected years. Select a count, topic, open dossier, audit or parliamentary business to see the corresponding documents and source passages.
 - **Political finance.** The TPF label highlights potential references to transparency in political financing from 2020 onward.
 
 The [session calendar](sessions.json) starts with the 50th legislature in November 2015. The home page follows the calendar in all three languages.
@@ -106,7 +106,7 @@ The objects and debates JSON files contain a `meta` object and an `items` array.
 
 The initial [report inventory](council_reports.json) contains 74 reports identified for 2015–2026. It combines Federal Gazette references with full texts from Parliament, the Federal Chancellery and federal offices. Coverage outside Fedlex is partial. A separate Raspberry Pi service checks Fedlex and ten federal office indexes at 07:12 Zurich time. The French reference documents and their parliamentary copies are rechecked over a seven-day rotation.
 
-When publication is enabled, the reports service adds verified reports to `council_reports.json` on `main`. It checks the official document, date, reference, excerpt and page, and looks for German and Italian editions. Unclear matches, conflicting references and changes to existing documents require review. A scan with no additions creates no commit. The home page, report archive and combined statistics read the same JSON file.
+When publication is enabled, the reports service adds verified reports to `council_reports.json` on `main`. It checks the official document, date, reference, excerpt and page, and looks for German and Italian editions. Unclear matches, conflicting references and changes to existing documents require review. A scan with no additions creates no commit. The home page, report archive and Reports tab in the statistics read the same JSON file.
 
 Reports are counted once across translations, multiple passages and joint responses to several parliamentary requests. Some entries only have a publication year or month. They appear in annual totals and are excluded from the rolling one-month home feed. The title is localized for navigation. The excerpt, page and source document always use the same edition. The Italian list identifies French passages where Italian evidence was unavailable.
 
@@ -120,7 +120,7 @@ The original 2015–2026 inventory covers 766 French full texts, excluding 45 no
 
 **Update dates.** The date beside the sort button shows the latest change to either the Fedlex inventory (`asOf`) or dossier statuses (`statusAsOf`). The Fedlex date also appears below the list. A check that finds no changes leaves the dates unchanged.
 
-**Statistics.** The annual share divides the number of retained messages by all full texts reviewed for that year (`reviewedByYear`). Each message counts once in the annual total. The topic chart shows the share of messages mentioning the SFAO in the selected period that cover each topic. A message counts once per topic, so percentages can add up to more than 100%. The audit count uses distinct audit numbers. Motion references distinguish explicit links to the SFAO from mentions elsewhere in the same document.
+**Statistics.** The message share divides the number of messages mentioning the SFAO by the total number of full texts reviewed over the same inclusive period (`reviewedByYear`). Open dossiers reflect the most recent status in Curia Vista. A message can have several topics and counts once per topic. The report inventory covers known documents mentioning the SFAO. Its coverage does not support a share of all reports. Each tab counts a document, audit number or parliamentary business once per period, regardless of the number of passages or translations.
 
 ### How mentions are identified
 
