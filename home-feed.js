@@ -88,7 +88,7 @@
         </div>`;
     }
 
-    function councilCard({row, report}) {
+    function councilCard({row, report}, ledger) {
         const v = row.versions[lang];
         const edition = report && [lang, 'fr', 'de', 'it'].find(l => row.versions[l]?.passages?.length);
         const pdf = new URL(report ? row.versions[edition].passages[0].url : v.pdf);
@@ -107,15 +107,20 @@
         card.title = t('Ouvrir le PDF à la page', 'PDF öffnen auf Seite', 'Apri il PDF a pagina') + ' ' + page;
         card.innerHTML = `<div class="card-header"><span class="card-id"></span></div>
             <div class="card-title"></div>
-            <div class="card-footer"><span class="card-author"></span><time></time></div>
+            <div class="card-footer${report ? '' : ' message-footer'}">
+                <span class="card-author"></span>
+                ${report ? '<time></time>' : councilDates(row, ledger)}
+            </div>
             <span class="sr-only"></span>`;
         card.querySelector('.card-id').textContent = report ? v.reference : row.id + ' (' + v.reference + ')';
         card.querySelector('.card-title').textContent = auditNumbers.text(v.title);
         card.querySelector('.card-author').textContent = report
             ? type + (edition === lang ? '' : ' (' + edition.toUpperCase() + ')')
             : type + (v.status ? ' · ' + v.status : '');
-        card.querySelector('time').dateTime = row.date;
-        card.querySelector('time').textContent = dateLabel(row.date);
+        if (report) {
+            card.querySelector('time').dateTime = row.date;
+            card.querySelector('time').textContent = dateLabel(row.date);
+        }
         card.querySelector('.sr-only').textContent = card.title;
         return card;
     }
@@ -128,7 +133,7 @@
         const rows = entries.filter(({row}) => /^\d{4}-\d{2}-\d{2}$/.test(row.date) && inPeriod(row.date, monthLimit))
             .sort((a, b) => b.row.date.localeCompare(a.row.date) || b.row.id.localeCompare(a.row.id)).slice(0, 3);
         if (rows.length) {
-            messages.replaceChildren(...rows.map(councilCard));
+            messages.replaceChildren(...rows.map(entry => councilCard(entry, letters.value?.fedlexLedger)));
             addPeriod(messages, t('Moins d’un mois', 'Letzter Monat', 'Ultimo mese'));
         } else {
             messages.replaceChildren();

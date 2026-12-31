@@ -77,7 +77,7 @@
         return 'council' + suffix + '.html' + (q.size ? '?' + q : '');
     }
 
-    function card(row) {
+    function card(row, ledger) {
         const v = row.versions[lang];
         const domains = Object.values(row.topics || {}).map(topic => topic[lang]).join(' · ');
         const excerpt = esc(auditNumbers.text(v.excerpt)).replace(/Contrôle fédéral de[s]? finances|Eidgenössische[snrm]? Finanzkontrolle|Controllo federale delle finanze|\b(?:CDF|EFK)(?![a-z])/gi, '<mark>$&</mark>');
@@ -104,7 +104,8 @@
             </div>
             <h3 class="card-title">${external(parliament(row.id), auditNumbers.text(v.title))}</h3>
             <div class="card-meta">
-                <span>🏛️ ${council}</span><time datetime="${esc(row.date)}">${date(row.date)}</time>
+                <span>🏛️ ${council}</span>
+                ${councilDates(row, ledger)}
                 ${domains ? `<span class="card-topics">${esc(domains)}</span>` : ''}
                 ${motions.join('')}
             </div>
@@ -252,7 +253,7 @@
                 : (rows.length === 1 ? message : messages);
             byId('resultsCount').textContent = rows.length + ' ' + (lang === 'de' ? label : label.toLowerCase());
             byId('results').innerHTML = rows.length
-                ? rows.slice((page - 1) * pageSize, page * pageSize).map(reportView ? row => reportCard(row, data.audits) : card).join('')
+                ? rows.slice((page - 1) * pageSize, page * pageSize).map(reportView ? row => reportCard(row, data.audits) : row => card(row, data.fedlexLedger)).join('')
                 : `<p class="empty-state">${reportView ? t('Aucun rapport trouvé.', 'Kein Bericht gefunden.', 'Nessun rapporto trovato.') : t('Aucun message trouvé.','Keine Botschaft gefunden.','Nessun messaggio trovato.')}</p>`;
             byId('pager').innerHTML = pages <= 1 ? '' : `<div class="pagination">
                 <button id="prev" ${page === 1 ? 'disabled' : ''}>← ${t('Précédent','Zurück','Indietro')}</button>

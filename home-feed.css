@@ -4,6 +4,8 @@
 .home-section .card-header { flex-wrap: wrap; }
 .home-section .recent-date { font-size: .8rem; color: #53616e; margin-bottom: -.4rem; }
 .msg time { font-size: .82rem; white-space: nowrap; color: #59616b; font-variant-numeric: tabular-nums; }
+.msg .message-footer { flex-direction: column; align-items: flex-start; gap: .25rem; }
+.msg .message-footer time { white-space: normal; }
 .msg:focus-visible { outline: 2px solid var(--secondary); outline-offset: 3px; }
 .msg:is(:hover,:focus-visible) .card-title { color: var(--secondary); }
 .msg .card-author { color: #59616b; font-size: .82rem; line-height: 1.3; }
