@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-31",
   "statusAsOf": "2026-12-29",
   "reviewedByYear": {
     "2015": 63,
@@ -13,10 +13,68 @@
     "2023": 56,
     "2024": 72,
     "2025": 76,
-    "2026": 61
+    "2026": 65
   },
   "excludedNotices": 45,
   "messages": [
+    {
+      "id": "26.098",
+      "date": "2026-11-25",
+      "workPagesFR": [
+        11
+      ],
+      "audits": [
+        {
+          "number": "24272",
+          "frPage": 11,
+          "urls": {
+            "de": "https://www.efk.admin.ch/prufung/beitraege-an-das-geneva-international-centre-for-humanitarian-demining/",
+            "fr": "https://www.efk.admin.ch/fr/audit/contributions-suisses-au-centre-international-de-deminage-humanitaire-de-geneve/",
+            "it": "https://www.efk.admin.ch/it/verifica/contributi-svizzeri-al-centro-internazionale-per-lo-sminamento-umanitario-di-ginevra/"
+          },
+          "url": "https://www.efk.admin.ch/prufung/beitraege-an-das-geneva-international-centre-for-humanitarian-demining/"
+        }
+      ],
+      "motions": [],
+      "versions": {
+        "fr": {
+          "title": "Message concernant un crédit d’engagement pour la poursuite du soutien aux trois Centres de Genève pour les années 2028 à 2031",
+          "excerpt": "FF 2026 3445 En 2024, le Contrôle fédéral des finances (CDF) a audité les contributions suisses au GICHD5. L’audit, mené de mai à juillet 2024, a porté sur la gouvernance du Centre, l’utilisation des fonds et la surveillance exercée par le DFAE. Le CDF a constaté que …",
+          "reference": "FF 2026 3445",
+          "page": 11,
+          "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2026/3445/fr/pdf-a/fedlex-data-admin-ch-eli-fga-2026-3445-fr-pdf-a.pdf",
+          "status": "Déposé"
+        },
+        "de": {
+          "title": "Botschaft zu einem Verpflichtungskredit zur Weiterführung der Unterstützung der drei Genfer Zentren 2028–2031",
+          "excerpt": "… mit dem VBS bei der Einführung eines Informationsmanagementsystems für die Verwaltung der Munitionsbestände des Landes mit. Im Jahr 2024 unterzog die Eidgenössische Finanzkontrolle (EFK) die Beiträge der Schweiz an das GICHD einer Prüfung.5 Diese erstreckte sich von Mai bis Juli 2024 und betraf die Gouvernanz des Zentrums, die Mittelverwendung und die Aufsicht durch das EDA. Die EFK stellte …",
+          "reference": "BBl 2026 3445",
+          "page": 11,
+          "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2026/3445/de/pdf-a/fedlex-data-admin-ch-eli-fga-2026-3445-de-pdf-a.pdf",
+          "status": "Eingereicht"
+        },
+        "it": {
+          "title": "Messaggio concernente un credito d’impegno per il proseguimento del sostegno ai tre Centri ginevrini negli anni 2028–2031",
+          "excerpt": "FF 2026 3445 Nel 2024 il Controllo federale delle finanze (CDF) ha sottoposto a verifica i contributi svizzeri al GICHD5. La verifica, condotta dal maggio al luglio del 2024, ha riguardato la governance del Centro, l’impiego dei fondi e la vigilanza esercitata dal DFAE. …",
+          "reference": "FF 2026 3445",
+          "page": 11,
+          "pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2026/3445/it/pdf-a/fedlex-data-admin-ch-eli-fga-2026-3445-it-pdf-a.pdf",
+          "status": "Depositato"
+        }
+      },
+      "topics": {
+        "9": {
+          "de": "Sicherheitspolitik",
+          "fr": "Politique de sécurité",
+          "it": "Politica di sicurezza"
+        },
+        "24": {
+          "de": "Finanzwesen",
+          "fr": "Finances",
+          "it": "Finanze"
+        }
+      }
+    },
     {
       "id": "26.071",
       "date": "2026-09-09",
@@ -5317,5 +5375,31 @@
         }
       }
     }
-  ]
+  ],
+  "fedlexLedger": {
+    "2026/3438": {
+      "kind": "negative",
+      "date": "2026-11-25",
+      "pub": "2026-12-31",
+      "id": "26.089"
+    },
+    "2026/3440": {
+      "kind": "negative",
+      "date": "2026-11-25",
+      "pub": "2026-12-31",
+      "id": "26.090"
+    },
+    "2026/3443": {
+      "kind": "negative",
+      "date": "2026-11-25",
+      "pub": "2026-12-31",
+      "id": "26.094"
+    },
+    "2026/3445": {
+      "kind": "hit",
+      "date": "2026-11-25",
+      "pub": "2026-12-31",
+      "id": "26.098"
+    }
+  }
 }
